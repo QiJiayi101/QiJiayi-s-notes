@@ -8,31 +8,31 @@
       
       
       
-        <link rel="canonical" href="https://qijiayi101.github.io/QiJiayi-s-notes/6.%20Entity-Relationship%20Model/">
+        <link rel="canonical" href="https://qijiayi101.github.io/QiJiayi-s-notes/DS/14.%20%E7%B4%A2%E5%BC%95/">
       
       
-        <link rel="prev" href="../4.%20Intermediate%20SQL/">
+        <link rel="prev" href="../12.%20%E7%89%A9%E7%90%86%E5%AD%98%E5%82%A8%E7%B3%BB%E7%BB%9F%2613.%20%E6%95%B0%E6%8D%AE%E5%AD%98%E5%82%A8%E7%BB%93%E6%9E%84/">
       
       
-        <link rel="next" href="../7.%20Relational%20Database%20Design/">
+        <link rel="next" href="../15.%20%E6%9F%A5%E8%AF%A2%E8%BF%87%E7%A8%8B/">
       
       
         
       
       
-      <link rel="icon" href="../assets/images/favicon.png">
+      <link rel="icon" href="../../assets/images/favicon.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
     
     
       
-        <title>6. Entity-Relationship Model - QiJiayi 的课程笔记</title>
+        <title>14. 索引 - QiJiayi 的课程笔记</title>
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -51,9 +51,9 @@
       
     
     
-      <link rel="stylesheet" href="../stylesheets/extra.css">
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#chapter-6-entity-relationship-model-" class="md-skip">
+        <a href="#chapter-14-indexing" class="md-skip">
           跳转至
         </a>
       
@@ -92,7 +92,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="页眉">
-    <a href=".." title="QiJiayi 的课程笔记" class="md-header__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
+    <a href="../.." title="QiJiayi 的课程笔记" class="md-header__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -112,7 +112,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              6. Entity-Relationship Model
+              14. 索引
             
           </span>
         </div>
@@ -204,7 +204,7 @@
 
 <nav class="md-nav md-nav--primary" aria-label="导航栏" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="QiJiayi 的课程笔记" class="md-nav__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
+    <a href="../.." title="QiJiayi 的课程笔记" class="md-nav__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -234,7 +234,7 @@
   
   
     <li class="md-nav__item">
-      <a href=".." class="md-nav__link">
+      <a href="../.." class="md-nav__link">
         
   
   
@@ -313,7 +313,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/lecture%201%20AVL%20and%20Splay%20Tree/" class="md-nav__link">
+      <a href="../../ADS/lecture%201%20AVL%20and%20Splay%20Tree/" class="md-nav__link">
         
   
   
@@ -341,7 +341,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/lecture%202%20Red-Black%20and%20B%2BTree/" class="md-nav__link">
+      <a href="../../ADS/lecture%202%20Red-Black%20and%20B%2BTree/" class="md-nav__link">
         
   
   
@@ -369,7 +369,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/lecture%203%20%E5%80%92%E6%8E%92%E7%B4%A2%E5%BC%95/" class="md-nav__link">
+      <a href="../../ADS/lecture%203%20%E5%80%92%E6%8E%92%E7%B4%A2%E5%BC%95/" class="md-nav__link">
         
   
   
@@ -397,7 +397,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/lecture%204%20%E5%B7%A6%E5%8A%BF%E5%A0%86%E5%92%8C%E6%96%9C%E5%A0%86/" class="md-nav__link">
+      <a href="../../ADS/lecture%204%20%E5%B7%A6%E5%8A%BF%E5%A0%86%E5%92%8C%E6%96%9C%E5%A0%86/" class="md-nav__link">
         
   
   
@@ -425,7 +425,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/Lecture%205%20Binomial%20Queue/" class="md-nav__link">
+      <a href="../../ADS/Lecture%205%20Binomial%20Queue/" class="md-nav__link">
         
   
   
@@ -453,7 +453,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/lecture%206%20Backtracking/" class="md-nav__link">
+      <a href="../../ADS/lecture%206%20Backtracking/" class="md-nav__link">
         
   
   
@@ -481,7 +481,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/Lecture%207%20Divide%20and%20Conquer/" class="md-nav__link">
+      <a href="../../ADS/Lecture%207%20Divide%20and%20Conquer/" class="md-nav__link">
         
   
   
@@ -509,7 +509,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/Lecture%208%20Dynamic%20Programming/" class="md-nav__link">
+      <a href="../../ADS/Lecture%208%20Dynamic%20Programming/" class="md-nav__link">
         
   
   
@@ -537,7 +537,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/Lecture%209%20Greedy/" class="md-nav__link">
+      <a href="../../ADS/Lecture%209%20Greedy/" class="md-nav__link">
         
   
   
@@ -565,7 +565,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/lecture%2010%20NP-completement/" class="md-nav__link">
+      <a href="../../ADS/lecture%2010%20NP-completement/" class="md-nav__link">
         
   
   
@@ -593,7 +593,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/lecture%2011%20%E8%BF%91%E4%BC%BC%E7%AE%97%E6%B3%95/" class="md-nav__link">
+      <a href="../../ADS/lecture%2011%20%E8%BF%91%E4%BC%BC%E7%AE%97%E6%B3%95/" class="md-nav__link">
         
   
   
@@ -621,7 +621,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/lecture%2012%20Local%20Search/" class="md-nav__link">
+      <a href="../../ADS/lecture%2012%20Local%20Search/" class="md-nav__link">
         
   
   
@@ -649,7 +649,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/lecture%2013%20%E9%9A%8F%E6%9C%BA%E7%AE%97%E6%B3%95/" class="md-nav__link">
+      <a href="../../ADS/lecture%2013%20%E9%9A%8F%E6%9C%BA%E7%AE%97%E6%B3%95/" class="md-nav__link">
         
   
   
@@ -677,7 +677,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/lecture%2014%20%E5%B9%B6%E8%A1%8C%E7%AE%97%E6%B3%95/" class="md-nav__link">
+      <a href="../../ADS/lecture%2014%20%E5%B9%B6%E8%A1%8C%E7%AE%97%E6%B3%95/" class="md-nav__link">
         
   
   
@@ -705,7 +705,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ADS/lecture%2015%20%E5%A4%96%E9%83%A8%E6%8E%92%E5%BA%8F/" class="md-nav__link">
+      <a href="../../ADS/lecture%2015%20%E5%A4%96%E9%83%A8%E6%8E%92%E5%BA%8F/" class="md-nav__link">
         
   
   
@@ -792,7 +792,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%201%20%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%8A%BD%E8%B1%A1%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E6%8A%80%E6%9C%AF/" class="md-nav__link">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%201%20%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%8A%BD%E8%B1%A1%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E6%8A%80%E6%9C%AF/" class="md-nav__link">
         
   
   
@@ -820,7 +820,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%202%20Instructions/" class="md-nav__link">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%202%20Instructions/" class="md-nav__link">
         
   
   
@@ -848,7 +848,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%203%20Arithmetic%20for%20Computers/" class="md-nav__link">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%203%20Arithmetic%20for%20Computers/" class="md-nav__link">
         
   
   
@@ -876,7 +876,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%204%20Processor/" class="md-nav__link">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%204%20Processor/" class="md-nav__link">
         
   
   
@@ -904,7 +904,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%205%20%E5%BC%80%E5%8F%91%E5%AD%98%E5%82%A8%E5%99%A8%E5%B1%82%E6%AC%A1%E7%BB%93%E6%9E%84/" class="md-nav__link">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%205%20%E5%BC%80%E5%8F%91%E5%AD%98%E5%82%A8%E5%99%A8%E5%B1%82%E6%AC%A1%E7%BB%93%E6%9E%84/" class="md-nav__link">
         
   
   
@@ -932,7 +932,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%206%20%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E7%B3%BB%E7%BB%9F/" class="md-nav__link">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%206%20%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E7%B3%BB%E7%BB%9F/" class="md-nav__link">
         
   
   
@@ -1019,7 +1019,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../CN/Chapter%201/" class="md-nav__link">
+      <a href="../../CN/Chapter%201/" class="md-nav__link">
         
   
   
@@ -1047,7 +1047,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../CN/Chapter%202/" class="md-nav__link">
+      <a href="../../CN/Chapter%202/" class="md-nav__link">
         
   
   
@@ -1075,7 +1075,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../CN/Chapter%203/" class="md-nav__link">
+      <a href="../../CN/Chapter%203/" class="md-nav__link">
         
   
   
@@ -1103,7 +1103,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../CN/Chapter%204/" class="md-nav__link">
+      <a href="../../CN/Chapter%204/" class="md-nav__link">
         
   
   
@@ -1190,7 +1190,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../Cpp/C%2B%2B%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+      <a href="../../Cpp/C%2B%2B%E7%AC%94%E8%AE%B0/" class="md-nav__link">
         
   
   
@@ -1218,7 +1218,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../Cpp/%E5%8F%98%E9%87%8F/" class="md-nav__link">
+      <a href="../../Cpp/%E5%8F%98%E9%87%8F/" class="md-nav__link">
         
   
   
@@ -1246,7 +1246,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../Cpp/%E5%92%B8%E9%B1%BC/" class="md-nav__link">
+      <a href="../../Cpp/%E5%92%B8%E9%B1%BC/" class="md-nav__link">
         
   
   
@@ -1274,7 +1274,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../Cpp/%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95/" class="md-nav__link">
+      <a href="../../Cpp/%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95/" class="md-nav__link">
         
   
   
@@ -1302,7 +1302,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../Cpp/%E5%B8%B8%E9%87%8F/" class="md-nav__link">
+      <a href="../../Cpp/%E5%B8%B8%E9%87%8F/" class="md-nav__link">
         
   
   
@@ -1389,7 +1389,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../OS/0.%20%E8%AF%BE%E7%A8%8B%E8%A6%81%E6%B1%82/" class="md-nav__link">
+      <a href="../../OS/0.%20%E8%AF%BE%E7%A8%8B%E8%A6%81%E6%B1%82/" class="md-nav__link">
         
   
   
@@ -1417,7 +1417,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../OS/1.%20introduction/" class="md-nav__link">
+      <a href="../../OS/1.%20introduction/" class="md-nav__link">
         
   
   
@@ -1445,7 +1445,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../OS/Chapter%202/" class="md-nav__link">
+      <a href="../../OS/Chapter%202/" class="md-nav__link">
         
   
   
@@ -1473,7 +1473,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../OS/Chapter%203/" class="md-nav__link">
+      <a href="../../OS/Chapter%203/" class="md-nav__link">
         
   
   
@@ -1501,7 +1501,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../OS/Chapter%204/" class="md-nav__link">
+      <a href="../../OS/Chapter%204/" class="md-nav__link">
         
   
   
@@ -1529,7 +1529,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../OS/Chapter%205/" class="md-nav__link">
+      <a href="../../OS/Chapter%205/" class="md-nav__link">
         
   
   
@@ -1557,7 +1557,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../OS/Chapter%206/" class="md-nav__link">
+      <a href="../../OS/Chapter%206/" class="md-nav__link">
         
   
   
@@ -1585,7 +1585,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../OS/Chapter%207/" class="md-nav__link">
+      <a href="../../OS/Chapter%207/" class="md-nav__link">
         
   
   
@@ -1783,37 +1783,10 @@
                 
   
   
-    
   
   
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    6. Entity-Relationship Model
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
+    <li class="md-nav__item">
+      <a href="../6.%20Entity-Relationship%20Model/" class="md-nav__link">
         
   
   
@@ -1829,370 +1802,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="目录">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      目录
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#1-entity-sets" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. Entity Sets 实体集
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="1. Entity Sets 实体集">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#attributes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Attributes 属性
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#2-relationship-sets" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. Relationship Sets 联系集
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="2. Relationship Sets 联系集">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-degree-of-a-relationship-set" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. Degree of a Relationship Set
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2-mapping-cardinalities" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. Mapping Cardinalities 映射基数
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#3-keys" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. Keys (码, 键)
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#4-e-r-diagrams" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. E-R Diagrams
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="4. E-R Diagrams">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-e-r" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1 复合, 多值, 派生属性 E-R图
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. 带有属性的联系集合
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#3-roles" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. Roles
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#4-express-the-cardinality-constraints" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. Express the Cardinality Constraints 基数约束
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#5-participation-of-an-entity-set-in-a-relationship-set" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5. Participation of an Entity Set in a Relationship Set 参与约束
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#6-alternative-notation-for-relationship-constraints" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        6. Alternative Notation for relationship Constraints
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#7-ternary-relationship" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        7. Ternary Relationship 三元关系
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#5-weak-entity-sets" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5. Weak Entity Sets 弱实体集
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#6-extended-e-r-features" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        6. Extended E-R features
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="6. Extended E-R features">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-stratum-of-the-entity-set" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. Stratum of the entity set 层
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2-aggregation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. Aggregation 聚集, 合并
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#e-r-notation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        E-R Notation 总结
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#7-design-of-an-e-r-database-schema" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        7. Design of an E-R database schema
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="7. Design of an E-R database schema">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. 数据库设计步骤
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2-e-r" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. E-R设计考虑
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#8-e-r" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        8. 逻辑设计 - 将E-R表转化为数据库表
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="8. 逻辑设计 - 将E-R表转化为数据库表">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. 用表表示实体集
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. 表示弱实体集
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#3" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. 表示联系集
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#4-redundacy-of-tables" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. Redundacy of Tables 表的冗余 =&gt; 表的合并
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#5-specialization" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5. 表示特化 Specialization
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
     </li>
   
 
@@ -2258,10 +1867,37 @@
                 
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="../14.%20%E7%B4%A2%E5%BC%95/" class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. 索引
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
         
   
   
@@ -2277,6 +1913,325 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 基础概念
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 顺序索引
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. 顺序索引">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. 稠密索引文件
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 稀疏索引文件
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 辅助索引
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 多级索引
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 索引更新: 删除
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6 索引更新: 插入
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. B+树索引文件
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. B+树索引文件">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 B+树的性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-b-tree-node-structure-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 B+-Tree Node Structure B+树节点结构
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-leaf-nodes-in-b-trees-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Leaf Nodes in B+-Trees B+树叶节点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-non-leaf-nodes-in-b-trees-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Non-Leaf Nodes in B+-Trees B+树非叶节点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-observations-about-b-trees" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 Observations about B+-trees
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-queries-on-b-trees-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Queries on B+-Trees B+树查询
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-updates-on-b-trees-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Updates on B+-Trees B+树更新
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Updates on B+-Trees B+树更新">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-insertion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Insertion 插入
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-splitting-a-leaf-node" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Splitting a Leaf Node 分裂叶节点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-splitting-a-nonleaf-node" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Splitting a Nonleaf Node 分裂非叶节点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-deletion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 Deletion 删除
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#55-b-tree-file-organization-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5 B+-Tree File Organization B+树文件组织
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-write-optimized-indices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Write Optimized Indices 写优化索引
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Write Optimized Indices 写优化索引">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-log-structured-merge-tree-lsm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.1 Log Structured Merge Tree LSM树
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-buffer-tree" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.2 Buffer Tree 缓冲树
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-index-definition-in-sql-sql" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Index Definition in SQL SQL中的索引定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -2488,7 +2443,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../%E5%9B%BE%E5%83%8F%E4%BF%A1%E6%81%AF%E5%A4%84%E7%90%86/dip_note/" class="md-nav__link">
+      <a href="../../%E5%9B%BE%E5%83%8F%E4%BF%A1%E6%81%AF%E5%A4%84%E7%90%86/dip_note/" class="md-nav__link">
         
   
   
@@ -2543,255 +2498,33 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#1-entity-sets" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. Entity Sets 实体集
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="1. Entity Sets 实体集">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#attributes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Attributes 属性
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#2-relationship-sets" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. Relationship Sets 联系集
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="2. Relationship Sets 联系集">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-degree-of-a-relationship-set" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. Degree of a Relationship Set
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2-mapping-cardinalities" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. Mapping Cardinalities 映射基数
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#3-keys" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. Keys (码, 键)
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#4-e-r-diagrams" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. E-R Diagrams
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="4. E-R Diagrams">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-e-r" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1 复合, 多值, 派生属性 E-R图
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. 带有属性的联系集合
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#3-roles" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. Roles
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#4-express-the-cardinality-constraints" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. Express the Cardinality Constraints 基数约束
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#5-participation-of-an-entity-set-in-a-relationship-set" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5. Participation of an Entity Set in a Relationship Set 参与约束
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#6-alternative-notation-for-relationship-constraints" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        6. Alternative Notation for relationship Constraints
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#7-ternary-relationship" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        7. Ternary Relationship 三元关系
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#5-weak-entity-sets" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5. Weak Entity Sets 弱实体集
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#6-extended-e-r-features" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        6. Extended E-R features
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="6. Extended E-R features">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-stratum-of-the-entity-set" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. Stratum of the entity set 层
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#2-aggregation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. Aggregation 聚集, 合并
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#e-r-notation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        E-R Notation 总结
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#7-design-of-an-e-r-database-schema" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        7. Design of an E-R database schema
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="7. Design of an E-R database schema">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
   <a href="#1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. 数据库设计步骤
+        1. 基础概念
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 顺序索引
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. 顺序索引">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. 稠密索引文件
       
     </span>
   </a>
@@ -2799,10 +2532,54 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#2-e-r" class="md-nav__link">
+  <a href="#22" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. E-R设计考虑
+        2.2 稀疏索引文件
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 辅助索引
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 多级索引
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 索引更新: 删除
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6 索引更新: 插入
       
     </span>
   </a>
@@ -2815,22 +2592,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#8-e-r" class="md-nav__link">
+  <a href="#3-b" class="md-nav__link">
     <span class="md-ellipsis">
       
-        8. 逻辑设计 - 将E-R表转化为数据库表
+        3. B+树索引文件
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="8. 逻辑设计 - 将E-R表转化为数据库表">
+    <nav class="md-nav" aria-label="3. B+树索引文件">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#1_1" class="md-nav__link">
+  <a href="#31-b" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. 用表表示实体集
+        3.1 B+树的性质
       
     </span>
   </a>
@@ -2838,10 +2615,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#2_1" class="md-nav__link">
+  <a href="#32-b-tree-node-structure-b" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. 表示弱实体集
+        3.2 B+-Tree Node Structure B+树节点结构
       
     </span>
   </a>
@@ -2849,10 +2626,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#3" class="md-nav__link">
+  <a href="#33-leaf-nodes-in-b-trees-b" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. 表示联系集
+        3.3 Leaf Nodes in B+-Trees B+树叶节点
       
     </span>
   </a>
@@ -2860,10 +2637,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#4-redundacy-of-tables" class="md-nav__link">
+  <a href="#34-non-leaf-nodes-in-b-trees-b" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. Redundacy of Tables 表的冗余 =&gt; 表的合并
+        3.4 Non-Leaf Nodes in B+-Trees B+树非叶节点
       
     </span>
   </a>
@@ -2871,10 +2648,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#5-specialization" class="md-nav__link">
+  <a href="#35-observations-about-b-trees" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. 表示特化 Specialization
+        3.5 Observations about B+-trees
       
     </span>
   </a>
@@ -2883,6 +2660,139 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-queries-on-b-trees-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Queries on B+-Trees B+树查询
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-updates-on-b-trees-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Updates on B+-Trees B+树更新
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Updates on B+-Trees B+树更新">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-insertion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Insertion 插入
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-splitting-a-leaf-node" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Splitting a Leaf Node 分裂叶节点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-splitting-a-nonleaf-node" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Splitting a Nonleaf Node 分裂非叶节点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-deletion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 Deletion 删除
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#55-b-tree-file-organization-b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5 B+-Tree File Organization B+树文件组织
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-write-optimized-indices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Write Optimized Indices 写优化索引
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Write Optimized Indices 写优化索引">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-log-structured-merge-tree-lsm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.1 Log Structured Merge Tree LSM树
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-buffer-tree" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.2 Buffer Tree 缓冲树
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-index-definition-in-sql-sql" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Index Definition in SQL SQL中的索引定义
+      
+    </span>
+  </a>
   
 </li>
       
@@ -2906,398 +2816,453 @@
   
 
 
-<h1 id="chapter-6-entity-relationship-model-">Chapter 6: Entity-Relationship Model 实体-联系模型</h1>
-<p><img alt="image-20260412220110815" src="../assets/26162908f41579f476a7d730.png" /></p>
-<h2 id="1-entity-sets">1. Entity Sets 实体集</h2>
-<p>真实世界可以 modeled 为:</p>
+<h1 id="chapter-14-indexing">Chapter 14: Indexing 索引</h1>
+<p><img alt="image-20260511203542486" src="../../assets/1d0d8042d5acd58c891cbafa.png" /></p>
+<h2 id="1">1. 基础概念</h2>
+<p><strong>作用</strong>: 加速对所需数据的访问速度</p>
+<p><strong>搜索键</strong>(search key): 搜索键是用于在文件中查找记录的一个<strong>属性</strong>或<strong>一组属性</strong></p>
+<p><strong>索引文件结构</strong>: 由许多索引项构成<img alt="image-20260511205452046" src="../../assets/cf69c172e9eaab678a490384.png" /></p>
 <ul>
-<li><strong>实体(entities)</strong> 的collection</li>
-<li>实体间的<strong>relationships(联系)</strong></li>
+<li>一般远小于源文件</li>
 </ul>
-<p>一个实体是客观存在, 并且可以相互区分的事物</p>
-<p>实体拥有<strong>属性(attributes)</strong></p>
+<p>两种索引: </p>
 <ul>
-<li>例如: 学生 拥有 id, name, age...</li>
+<li>顺序索引 (Ordered indices): 搜索键按顺序存储</li>
+<li>散列索引 (Hash indices): 使用哈希函数, 将搜索键转换为哈希值, 指向存储数据的 <strong>桶</strong></li>
 </ul>
-<p><strong>实体集</strong> 是<strong>拥有相同性质的相同类型的</strong>实体的集合</p>
-<h3 id="attributes">Attributes 属性</h3>
-<p>属性是<strong>描述性的性质</strong></p>
-<p><strong>Domain(域, value set)</strong> 是属性可行值的集合</p>
-<p>属性的类型:</p>
+<p>索引评价因素:</p>
 <ul>
-<li>简单与复合属性</li>
-<li>单值和多值属性</li>
-<li>派生(derived)属性: 可以从其它属性介绍而来</li>
-<li>基属性, 存储属性</li>
+<li>能有效支持的存取类型</li>
+<li>等值查询</li>
+<li>范围查询</li>
+<li>访问时间</li>
+<li>插入时间</li>
+<li>删除时间</li>
+<li>空间开销</li>
 </ul>
-<p><img alt="image-20260413180920281" src="../assets/1da2c47c45cc1d3e37d38571.png" /></p>
-<h2 id="2-relationship-sets">2. Relationship Sets 联系集</h2>
-<p><strong>联系</strong> 是不同类实体之间的关联</p>
-<p><strong>联系集 relationship set</strong>是相同类型联系的集合</p>
-<p>一个联系集包含多个同类联系(或联系实例, relationship instance)</p>
-<p>一个联系集表示两个或多个实体集之间的关联</p>
-<p><strong>属性</strong>同样可以是联系集的性质</p>
-<h3 id="1-degree-of-a-relationship-set">1. Degree of a Relationship Set</h3>
-<p><strong>Degree</strong> 为联系集中实体集的个数</p>
+<h2 id="2">2. 顺序索引</h2>
+<p>索引项 被按照搜索键的排序存储</p>
+<p><strong>顺序排序文件</strong>: 记录按照搜索键顺序存储</p>
+<p><strong>主索引</strong>: 如果一个索引的搜索键，正好也是该<strong>顺序排序数据文件</strong>的排序依据，那么这个索引就称为<strong>主索引</strong></p>
 <ul>
-<li>涉及两个实体集的是<strong>binary</strong>(或者 degree two) (二元联系)</li>
-</ul>
-<h3 id="2-mapping-cardinalities">2. Mapping Cardinalities 映射基数</h3>
-<p>一个联系集中, 一个实体可以和另一类实体相联系的实体数目</p>
-<p>多用于描述二元联系集</p>
-<p>例如:</p>
-<ul>
-<li>One to one (1:1), 如: 就任总统(总统, 国家)</li>
-<li>One to many (1:n), 如: 分班情况(班级, 学生)</li>
-<li>Many to one (n:1), 如, 就医(病人, 医生)</li>
-<li>Many to many (n:m), 如, 选课(学生, 课程)</li>
-</ul>
-<p><img alt="image-20260413183704728" src="../assets/93b4d7afda328edb17402594.png" /></p>
-<p><img alt="image-20260413183716701" src="../assets/a8605088ca7b2728b100354d.png" /></p>
-<blockquote>
-<p>实体集中的一些元素可能不能mapping到另一个集合中的任何元素</p>
-</blockquote>
-<h2 id="3-keys">3. Keys (码, 键)</h2>
-<blockquote>
-<p>实体集的keys</p>
-</blockquote>
-<ul>
-<li><strong>super key(超码)</strong></li>
-<li><strong>candidate key(候选码)</strong></li>
-<li><strong>primary key</strong></li>
-</ul>
-<p><strong>关系集</strong>的keys:</p>
-<ul>
+<li>也叫做 <strong>聚集索引 clustering index</strong></li>
 <li>
-<p>参与一个联系集的各实体集的主键的组合, 构成该联系集的<strong>超码</strong></p>
+<p>主索引的搜索键<strong>通常是但并非一定是</strong>主码</p>
 </li>
 <li>
-<p>这意味着, 一对实体在一个特定的关系集中, 最多拥有一种关系</p>
+<p><strong>索引顺序文件</strong>: 有主索引的索引顺序文件</p>
 </li>
-<li>
-<p>通俗来讲: 如果想要唯一标识一次关系, 需要知道是谁 和 谁</p>
-</li>
-<li>
-<p>当决定联系集的candidate key时, 需要考虑联系集的映射基数</p>
-</li>
-<li>
-<p>多对多 (m:n)</p>
+</ul>
+<p><strong>辅助索引 secondary index</strong>: 索引的排序方式与数据文件的物理存储顺序<strong>不一致</strong></p>
 <ul>
-<li>比如：学生选课。一个学生选多门课，一门课有多个学生。</li>
-<li><strong>主键</strong>：必须是两端实体主键的组合 <code>(学生ID, 课程ID)</code>。因为单靠学生ID找不到唯一的课，单靠课程ID也找不到唯一的学生。</li>
+<li>也叫做 <strong>非聚簇索引</strong></li>
 </ul>
+<p>顺序索引的两种类型:</p>
+<ul>
+<li>稠密索引</li>
+<li>稀疏索引</li>
+</ul>
+<h3 id="21">2.1. 稠密索引文件</h3>
+<p>稠密索引: 对于数据文件中的<strong>每一个</strong>搜索键值，索引文件中都有一个对应的索引项<img alt="image-20260512104104625" src="../../assets/ae3a746b955955d784b88f95.png" /></p>
+<h3 id="22">2.2 稀疏索引文件</h3>
+<p>稀疏索引: 索引文件中只为数据文件中的<strong>部分</strong>搜索键值建立索引项</p>
+<ul>
+<li>
+<p>通常是一个数据块建立一个索引</p>
 </li>
 <li>
-<p>一对多 (1:n)</p>
+<p>稀疏索引<strong>只适用于数据文件已按搜索键顺序排列</strong>的情况</p>
+</li>
+</ul>
+<p>如何查找记录:</p>
+<ol>
+<li>在索引文件中找到<strong>小于或者等于K的最大搜索键值</strong></li>
+<li>从那个物理位置开始, 在数据文件中顺序向下扫描</li>
+</ol>
+<p><img alt="image-20260512104448450" src="../../assets/a32798f7f1ba0fed9ddd2c3d.png" /></p>
+<p>优点: 相比于稠密索引, 插入与删除的空间和维护负担更小</p>
+<p>缺点: 通常比稠密索引在查找记录时慢</p>
+<h3 id="23">2.3 辅助索引</h3>
+<p>索引结构: 辅助索引通常为每个搜索键值建立一个索引项</p>
+<p>索引项指向一个<strong>桶</strong>, 这个桶里装着指针, 每个指针指向一条符合条件的实际数据记录</p>
+<p><img alt="image-20260512111526132" src="../../assets/bac93b0f9134e7c745e1960f.png" /></p>
+<h3 id="24">2.4 多级索引</h3>
+<p>若主索引太大无法放入内存, 访问费用会变得十分昂贵</p>
+<p><strong>基本思想</strong>: 既然索引文件也是一个“顺序文件”，那我们<strong>为索引文件再建一个稀疏索引</strong></p>
 <ul>
-<li>比如：部门与员工。一个部门有多个员工，一个员工只有一个部门。</li>
-<li><strong>主键</strong>：只需要“多”的那一端的主键，即 <code>员工ID</code>。因为只要确定了员工，也就唯一确定了他是哪个部门的，不需要再把部门ID加进主键里。</li>
+<li>外层索引: 主索引的稀疏索引</li>
+<li>内层索引: 主索引的顺序文件</li>
+</ul>
+<p>可以推广到任意多层索引</p>
+<p>所有层级的索引在插入或删除文件时都必须更新</p>
+<p><img alt="image-20260512113007956" src="../../assets/b912ec7ded783f0370b6e1f9.png" /></p>
+<p>多级索引技术可应用于聚集索引和非聚集索引<img alt="image-20260512113948800" src="../../assets/dbf7a62f6657ba0f81194b64.png" /></p>
+<h3 id="25">2.5 索引更新: 删除</h3>
+<ol>
+<li>系统找到数据文件中的记录, 然后删除这个记录</li>
+<li>更新索引文件:</li>
+<li>稠密索引: <ul>
+<li>若search key具有唯一性, 直接删除对应的索引项</li>
+<li>若search key不具有唯一性<ul>
+<li>若索引项存储的是一串指针, 直接删除一个指针即可1</li>
+<li>若指向第一条记录: 若删除的是中间或后面, 不动; 若恰好删除第一个, 更新索引项</li>
 </ul>
 </li>
-<li>
-<p>一对一 (1:1)</p>
-<ul>
-<li>比如：员工和工位。一个员工坐一个工位，一个工位坐一个员工。</li>
-<li><strong>主键</strong>：任意一端的主键都可以，比如 <code>员工ID</code> 或 <code>工位ID</code>。</li>
 </ul>
 </li>
-<li>
-<p>若有多个候选键, 选择主码时, 需要考虑关系集的语义</p>
+<li>稀疏索引:<ul>
+<li>如果不在索引中, 则不需要做任何操作</li>
+<li>若在索引中, 则用数据文件中的下一项代替; 若下一项已经存在, 则直接删除</li>
+</ul>
 </li>
-<li>例如: 作为码的属性不能为空, 值不应常变</li>
-</ul>
-<h2 id="4-e-r-diagrams">4. E-R Diagrams</h2>
-<p><img alt="image-20260413190400143" src="../assets/cddb2522534391c4b502b505.png" /></p>
+<li>对于多级索引: 由底层逐级向上层扩展</li>
+</ol>
+<h3 id="26">2.6 索引更新: 插入</h3>
+<p>利用索引找到插入位置, 在数据文件中插入记录</p>
 <ul>
-<li><strong>分割的Rectangles</strong> 代表实体集; 蓝色部分代表实体集名称, 白色部分代表实体集的各部分属性</li>
-<li><strong>Diamonds</strong> 代表联系集</li>
-<li>
-<p><strong>未分割的矩形</strong>代表关系集的属性, 作为主键的一部分带有下划线</p>
+<li>单层索引插入:</li>
+<li>稠密索引<ul>
+<li>若搜索键值未出现在索引中, 将其插入</li>
+<li>若存在: 如果使用多指针, 直接添加一个指针; 否则, 不用做处理</li>
+</ul>
 </li>
-<li>
-<p><strong>线条</strong>将实体集连接到关系集。</p>
+<li>稀疏索引: 假设一个数据块有一个索引项<ul>
+<li>如果新块被创建, 插入新块中的第一个搜索键值</li>
+<li>若新纪录是它的块中的最小值, 更新索引项</li>
+<li>其它, 不用做处理</li>
+</ul>
 </li>
-<li><strong>虚线</strong>将关系集的属性连接到该关系集。</li>
-<li><strong>双线</strong>表示实体在关系集中的完全参与（总参与）。</li>
-<li><strong>双菱形</strong>表示连接到弱实体集的标识性关系集。</li>
+<li>多级插入, 对单层插入做简单扩展</li>
 </ul>
-<h3 id="1-e-r">1 复合, 多值, 派生属性 E-R图</h3>
-<p><img alt="image-20260413191021855" src="../assets/c97f7d05b6a365353254cace.png" /></p>
-<h3 id="2">2. 带有属性的联系集合</h3>
-<p><img alt="image-20260413194747266" src="../assets/77a683a9f54aba53dbb332ba.png" /></p>
-<h3 id="3-roles">3. Roles</h3>
-<p>一个联系的实体集不需要是不同的: <strong>Recursive relationship set 自环联系集</strong></p>
-<p><strong>Role</strong>: 实体在关系中扮演的功能</p>
-<p><strong>角色标签</strong>: 可选, 用于阐明关系的语义</p>
-<p><img alt="image-20260413195100397" src="../assets/3896a18090c8e2da7916d30f.png" /></p>
-<h3 id="4-express-the-cardinality-constraints">4. Express the Cardinality Constraints 基数约束</h3>
-<p><strong>带方向的箭头</strong>: 表示 one</p>
-<p><strong>不带方向的箭头</strong>: 表示 many</p>
-<p><strong>1. one-to-one relationship</strong>:</p>
-<p><img alt="image-20260413195431170" src="../assets/bfefde0ab7b4adf341c8a8b6.png" /></p>
-<p><strong>one-to-many relationship</strong>:</p>
-<p><img alt="image-20260413195459501" src="../assets/af2800dd1df79d43a58cf61f.png" /></p>
-<h3 id="5-participation-of-an-entity-set-in-a-relationship-set">5. Participation of an Entity Set in a Relationship Set 参与约束</h3>
-<p><strong>全参与(Total participation)</strong>: 用 double line 指明</p>
-<p><strong>部分参与(Partial participation)</strong>: 一些实体可能不参与联系集中的任何联系</p>
-<ul>
-<li>映射基数约束, 限定了一个实体与发生关联的另一端实体可能关联的数目上限</li>
-<li>全参与与部分参与约束, 则反应一个实体参与关联的数目下限: 0 or 1</li>
-</ul>
-<p><img alt="image-20260413195838284" src="../assets/cf7df88e95c098aa745d31a6.png" /></p>
-<h3 id="6-alternative-notation-for-relationship-constraints">6. Alternative Notation for relationship Constraints</h3>
-<p>数字区间表示法: <code>min..max</code></p>
-<ul>
-<li><code>*</code> 表示无穷多</li>
-</ul>
-<h3 id="7-ternary-relationship">7. Ternary Relationship 三元关系</h3>
-<p><img alt="image-20260413200613927" src="../assets/2181a6fe33efb579278597c4.png" /></p>
-<p>一些 non-binary 联系 可能能被 binary 联系更好的表示</p>
-<ul>
-<li>例如: parents(he, she, child) 可以被 father(he, child), mother(she, child)表示</li>
-</ul>
-<p>但是有一些联系自然的是non-binary</p>
-<p><strong>Converting</strong>:</p>
-<p>通过创建一个<strong>人工实体集</strong>, 可以实现convert</p>
-<p><img alt="image-20260413201516646" src="../assets/2b4784557fc762bb0ea6f7f7.png" /></p>
 <hr />
-<h2 id="5-weak-entity-sets">5. Weak Entity Sets 弱实体集</h2>
-<p><strong>弱实体集</strong>: 没有一个主键</p>
-<p>弱实体集的存在依赖于<strong>标识实体集(identifying entity set) 或 属主实体集(owner entity set)</strong>存在</p>
+<h2 id="3-b">3. B+树索引文件</h2>
+<p>索引顺序文件的缺点:</p>
 <ul>
-<li>它必须通过从标识实体集到弱实体集的 <strong>完全（total）</strong>、<strong>一对多（one-to-many）</strong> 关系集与标识实体集相关联。</li>
+<li>文件增长后会产生许多溢出块</li>
+<li>性能会逐渐下降</li>
+<li>需要周期性地重组整个索引文件</li>
 </ul>
-<p>相关关系被称为 <strong>标识性联系（identifying relationship）</strong>（标识性联系）</p>
-<p><strong>分辨符(discriminator)或部分码(partial key)</strong> 是弱实体集中 用于与依赖同一强实体集的其它弱实体集相区分的部分属性</p>
-<p><strong>弱实体集的主键</strong>通过自己的分辨符+依赖的强实体集的主键构成</p>
-<h2 id="6-extended-e-r-features">6. Extended E-R features</h2>
-<h3 id="1-stratum-of-the-entity-set">1. Stratum of the entity set 层</h3>
-<p><strong>特殊化 (Specialization)</strong></p>
+<p><strong>B+树索引</strong>是索引顺序文件的替代方案。</p>
+<p>优点:</p>
 <ul>
-<li><strong>自顶向下的设计过程</strong>；我们在一个实体集内指定一些子分组，这些子分组在该集合中具有区别于其他实体的独特性。</li>
-<li>这些子分组成为<strong>较低层次的实体集</strong>，它们拥有的属性或参与的关系<strong>并不适用</strong>于较高层次的实体集。</li>
-<li><strong>属性继承</strong> —— 较低层次的实体集继承与其关联的较高层次实体集的所有属性和关系参与。</li>
+<li>面对插入和删除时, 能通过小范围的局部调整自动重组。</li>
+<li>不需要为了维持性能而重组整个文件。</li>
+<li>在数据库系统中使用非常广泛。</li>
 </ul>
-<p><img alt="image-20260414104157621" src="../assets/9af1052557462149cf730494.png" /></p>
-<p><strong>泛化</strong> （泛化、普遍化）</p>
+<p>缺点:</p>
 <ul>
-<li><strong>一种自底向上的设计过程</strong> —— 将多个具有相同特征的实体集合并为一个更高层级的实体集。</li>
-<li><strong>特化（Specialization）和泛化（Generalization）互为简单的逆过程</strong>；它们在 E-R 图中的表示方式相同。</li>
-<li><strong>术语“特化”和“泛化”通常互换使用</strong>。</li>
+<li>插入和删除有额外开销。</li>
+<li>有一定空间开销。</li>
 </ul>
-<p><strong>特化/泛化</strong>（即实体继承关系）的两个关键<strong>设计约束</strong>:</p>
-<ol>
-<li>
-<p>约束一：如何决定谁属于哪个子类？</p>
-</li>
-<li>
-<p>条件定义的</p>
-</li>
-<li>
-<p><strong>含义</strong>：这是自动的、基于数据的判断。系统会根据实体某个属性的值，自动把它归类。</p>
-</li>
-<li>
-<p>用户定义的</p>
-</li>
-<li>
-<p><strong>含义</strong>：这是手动的、由人决定的。分类不取决于某个具体的属性值，而是由管理员或用户根据业务逻辑来分配。</p>
-</li>
-<li>
-<p>约束二：一个实体能不能同时属于多个子类？</p>
-</li>
-<li>
-<p>不相交</p>
-</li>
-<li>
-<p><strong>含义</strong>：互斥。一个实体<strong>只能</strong>属于一个子类，不能脚踏两只船。</p>
-</li>
-<li>
-<p>可重叠</p>
-</li>
-<li>
-<p><strong>含义</strong>：兼容。一个实体<strong>可以</strong>同时属于多个子类。</p>
-<p><img alt="image-20260414105414175" src="../assets/e44e78722f76d893611d878b.png" /></p>
-</li>
-</ol>
-<p><strong>完全性约束</strong>（Completeness constraint）指定在泛化中，高层实体集中的实体是否<strong>必须</strong>属于至少一个低层实体集。</p>
+<h3 id="31-b">3.1 B+树的性质</h3>
+<p><img alt="image-20260518113718964" src="../../assets/56f34c5714ab0177eff2dad8.png" /></p>
+<p>B+树是一棵有根树, 满足:</p>
 <ul>
-<li><strong>全部（total）</strong>：一个实体必须属于其中一个低层实体集 （完全泛化）</li>
-<li><strong>部分（partial）</strong>：一个实体不必属于其中一个低层实体集 （部分泛化）</li>
+<li>从根到所有叶节点的路径长度相同, 因而是平衡树。</li>
+<li>设节点最大指针数为 <code>n</code>。</li>
+<li>非根非叶节点有 <code>ceil(n/2)</code> 到 <code>n</code> 个子节点。</li>
+<li>叶节点有 <code>ceil((n-1)/2)</code> 到 <code>n-1</code> 个搜索键值。</li>
 </ul>
-<p><img alt="image-20260414105403443" src="../assets/122691d12b7ba4f01b484cbd.png" /></p>
-<h3 id="2-aggregation">2. Aggregation 聚集, 合并</h3>
+<p>特殊情况:</p>
 <ul>
-<li>将关系视为抽象实体</li>
-<li>允许关系之间存在关系</li>
-<li>将关系抽象为新的实体</li>
+<li>若根不是叶节点, 至少有 2 个子节点。</li>
+<li>若根本身是叶节点, 可以有 0 到 <code>n-1</code> 个搜索键值。</li>
 </ul>
-<p><img alt="image-20260414113322646" src="../assets/eaf35088c68ffc4d6ecf6854.png" /></p>
+<h3 id="32-b-tree-node-structure-b">3.2 B+-Tree Node Structure B+树节点结构</h3>
+<p>一个典型节点包含:</p>
+<ul>
+<li>搜索键值 <code>K1, K2, ..., Kn-1</code></li>
+<li>指针 <code>P1, P2, ..., Pn</code></li>
+</ul>
+<p><strong>指针含义</strong>:</p>
+<ul>
+<li>在非叶节点中, 指针指向子节点。</li>
+<li>在叶节点中, 指针指向记录或记录桶。</li>
+</ul>
+<p>通常一个 B+树节点对应一个磁盘块。</p>
+<p>节点中的搜索键有序:</p>
+<div class="highlight"><pre><span></span><code>K1 &lt; K2 &lt; K3 &lt; ... &lt; Kn-1
+</code></pre></div>
+<h3 id="33-leaf-nodes-in-b-trees-b">3.3 Leaf Nodes in B+-Trees B+树叶节点</h3>
+<p><img alt="image-20260518190750946" src="../../assets/c0688be60d2d8dcef8aebf28.png" /></p>
+<p>叶节点中的指针:</p>
+<ul>
+<li>对于 <code>i = 1, 2, ..., n-1</code>, 指针 <code>Pi</code> 指向搜索键值为 <code>Ki</code> 的文件记录。</li>
+<li>若搜索键不是主码, <code>Pi</code> 可以指向一个桶, 桶中保存所有对应记录的指针。</li>
+</ul>
+<p>叶节点特点:</p>
+<ul>
+<li>叶节点之间按照搜索键顺序排列。</li>
+<li>若 <code>Li</code> 和 <code>Lj</code> 是叶节点且 <code>i &lt; j</code>, 则 <code>Li</code> 中所有搜索键值都小于 <code>Lj</code> 中所有搜索键值。</li>
+<li><code>Pn</code> 指向下一个叶节点, 便于顺序扫描和范围查询。</li>
+</ul>
+<p>叶节点至少半满:</p>
+<ul>
+<li>必须有 <code>ceil((n-1)/2)</code> 到 <code>n-1</code> 个搜索键。</li>
+<li>例如 <code>n = 5</code> 时, 每个叶节点有 2 到 4 个搜索键。</li>
+</ul>
+<h3 id="34-non-leaf-nodes-in-b-trees-b">3.4 Non-Leaf Nodes in B+-Trees B+树非叶节点</h3>
+<p><img alt="image-20260518191300215" src="../../assets/dc765851f0fcae374c1c7269.png" /></p>
+<p><strong>扇出数</strong>(fanout): 一个节点中的指针数量。</p>
+<p>非叶节点:</p>
+<ul>
+<li>有 <code>ceil(n/2)</code> 到 <code>n</code> 个指针。</li>
+<li>形成对叶节点的多级稀疏索引。</li>
+</ul>
+<p>注意:</p>
+<ul>
+<li>非叶节点中的指针是指向节点的地址, 不是指向节点中某个值的地址。</li>
+<li>B+树中, 非叶节点的搜索键可以与叶节点中的搜索键重复。</li>
+</ul>
+<p><img alt="image-20260518191500532" src="../../assets/5c5fa7604c166fa9962d7c7e.png" /></p>
+<h3 id="35-observations-about-b-trees">3.5 Observations about B+-trees</h3>
+<ul>
+<li>节点之间通过指针连接, 逻辑上相邻的块不一定物理上相邻。</li>
+<li>非叶节点层级构成多级稀疏索引。</li>
+<li>B+树层数通常很少, 大小与主文件规模呈对数关系。</li>
+<li>插入和删除可以在对数时间内完成索引结构调整。</li>
+</ul>
 <hr />
-<h3 id="e-r-notation">E-R Notation 总结</h3>
-<p><img alt="image-20260414113415365" src="../assets/bc354cd3ab9a932b950dff4f.png" /></p>
-<p><img alt="image-20260414113508326" src="../assets/7883f19d4dd60a8f059f1d98.png" /></p>
-<p><img alt="image-20260414113516536" src="../assets/c17f01eeb9d9e319581695ec.png" /></p>
-<p><img alt="image-20260414113524224" src="../assets/a77150660d42659e92aa01c7.png" /></p>
-<h2 id="7-design-of-an-e-r-database-schema">7. Design of an E-R database schema</h2>
-<h3 id="1">1. 数据库设计步骤</h3>
+<h2 id="4-queries-on-b-trees-b">4. Queries on B+-Trees B+树查询</h2>
+<p>查找搜索键值为 <code>k</code> 的所有记录:</p>
 <ol>
-<li>需求分析</li>
-<li>概念数据库设计</li>
-<li>
-<p>使用E-R模型对数据和约束进行高级描述</p>
-</li>
-<li>
-<p>逻辑数据库设计</p>
-</li>
-<li>
-<p>将概念设计转化为数据库模式: <code>table</code></p>
-</li>
-<li>
-<p>物理数据库设计</p>
-</li>
+<li>从根节点开始。</li>
+<li>在当前节点中寻找<strong>大于 <code>k</code> 的最小搜索键值</strong>。</li>
+<li>若存在这样的键值 <code>Vi</code>, 沿着它左侧对应的指针 <code>Pi</code> 进入子节点。</li>
+<li>若不存在, 说明 <code>k</code> 大于等于当前节点中的最大键值, 沿最右指针进入子节点。</li>
+<li>如果到达的节点不是叶节点, 重复上述过程。</li>
+<li>到达叶节点后:</li>
+<li>若存在 <code>Vi = k</code>, 沿 <code>Pi</code> 找到记录或桶。</li>
+<li>否则不存在搜索键值为 <code>k</code> 的记录。</li>
 </ol>
-<p><img alt="image-20260414115858907" src="../assets/18c0b1804485bcaa6fe8e0f3.png" /></p>
-<h3 id="2-e-r">2. E-R设计考虑</h3>
+<p><strong>B+树查询代价</strong>:</p>
+<ul>
+<li>一次查询会从根到某个叶节点走一条路径。</li>
+<li>若文件中有 <code>M</code> 个搜索键值, 路径长度不超过<span class="arithmatex">\(\ceil{log_{\lceil n/2 \rceil}M}\)</span></li>
+<li>一个节点通常等于一个磁盘块, 大小约 4KB</li>
+<li><code>n</code> 通常约为 100</li>
+</ul>
+<p>例:</p>
+<ul>
+<li>若有 100 万个搜索键值, <code>n = 100</code>, 则从根到叶最多访问约 4 个节点。</li>
+<li>平衡二叉树查找 100 万个值大约需要访问 20 个节点。</li>
+<li>因为每个节点访问可能对应一次磁盘 I/O, 所以这种差异很重要</li>
+</ul>
+<hr />
+<h2 id="5-updates-on-b-trees-b">5. Updates on B+-Trees B+树更新</h2>
+<h3 id="51-insertion">5.1 Insertion 插入</h3>
+<p>插入步骤:</p>
 <ol>
-<li>
-<p>使用一个 attribute 还是 entity set 表示一个object?</p>
-</li>
-<li>
-<p>若一个对象只对其名字及单值感兴趣, 则可作为属性, 如: 性别</p>
-</li>
-<li>
-<p>若一个对象除名字外, 本身还有其他属性需要描述, 则该对象应定义为实体集, 如: 电话 ,住址</p>
-</li>
-<li>
-<p>一个对象不能同时作为实体和属性</p>
-</li>
-<li>
-<p>一个实体集不能和另一个实体集的属性相关联, 只能实体与实体相关联</p>
-</li>
-<li>
-<p>使用 entity set 还是 relationship set?</p>
-</li>
-<li>
-<p>联系集: 描述两个对象之间发生的动作</p>
-</li>
-<li>
-<p>映射基数会影响</p>
-</li>
-<li>
-<p>attribute of an entity 还是 relationship</p>
-</li>
-<li>
-<p>要从对象的语义独立性和减少数据冗余考虑</p>
-</li>
-<li>
-<p>三元 还是 n元联系 与 一对二元联系</p>
-</li>
-<li>使用强实体集或弱实体集</li>
-<li>使用特化/泛化</li>
-<li>使用聚合</li>
+<li>找到搜索键值应该出现的叶节点。</li>
+<li>若搜索键值已经在叶节点中:</li>
+<li>将记录加入数据文件。</li>
+<li>若需要桶结构, 将新记录指针加入桶中。</li>
+<li>若搜索键值不在叶节点中:</li>
+<li>将记录加入数据文件。</li>
+<li>必要时创建桶。</li>
+<li>更新 B+树。</li>
 </ol>
-<h2 id="8-e-r">8. 逻辑设计 - 将E-R表转化为数据库表</h2>
-<p>符合 E-R 图的数据库可以用一组表来表示</p>
-<p>对于每个 实体集 和 关系集, 都有一个唯一的表, 该表被赋予相应实体集或关系集的名称</p>
-<h3 id="1_1">1. 用表表示实体集</h3>
-<p>强实体集 ==&gt; 拥有相同属性的表</p>
-<p><strong>1.1 复合属性</strong>:</p>
-<p><strong>复合属性通过为每个分量属性创建单独的属性来进行扁平化处理</strong></p>
+<p>叶节点有空位:</p>
 <ul>
-<li><strong>例如</strong>，给定实体集 <strong><em>instructor</em></strong>，其包含复合属性 <strong><em>name</em></strong>，而 <strong><em>name</em></strong> 又包含分量属性 <strong><em>first-name</em></strong> 和 <strong><em>last-name</em></strong>。那么对应于该实体集的表将包含两个属性：
-  <em>name.first-name</em> 和 <em>name.last-name</em>
-  或者
-  <em>first-name</em> 和 <em>last-name</em></li>
+<li>将 <code>(pointer, key-value)</code> 对按照搜索键顺序插入叶节点。</li>
 </ul>
-<p><strong>1.2 多值属性</strong>:</p>
-<p>多值属性不能直接放在主实体表中, 必须拆分出一个独立的表</p>
+<p>叶节点已满:</p>
 <ul>
-<li>例如, 对于 instructor(ID, name, salary, <strong>phone_number</strong>) ==&gt; instructor(ID, name, salary), instructor_phone(ID, phone_number)</li>
+<li>需要分裂叶节点。</li>
 </ul>
-<p>多值属性的每个值, 对应 EM表的一行</p>
-<h3 id="2_1">2. 表示弱实体集</h3>
-<p><strong>实体集表</strong>包含: 标识强实体集的主键</p>
-<h3 id="3">3. 表示联系集</h3>
-<p><strong>联系集</strong>被表示为一张表, 其列包含<strong>两个参与实体集的主键(在这里作为外键)</strong>, 以及联系集本身的任何描述性属性</p>
-<h3 id="4-redundacy-of-tables">4. Redundacy of Tables 表的冗余 =&gt; 表的合并</h3>
-<p><strong>1. many-to-one</strong></p>
-<p>当两个实体集之间存在多对一关系, 且在 "多"的那一端是total participation时, 不需要建立独立的关系表, 直接在代表"多"的实体表中, 增加一列, 这一列的内容是"一"那一端实体表的主键</p>
-<p><img alt="image-20260414191445313" src="../assets/56426628a1f5ab036a3b870a.png" /></p>
+<h3 id="52-splitting-a-leaf-node">5.2 Splitting a Leaf Node 分裂叶节点</h3>
+<p>分裂叶节点的过程:</p>
+<ol>
+<li>将原有键值对和待插入键值对合在一起, 按搜索键排序。</li>
+<li>设共有 <code>m</code> 个键值对。</li>
+<li>前 <code>ceil(m/2)</code> 个保留在原节点。</li>
+<li>剩余键值对放入新节点。</li>
+<li>设新节点为 <code>p</code>, 新节点中最小搜索键值为 <code>k</code>。</li>
+<li>将 <code>(k, p)</code> 插入父节点。</li>
+<li>若父节点已满, 继续分裂父节点并向上传播。</li>
+</ol>
+<p>叶节点分裂时:</p>
 <ul>
-<li>
-<p>若多的一端是 <em>partial</em> , 新增的那一列属性值允许为 null</p>
-</li>
-<li>
-<p>对于 one-to-one, 随意向一侧添加即可</p>
-</li>
+<li>新节点中的最小键值会被<strong>复制到父节点</strong>。</li>
+<li>该键值仍然保留在叶节点中。</li>
 </ul>
-<p><strong>2. 弱实体集</strong></p>
-<p>联系弱实体集及其标识性实体集的联系集对应的表是冗余的, 即对应 <em>identifying relationship</em> 的表是多余的</p>
-<p>联系表 与 弱实体集的内容是完全一样的, 则可以省略联系集表</p>
-<p>简单来说，<strong>弱实体表天生就包含了它与强实体之间的联系信息，所以不需要额外的表来记录这种联系。</strong></p>
-<h3 id="5-specialization">5. 表示特化 Specialization</h3>
-<p><strong>Method_1</strong>:</p>
+<h3 id="53-splitting-a-nonleaf-node">5.3 Splitting a Nonleaf Node 分裂非叶节点</h3>
+<p>分裂非叶节点时:</p>
 <ul>
-<li>为高层实体形成一个模式</li>
-<li>为每个低层实体集形成一个模式，包括高层实体集的主键和局部属性</li>
+<li>子指针被分配到原节点和新节点中。</li>
+<li>与左侧指针相关的搜索键保留在左节点。</li>
+<li>与右侧指针相关的搜索键放入右节点。</li>
+<li>位于左右两部分之间的中间搜索键不放入任何一个分裂后的节点。</li>
+<li>该中间键值连同指向新节点的指针插入父节点。</li>
 </ul>
-<table>
-<thead>
-<tr>
-<th>模式 (schema)</th>
-<th>属性 (attributes)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><em>person</em></td>
-<td><em>ID, name, street, city</em></td>
-</tr>
-<tr>
-<td><em>student</em></td>
-<td><em>ID, tot_cred</em></td>
-</tr>
-<tr>
-<td><em>employee</em></td>
-<td><em>ID, salary</em></td>
-</tr>
-</tbody>
-</table>
+<p>非叶节点分裂时:</p>
 <ul>
-<li><strong>缺点</strong>：获取关于员工（employee）的信息需要访问两个关系，即对应低层模式的关系和对应高层模式的关系</li>
+<li>中间键值会被<strong>移动到父节点</strong>。</li>
+<li>该键值不再保留在原非叶节点或新非叶节点中。</li>
 </ul>
-<p><strong>Method_2</strong>:</p>
+<p>插入可能一直向上传播:</p>
 <ul>
-<li>为每个实体集形成一个包含所有局部属性和继承属性的模式</li>
+<li>节点分裂会持续向上, 直到遇到未满的节点。</li>
+<li>最坏情况下根节点也会分裂。</li>
+<li>根节点分裂会使 B+树高度增加 1。</li>
 </ul>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">模式 (schema)</th>
-<th style="text-align: left;">属性 (attributes)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>person</strong></td>
-<td style="text-align: left;"><strong><em>ID, name, street, city</em></strong></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>student</strong></td>
-<td style="text-align: left;"><strong><em>ID, name, street, city, tot_cred</em></strong></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>employee</strong></td>
-<td style="text-align: left;"><strong><em>ID, name, street, city, salary</em></strong></td>
-</tr>
-</tbody>
-</table>
+<h3 id="54-deletion">5.4 Deletion 删除</h3>
+<p>删除步骤:</p>
+<ol>
+<li>找到要删除的记录, 并从主文件中删除。</li>
+<li>若存在桶, 从桶中删除该记录指针。</li>
+<li>若没有桶, 或删除后桶变空, 则从叶节点中删除对应的 <code>(pointer, search-key value)</code>。</li>
+<li>若叶节点删除后键值太少, 需要调整结构。</li>
+</ol>
+<p>叶节点下溢:</p>
 <ul>
-<li><strong>如果特化（specialization）是完全的（total），则不需要通用实体集（person）的模式来存储信息</strong></li>
-<li>可以定义为一个“视图（view）”关系，包含特化关系的并集</li>
-<li>但是为了外键约束，可能仍然需要显式的模式</li>
-<li><strong>缺点：</strong> 对于既是学生又是员工的人，<strong><em>name*、*street* 和 *city</em></strong> 可能会被冗余存储</li>
+<li>若当前节点和相邻兄弟节点的键值可以合并到一个节点中:</li>
+<li>将两个节点中的搜索键值放到一个节点中。</li>
+<li>删除另一个节点。</li>
+<li>从父节点中删除指向被删除节点的项。</li>
+<li>该过程可能递归向上。</li>
+<li>若当前节点和兄弟节点无法合并到一个节点中:</li>
+<li>在当前节点和兄弟节点之间重新分配搜索键值和指针。</li>
+<li>更新父节点中对应的搜索键值。</li>
 </ul>
+<p>删除可能向上传播:</p>
+<ul>
+<li>若父节点也因为删除而指针数不足, 继续调整。</li>
+<li>若根节点删除后只剩一个指针, 删除根节点, 其唯一子节点成为新的根。</li>
+</ul>
+<h3 id="55-b-tree-file-organization-b">5.5 B+-Tree File Organization B+树文件组织</h3>
+<p><img alt="image-20260518200916936" src="../../assets/01df22ee98f25aa02669dc2b.png" /></p>
+<p>B+树索引解决的是索引文件退化问题。</p>
+<p>B+树文件组织解决的是数据文件退化问题。</p>
+<p>在 B+树文件组织中:</p>
+<ul>
+<li>叶节点存储的是数据记录本身, 而不是记录指针。</li>
+<li>因为记录比指针大, 叶节点能存放的记录数少于非叶节点能存放的指针数。</li>
+<li>叶节点仍要求至少半满。</li>
+<li>插入和删除方式与 B+树索引中的条目插入、删除类似。</li>
+</ul>
+<p>空间利用率很重要:</p>
+<ul>
+<li>因为叶节点存放数据记录, 空间浪费代价更高。</li>
+<li>为提高空间利用率, 可以在分裂和合并时让更多兄弟节点参与重分配。</li>
+</ul>
+<hr />
+<h2 id="11-write-optimized-indices">11. Write Optimized Indices 写优化索引</h2>
+<p>B+树在写密集负载下可能性能较差:</p>
+<ul>
+<li>若内部节点都在内存中, 每次插入仍可能需要一次叶节点 I/O。</li>
+<li>在磁盘上, 每个磁盘每秒插入次数可能少于 100。</li>
+<li>在闪存上, 每次插入可能需要重写一个页面。</li>
+</ul>
+<p>降低写成本的两种方法:</p>
+<ul>
+<li>Log-Structured Merge Tree, LSM 树</li>
+<li>Buffer Tree, 缓冲树</li>
+</ul>
+<h3 id="111-log-structured-merge-tree-lsm">11.1 Log Structured Merge Tree LSM树</h3>
+<p>先只考虑插入和查询。</p>
+<p><img alt="image-20260520132655183" src="../../assets/dca47005be77f4340585946e.png" /></p>
+<p>LSM 树基本思想: <strong>将离散的随机写操作转化为批量的顺序写操作</strong></p>
+<ul>
+<li>新记录先插入内存树 <code>L0</code>。</li>
+<li>当内存树满时, 将记录移动到磁盘树 <code>L1</code>。</li>
+<li>构造 <code>L1</code> 时, 通过自底向上构建方式, 将已有 <code>L1</code> 和 <code>L0</code> 中记录合并。</li>
+<li>当 <code>L1</code> 超过阈值时, 合并到 <code>L2</code>。</li>
+<li>可以继续扩展更多层。</li>
+<li><code>Li+1</code> 的大小阈值通常是 <code>Li</code> 的 <code>k</code> 倍。</li>
+</ul>
+<p>LSM 优点:</p>
+<ul>
+<li>插入主要使用顺序 I/O。</li>
+<li>叶节点较满, 减少空间浪费。</li>
+<li>与普通 B+树相比, 每条插入记录需要的 I/O 次数减少。</li>
+</ul>
+<p>LSM 缺点:</p>
+<ul>
+<li>查询需要搜索多棵树。</li>
+<li>每层内容在合并中可能被多次复制。</li>
+</ul>
+<p><strong>阶梯合并索引</strong>(stepped-merge index):</p>
+<ul>
+<li>LSM 树变体，每一层可以有多棵树，写成本比 LSM 更低，查询更昂贵</li>
+</ul>
+<p>删除:</p>
+<ul>
+<li>通过插入特殊的 delete entry 处理。</li>
+<li>查询时若同时找到原条目和删除条目, 只返回没有匹配删除条目的记录。</li>
+<li>合并树时, 若删除条目匹配原条目, 二者都丢弃。</li>
+</ul>
+<p>更新:</p>
+<ul>
+<li>类似删除, 插入 update entry。</li>
+</ul>
+<p>应用:</p>
+<ul>
+<li>LSM 最初用于磁盘索引。</li>
+<li>也适合减少闪存擦除。</li>
+</ul>
+<h3 id="112-buffer-tree">11.2 Buffer Tree 缓冲树</h3>
+<p>缓冲树是 LSM 树的替代方案。</p>
+<p>核心思想:</p>
+<ul>
+<li>B+树的每个内部节点都有一个缓冲区, 用来暂存插入</li>
+<li>当缓冲区满时, 才将插入批量移动到下一层</li>
+<li>缓冲区越大, 每次下推的记录越多</li>
+<li>平均到每条记录上的 I/O 成本降低</li>
+</ul>
+<p>优点:</p>
+<ul>
+<li>查询开销比 LSM 小。</li>
+<li>可以用于任意树索引结构。</li>
+</ul>
+<p>缺点:</p>
+<ul>
+<li>比 LSM 有更多随机 I/O。</li>
+</ul>
+<p>插入:</p>
+<ul>
+<li>不直接一路插到叶节点。</li>
+<li>先把索引记录插入根节点缓冲区。</li>
+<li>若缓冲区满, 将其中记录按搜索键排序后推向对应子节点。</li>
+<li>若子节点是内部节点, 记录进入其缓冲区。</li>
+<li>若子节点是叶节点, 按普通 B+树方式插入叶节点。</li>
+<li>若叶节点溢出, 按 B+树方式分裂。</li>
+<li>若内部节点分裂, 也需要分裂其缓冲区。</li>
+</ul>
+<p>查询:</p>
+<ul>
+<li>按普通 B+树结构向叶节点查找。</li>
+<li>但经过的每个内部节点都必须检查其缓冲区中是否有匹配记录。</li>
+<li>范围查询除了访问叶节点, 也要检查相关路径上内部节点的缓冲区。</li>
+</ul>
+<p>删除和更新:</p>
+<ul>
+<li>可以像 LSM 树一样使用删除条目或更新条目</li>
+<li>也可以使用普通 B+树删除/更新算法, 但 I/O 成本可能更高</li>
+</ul>
+<h2 id="12-index-definition-in-sql-sql">12. Index Definition in SQL SQL中的索引定义</h2>
+<p><strong>创建索引</strong>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">create</span><span class="w"> </span><span class="k">index</span><span class="w"> </span><span class="o">&lt;</span><span class="k">index</span><span class="o">-</span><span class="n">name</span><span class="o">&gt;</span><span class="w"> </span><span class="k">on</span><span class="w"> </span><span class="o">&lt;</span><span class="k">table</span><span class="o">-</span><span class="n">name</span><span class="o">&gt;</span><span class="w"> </span><span class="p">(</span><span class="o">&lt;</span><span class="n">attribute</span><span class="o">-</span><span class="n">list</span><span class="o">&gt;</span><span class="p">);</span>
+</code></pre></div>
+<p>例:</p>
+<div class="highlight"><pre><span></span><code><span class="k">create</span><span class="w"> </span><span class="k">index</span><span class="w"> </span><span class="n">b</span><span class="o">-</span><span class="k">index</span><span class="w"> </span><span class="k">on</span><span class="w"> </span><span class="n">branch</span><span class="p">(</span><span class="n">branch</span><span class="o">-</span><span class="n">name</span><span class="p">);</span>
+</code></pre></div>
+<p><strong>组合属性索引</strong>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">create</span><span class="w"> </span><span class="k">index</span><span class="w"> </span><span class="n">cust</span><span class="o">-</span><span class="n">strt</span><span class="o">-</span><span class="n">city</span><span class="o">-</span><span class="k">index</span>
+<span class="k">on</span><span class="w"> </span><span class="n">customer</span><span class="p">(</span><span class="n">customer</span><span class="o">-</span><span class="n">city</span><span class="p">,</span><span class="w"> </span><span class="n">customer</span><span class="o">-</span><span class="n">street</span><span class="p">);</span>
+</code></pre></div>
+<p><strong>创建唯一索引</strong>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">create</span><span class="w"> </span><span class="k">unique</span><span class="w"> </span><span class="k">index</span><span class="w"> </span><span class="n">uni</span><span class="o">-</span><span class="n">acnt</span><span class="o">-</span><span class="k">index</span>
+<span class="k">on</span><span class="w"> </span><span class="n">account</span><span class="p">(</span><span class="n">account</span><span class="o">-</span><span class="nb">number</span><span class="p">);</span>
+</code></pre></div>
+<p>作用:</p>
+<ul>
+<li>间接指定并强制搜索键是候选键</li>
+<li>如果 SQL 已支持 <code>unique</code> 完整性约束, 则不一定需要用唯一索引表达该约束</li>
+</ul>
+<p>删除索引</p>
+<div class="highlight"><pre><span></span><code><span class="k">drop</span><span class="w"> </span><span class="k">index</span><span class="w"> </span><span class="o">&lt;</span><span class="k">index</span><span class="o">-</span><span class="n">name</span><span class="o">&gt;</span><span class="p">;</span>
+</code></pre></div>
 
 
 
@@ -3353,12 +3318,12 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "toc.follow", "search.suggest", "search.highlight", "navigation.sections"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.top", "toc.follow", "search.suggest", "search.highlight", "navigation.sections"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../javascripts/mathjax.js"></script>
+        <script src="../../javascripts/mathjax.js"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
