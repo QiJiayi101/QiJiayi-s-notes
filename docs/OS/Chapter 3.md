@@ -105,9 +105,14 @@ Buffer：
 - Bounded
 - Unbounded
 ![](../assets/ea0ec86813c52b9d643d9797.png)
+
+> [!info] 环形缓冲区指针
+>
 > `in`: 下一次写入位置
 > `out`: 下一次读取位置
 
+> [!tip] 保留一个空位的原因
+>
 > 保留一个位置, 用于区分缓冲区空与缓冲区满
 
 ![](../assets/75404bf65d22a47645ed895b.png)

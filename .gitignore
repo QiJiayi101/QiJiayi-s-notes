@@ -4,3 +4,9 @@
 !/mkdocs.yml
 !/requirements.txt
 !/docs/
+!/scripts/
+!/hooks/
+!/publish-manifest.json
+__pycache__/
+*.py[cod]
+*.sync-tmp

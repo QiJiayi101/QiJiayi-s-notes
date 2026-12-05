@@ -35,6 +35,9 @@
 - n位整数加/减运算器
 ### 4. **Unsigned Multiplication**
 - 整个运算过程中用到两种操作: ==加法== + ==位移==
+
+> [!info] 概念与定义
+>
 >Multiplicand 被乘数
  Multiplier 乘数
  ALU（Arithmetic Logic Unit，算术逻辑单元） 是中央处理器（CPU）或 GPU 中的核心组成部分，负责执行算术运算（如加、减）和逻辑运算（如与、或、非、异或）等基本操作。

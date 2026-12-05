@@ -74,6 +74,8 @@ count = register1                 count = register2
 3. **Bounded Waiting (有限等待)**: 一个进程提出进入请求后, 其他进程进入临界区的次数必须有上限
 4. **Block and Wait (让权等待)**: 当一个进程无法进入临界区时, 应当主动放弃CPU使用权, 进入阻塞状态, 而不是持续占用CPU等待
 
+> [!note] 补充说明
+>
 > 假设每个进程以非零速度执行, 但不对 N 个进程的相对速度做假设
 
 >[!info] 同步机制的实现方法: 软件方法、硬件方法、信号量方法、管程方法
@@ -479,6 +481,8 @@ wait (S) {                    signal (S) {
 }                             }
 ```
 
+> [!tip] 避免丢失唤醒与死锁
+>
 > 实现细节 (xv6 例子):
 > - 仅用 sleep/wakeup 会遭遇 **lost wake-up problem** (进程在 212-213 行之间被唤醒后又睡去, 等一个已经发生过的唤醒)
 > - 把操作放进 spinlock 保护 → 又会产生 **deadlock** (持锁睡眠, 永远睡死)
@@ -487,6 +491,9 @@ wait (S) {                    signal (S) {
 ### 5.5 Deadlock and Starvation
 
 - **Deadlock**: 两个或多个进程无限期等待一个只能由等待进程之一引发的事件
+
+	> [!example] 示例
+	>
 	> 例: S、Q 初值均为 1; P0: wait(S); wait(Q); ... P1: wait(Q); wait(S); ... → 可能互相等待
 - **Starvation (饥饿/无限期阻塞)**: 进程可能永远不被从其挂起的信号量队列中移除
 
@@ -592,6 +599,9 @@ monitor DP: `state[5]` (THINKING/HUNGRY/EATING)、`condition self[5]`
 - `test(i)`: 左右邻居都不在吃且自己 HUNGRY → 置 EATING 并 `self[i].signal()`
 
 哲学家调用序列: `dp.pickup(i)` → EAT → `dp.putdown(i)`
+
+> [!warning] 仍然可能饥饿
+>
 > 注: 当左右哲学家持续进餐时, self[i] 仍可能饥饿
 
 ## 8. Synchronization Examples

@@ -42,3 +42,30 @@
 [data-md-component="toc"] nav[hidden] {
   display: none;
 }
+
+:root {
+  --md-text-font: "LXGW WenKai Screen", "Microsoft YaHei", sans-serif;
+  --md-code-font: "Cascadia Code", Consolas, "Liberation Mono", monospace;
+}
+.md-typeset {
+  font-size: 0.85rem;
+  line-height: 1.85;
+}
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-weight: 600;
+  line-height: 1.45;
+}
+.md-typeset pre,
+.md-typeset code {
+  line-height: 1.6;
+}
+.md-typeset a {
+  color: #46627f;
+}
+.md-nav__link--active,
+.md-nav__link--active code {
+  color: #505b6a;
+  font-weight: 600;
+}

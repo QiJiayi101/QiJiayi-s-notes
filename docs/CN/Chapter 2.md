@@ -34,6 +34,8 @@ maxLevel: 3
 
 把数据写入磁带或可移动磁盘，再将介质运送到目的地也是一种“传输”方式。它的延迟很大，但一次运输大量介质时，等效带宽可以非常高。
 
+> [!quote] 原文引用
+>
 > Never underestimate the bandwidth of a station wagon full of tapes hurtling down the highway.
 
 这说明网络的优势并不只在带宽，还在于低延迟、连续通信和自动化传递。
@@ -62,6 +64,8 @@ maxLevel: 3
 ![](../assets/e9dddb8fe8c4bb71ddc653c9.png)
 #### 1.1.5 Fiber Optics 光纤
 
+> [!quote] 原文引用
+>
 > all computers are hopeless slow and networks should try to avoid computation at all costs, no matter how much bandwidth that waste
 
 一套光传输系统由 **光源 → 光纤介质 → 探测器** 构成。
@@ -73,6 +77,8 @@ maxLevel: 3
 - 常用窗口中心波长为 0.85、1.30、1.55 μm。![](../assets/206b4e275bf854083b30d267.png)
 - 光源可以是 LED 或半导体激光器；接收端常用光电二极管。
 
+> [!note] 光纤结构
+>
 > 光纤电缆: 类似于同轴电缆![](../assets/c25d27b0111cf76cdb9acc68.png)
 
 | 光纤优势 | 光纤不足 |
@@ -230,6 +236,8 @@ Nyquist 给出带宽和码元级数的限制，Shannon 给出噪声条件下不�
 - **Baseband transmission，基带传输**：信号频率从 0 延伸到某个最大频率。
 - **Passband transmission，通带传输**：信号围绕载波频率的一段频带上传输。
 
+> [!info] 载波信号
+>
 > 载波信号: 需要保证发出的信号必须在媒介范围内, 所以需要载波信号
 
 #### 2.3.1 Baseband Transmission 基带传输
@@ -300,10 +308,14 @@ WDM 是光纤中的 FDM：利用不同波长（`c = λf`）在同一光纤中同
 
 ### 3.1 PSTN 的组成
 
+> [!note] 连接计算机的方法
+>
 >怎样连接计算机:
 >- 对于小范围的, 可以使用LAN
 >- 对于大范围, 需要依赖现有的通信设施, 例如PSTN
 
+> [!warning] PSTN 与数据通信的差异
+>
 > 但是问题是传统 PSTN 主要为了传输人类语音设计, 和计算机需求不同
 
 ![](../assets/6f599f27fec1dcbb5df58101.png)

@@ -195,6 +195,9 @@ Ready queue 被划分为多个独立的队列, 每个queue有自己的调度算�
 >[!example]-
 >
 例: 三个队列
+
+> [!example] 示例
+>
 > 1.  Q0 – RR, time quantum 8 ms
 > 2. Q1 – RR, time quantum 16 ms
 > 3.  Q2 – FCFS
@@ -229,6 +232,7 @@ Ready queue 被划分为多个独立的队列, 每个queue有自己的调度算�
 算法:
 - **Earliest Deadline First (EDF, 最早截止时间优先)**
 - **Least Laxity First (LLF, 最低松弛度优先)**: 松弛度 = 必须完成的时间 − 运行需要的时间 − 当前时间
+
 > [!example]
 >  例: 任务须在 400ms 时完成, 需运行 150ms, 当前 100ms, 松弛度 = 400 − 150 − 100 = 150ms
 - **Rate Monotonic Scheduling (速率单调调度)**: 基于任务周期分配优先级, **周期越短优先级越高**

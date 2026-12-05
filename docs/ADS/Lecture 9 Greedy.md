@@ -1,6 +1,9 @@
 ## **Greedy**
 给定一组限制与一个optimization函数, 满足限制的解称为feasible solutions; 找到feasible solution中的最优解;
 - Greedy: 每一个阶段都去寻找最优解
+
+> [!tip] 贪心算法的证明思路
+>
 > 证明,假设一个最优解存在,则经过一系列变换为greedy产生的结果,至少可以保证不会让greedy更差,则证明了greedy产生了最优解
 - 只有在局部最优解等同于全局最优解时, 贪婪算法才生效
 ### Activity Selection Problem

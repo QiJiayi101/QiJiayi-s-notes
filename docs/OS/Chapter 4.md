@@ -84,6 +84,8 @@ OS 调度这些线程，使程序在等待 I/O 时仍可执行其他工作，从
 - 既可支持多个线程并发执行，也可控制内核线程数量。
 - 示例：Solaris 9 之前；Windows NT/2000 搭配 ThreadFiber。
 
+> [!example] 示例
+>
 >![](../assets/fa768cf6ae181dc4e55c25b8.png)
 >![](../assets/c1bb939a892e76ddb17280e6.png)
 

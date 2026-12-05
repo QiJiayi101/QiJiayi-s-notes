@@ -59,6 +59,9 @@
 2. Binary (二进制)
 3. Hexadecimal(十六进制)
 4. 十进制与二进制转换
+
+  > [!tip] 进制转换
+  >
   > 整数:除基取余,上为低位,下为高位
   > 小数:乘基取余,上为高位,下为地位   //小数部分可能永远不为0,此时得到一个近似值//
 5. 先按简便方法将十进制转换为二进制,再按需要转换为八/十六进制
@@ -137,15 +140,25 @@
     1. ==beq rs1, rs2, L1==
         - if(rs==rs2) branch to instruction labeled L1
         - PC=PC+(L1<<1)
+
+          > [!info] 程序计数器
+          >
           > PC为程序计数器,记录了当前程序的地址
 
+          > [!tip] 理解与方法
+          >
           > 移位1与RISC-V的设计有关,地址固定为2的倍数,最后一位固定为0,为了表示更多的地址,固舍去最后一位,在计算时加上
 
+          > [!tip] 理解与方法
+          >
           >在现在的指令系统中,一条指令用一个word表示,即命令之间差四个字节,地址为4的倍数,但为了伸缩性,兼容更多的硬件(有些一条指令用一个半字表示),固移位1
         - 转化为机器码时L1会转化为指令间的距离
     2. ==bne rs1, rs2, L1==
         - if(rs!=rs2) branch to instruction labeled L1  
 ![](../assets/08598553fec3dcc8c9fecaaa.png)
+
+    > [!tip] 理解与方法
+    >
     >在编写汇编语言时只需用else与exit表示即可,不需要自己计算地址,汇编器会自动转化为需要的机器码
 1. Unconditional branch
 2. Compiling Loop Statements
@@ -153,6 +166,9 @@
   - 计算地址时需要对i乘8,假设save为long long int
 1. More Conditional Operations
     - bge
+
+        > [!info] 概念与定义
+        >
         > Branch if Greater than or Equal(有符号)
         功能: if rs1 >= rs2, branch to PC + offset
     - bgeu(无符号)
@@ -171,6 +187,9 @@
         - 将下一条指令的地址放入x1, 然后跳转到目标地址
     2. jump and link register(常用作返回)
     ==jalr== x0, 0(x1)
+
+      > [!info] 概念与定义
+      >
       > x10-x17: eight parameter registers in which to pass parameters or return values.
       x1: one return address register to return to the point of origin
       x2: sp, point of stack
@@ -180,6 +199,9 @@
         - Not preserved by the callee
     - x8, x9, x18-x27: saved registers
         - if used, the callee saves and restores them
+
+    > [!info] 概念与定义
+    >
     > callee: 被调用程序
       caller: 主程序
 - 叶过程: 不调用其他过程的过程
@@ -239,6 +261,9 @@
 - Two processors sharing an area of memory
 - Hardware support required
     - Atomic read/write memory operation 原子兑换操作
+
+    > [!info] 原子性
+    >
     > 原子性即不可分割的
 - Could be a single instruction or an atomic pair of instructions
     e.g. atomic swap of register and memory
@@ -252,6 +277,9 @@ again:
     addi x23, x10, 0
 ```
 Example 2: lock
+
+> [!info] 概念与定义
+>
 > 1表示加锁, 0表示未加锁
 
 ```
@@ -270,6 +298,9 @@ again:
 - e.g.
     1. `Mv x10, x11 // x10 = x11` = `Add x10, x11, x0`
     2. add x9, x10, 15
+
+        > [!tip] 理解与方法
+        >
         > RISC-V汇编器不要求指定指令的立即数版本,它会生成正确的操作码
 ### 16. **Linking**
 1. Static linking

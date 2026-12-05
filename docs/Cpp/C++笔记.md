@@ -17,6 +17,9 @@
 ### 3.**Defination of a Class**
 1. 通常将Class的定义封装在一个.cpp文件中,将Class的声明放在另一个.h文件中.
 2. 在.cpp文件中需要include这个.h文件,因为编译时需要知道类的结构
+
+  > [!tip] 头文件查找路径
+  >
   >include时" "表示现在当前文件夹寻找,没找到再按照系统或编译器指定的标准路径中查找,通常用于包括用户自定义的头文件
   >include时< >直接在系统或编译器预定义的标准库路径中查找,通常用于包含标准库头文件或第三方库头文件
 1. 当在声明中直接定义了函数,文件名可为.hpp(将.h与.cpp结合到了一起)
@@ -78,8 +81,13 @@
    - is named after the name of the class with a `~`.
    - The destructor never has any arguments.
    - The destructor is called automatically by the compiler when the object goes out of scope
+
+> [!note] 补充说明
+>
 > 当用户未去显式地定义构造函数与析构函数时编译器会自动添加无参的构造函数与析构函数
 
+> [!warning] 默认构造函数的生成条件
+>
 > 当我们定义了带参的构造函数后, 编译器不会自动添加无参的构造函数
 3. 常见问题
     - crosses initialization
@@ -117,6 +125,9 @@ int result = max(10,20);
 int result = (10>20)?10:20;
 ```
 3. `inline`函数允许多次定义,只要每个定义完全相同
+
+> [!tip] 理解与方法
+>
 > 与宏相比inline functions更安全可靠
 > a.inline函数会进行强类型检查,而宏不会对参数类型进行检查
 > b.宏中参数可能被多次求值,而inline中参数只计算一次
@@ -149,6 +160,9 @@ inline int square(int x){
     - 只有自己和友类可以访问
 - ==Friends==
     - 不止可以定义类,也可以定义友函数
+
+> [!info] class 与 struct 的默认权限
+>
 > **class and struct**
 > - **class** 默认为private
 > - **struct** 默认为public

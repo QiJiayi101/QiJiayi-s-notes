@@ -8,6 +8,7 @@ remote_branch: gh-pages
 theme:
   name: material
   language: zh
+  font: false
   palette:
     scheme: default
     primary: custom
@@ -17,6 +18,9 @@ theme:
   - toc.follow
   - search.suggest
   - search.highlight
+  - content.code.copy
+  - navigation.indexes
+  - navigation.footer
 markdown_extensions:
 - pymdownx.arithmatex:
     generic: true
@@ -25,22 +29,41 @@ markdown_extensions:
 - attr_list
 - admonition
 - pymdownx.details
-- pymdownx.superfences
+- pymdownx.superfences:
+    custom_fences:
+    - name: mermaid
+      class: mermaid
+      format: !!python/name:pymdownx.superfences.fence_code_format
 - pymdownx.highlight
 - pymdownx.mark
 - pymdownx.tasklist
 plugins:
 - search
 - callouts
+- glightbox:
+    width: 90%
+    touchNavigation: true
+    loop: false
+- git-revision-date-localized:
+    type: date
+    timezone: Asia/Shanghai
+    locale: zh
+    enable_creation_date: false
+    enable_git_follow: true
+    fallback_to_build_date: false
+hooks:
+- hooks/sync_notes.py
 extra_javascript:
 - javascripts/mathjax.js
 - javascripts/toc.js
 - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 extra_css:
+- https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaiscreen.css
 - stylesheets/extra.css
 nav:
 - 首页: index.md
 - ADS:
+  - ADS/index.md
   - lecture 1 AVL and Splay Tree: ADS/lecture 1 AVL and Splay Tree.md
   - lecture 2 Red-Black and B+Tree: ADS/lecture 2 Red-Black and B+Tree.md
   - lecture 3 倒排索引: ADS/lecture 3 倒排索引.md
@@ -57,6 +80,7 @@ nav:
   - lecture 14 并行算法: ADS/lecture 14 并行算法.md
   - lecture 15 外部排序: ADS/lecture 15 外部排序.md
 - 计算机系统原理:
+  - 计算机系统原理/index.md
   - chapter 1 计算机抽象以及相关技术: 计算机系统原理/chapter 1 计算机抽象以及相关技术.md
   - chapter 2 Instructions: 计算机系统原理/chapter 2 Instructions.md
   - chapter 3 Arithmetic for Computers: 计算机系统原理/chapter 3 Arithmetic for Computers.md
@@ -64,17 +88,20 @@ nav:
   - chapter 5 开发存储器层次结构: 计算机系统原理/chapter 5 开发存储器层次结构.md
   - chapter 6 输入输出系统: 计算机系统原理/chapter 6 输入输出系统.md
 - CN:
+  - CN/index.md
   - Chapter 1: CN/Chapter 1.md
   - Chapter 2: CN/Chapter 2.md
   - Chapter 3: CN/Chapter 3.md
   - Chapter 4: CN/Chapter 4.md
 - Cpp:
+  - Cpp/index.md
   - C++笔记: Cpp/C++笔记.md
   - 变量: Cpp/变量.md
   - 咸鱼: Cpp/咸鱼.md
   - 基本语法: Cpp/基本语法.md
   - 常量: Cpp/常量.md
 - OS:
+  - OS/index.md
   - 0. 课程要求: OS/0. 课程要求.md
   - 1. introduction: OS/1. introduction.md
   - Chapter 2: OS/Chapter 2.md
@@ -84,6 +111,7 @@ nav:
   - Chapter 6: OS/Chapter 6.md
   - Chapter 7: OS/Chapter 7.md
 - 数据库系统 DS:
+  - DS/index.md
   - 1. 数据库介绍: DS/1. 数据库介绍.md
   - 2. Relational Model: DS/2. Relational Model.md
   - 3. Introduction to SQL: DS/3. Introduction to SQL.md
@@ -98,4 +126,5 @@ nav:
   - 18. 并发控制: DS/18. 并发控制.md
   - 19. 恢复系统: DS/19. 恢复系统.md
 - 图像信息处理:
+  - 图像信息处理/index.md
   - dip_note: 图像信息处理/dip_note.md

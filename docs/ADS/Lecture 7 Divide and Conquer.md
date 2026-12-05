@@ -7,6 +7,9 @@
     - 给点的坐标排序,求相邻两点距离,找出距离最短的两个点
     - $O(n)$
 2. 二维情况:
+
+    > [!note] 补充说明
+    >
     > $O(n^2)$情况下一定能找到答案
     - Divide: draw vertical line L so that $n/2$ points on each side
     (大约即可,只需保证两边的点都是n的量级)
@@ -17,6 +20,9 @@
      <a href="https://imgchr.com/i/pVOdirT"><div align=center><img src="https://s21.ax1x.com/2025/10/21/pVOdirT.png" width = 40% alt="pVOdirT.png" border="0" /></a>
      - Time complexity:
         在$2\delta$区域按照y-sorting分格:
+
+        > [!tip] 理解与方法
+        >
         >先把左右区域的点分别排序 左:$a_1<a_2<...<a_m$ 右:$b_1<b_2<...<b_{m'}$
         将$a_i$分别插入到b的序列中,就可以知道$a_i$附近的是哪些点,每次执行插入需要(二分搜索)$m'log{m'} < nlogn$
 
@@ -24,6 +30,9 @@
         T(n) = 2T(\frac{n}{2}) + O(nlogn)
         $$
         采用某种方法避免y-sorting,可以使其达到$O(n)$:
+
+        > [!tip] 保持常数时间的搜索
+        >
         > - 从大的区域中,已有所有点的y坐标的排序,只需要删除不在$2\delta$内的点,就可以得到一个$a_i$与$b_i$交错排列的序列,如果在这个序列内寻找b的左右常数个a,那么寻找的时间可能就不是常数时间了
         > - 为了避免这种情况,我们可以把连续的几个a b结点记录为红白结点,记录一个节点内有几个a or b,搜索的时候可以整个跳过一个红白结点,就可以保证寻找时间变为常数级  
         ![](../assets/f2cc60799788cc9d4d04eb7d.jpg)
@@ -48,10 +57,15 @@
 ## 拓展部分
 ###  **Integer multiplication**
     常常是涉及到很大的数的乘法,本质上是寻找多项式的快速算法
+
+> [!note] 补充说明
+>
 > 对于一个n次多项式,有两种表示方法
 > 1. 给出n+1个系数
 > 2. 给出n+1个点的取值(point value)
 
+> [!note] 补充说明
+>
 > 用系数表示的多项式乘法,需要$n^2$次乘法
 > 而用point value表示的乘法只需要将值相乘
 
