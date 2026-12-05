@@ -17,6 +17,38 @@ IMAGE_EXTENSIONS = {'.png','.jpg','.jpeg','.svg','.gif','.webp','.bmp','.avif'}
 DENIED = {'project','research','实验','homework','os-26fall','re','node_modules','.git'}
 CODE = re.compile(r'(?ms)^[ \t]*(?:> ?)*(`{3,}|~{3,})[^\n]*\n.*?^[ \t]*(?:> ?)*\1[ \t]*$')
 
+def normalize_math(text):
+    """Separate display math from prose, while keeping fenced examples literal."""
+    def prose(part):
+        lines=part.splitlines(keepends=True)
+        result=[]
+        opened=False
+        for index,line in enumerate(lines):
+            token=re.match(r'^([ \t]*(?:>[ \t]*)*)\$\$(.*?)\$\$[ \t]*\n?$',line)
+            delimiter=re.match(r'^([ \t]*(?:>[ \t]*)*)\$\$[ \t]*\n?$',line)
+            if token or delimiter:
+                prefix=(token or delimiter)[1]
+                blank=prefix.rstrip()+'\n'
+                next_is_blank=index+1<len(lines) and not lines[index+1].strip(' \t\r\n>')
+                if not opened and result and result[-1].strip(' \t\r\n>'):result.append(blank)
+                result.append(line)
+                if token:
+                    if not next_is_blank:result.append(blank)
+                else:
+                    opened=not opened
+                    if not opened and not next_is_blank:result.append(blank)
+            else:
+                # Double dollars embedded in a sentence denote inline content here.
+                line=re.sub(r'\$\$([^$\n]+)\$\$',r'$\1$',line)
+                result.append(line)
+        if opened:raise RuntimeError('Unmatched display-math delimiter; check the source note.')
+        return ''.join(result)
+    parts=[];offset=0
+    for match in CODE.finditer(text):
+        parts.extend([prose(text[offset:match.start()]),match[0]]);offset=match.end()
+    parts.append(prose(text[offset:]))
+    return ''.join(parts)
+
 def write_changed(path, data):
     if path.is_file() and path.read_bytes() == data:
         return False
@@ -103,7 +135,7 @@ def sync(root):
             def html(m):return m[1]+image_url(m[2])+m[3]
             text=re.sub(r'(<img\b[^>]*\bsrc=[\"\x27])([^\"\x27]+)([\"\x27])',html,text,flags=re.I)
             return re.sub(r'!\[\[([^\]]+)\]\]',wiki,text)
-        text=source.read_text(encoding='utf-8-sig')
+        text=normalize_math(source.read_text(encoding='utf-8-sig'))
         parts=[];offset=0
         for match in CODE.finditer(text):
             parts.extend([transform(text[offset:match.start()]),match[0]]);offset=match.end()

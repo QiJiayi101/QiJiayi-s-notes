@@ -7,12 +7,14 @@
 - 两个矩阵相乘 $M_{[a*b]}$ $M_{[b*c]}$ 需要进行$a*b*c$次乘法
 - Problem: 根据结合律,按照哪种计算方式可以有最小的计算时间(即最少次乘法)
 - $b_n$表示计算n个矩阵相乘的不同方式的个数
+
     $$
     \begin{gathered}
     b_n =  \sum_{i=1}^{n-1} b_i b_{n-i} \\
     b_n = O(\frac{4^n}{n\sqrt{n}})
     \end{gathered}
     $$
+
 
 ![](../assets/6f96fa3e198c38771e93909d.png)
 ![](../assets/ab0d2033356e02dfc77d72f8.png)

@@ -134,15 +134,19 @@
     - Components of CPU time:
         - 程序执行周期
         - 访问内存停顿周期
+
         $$
         \begin{gathered}
         Memory-stall-cycles = \frac{Memory -accesses}{Program} \times Miss rate \times Miss penalty
         \end{gathered}
         $$
+
     - 平均访问时间
+
     $$
     Average-memory-access-time=Hittime + Miss rate \times penalty 
     $$
+
 #### Associative Caches 关联缓存
 - **全相联缓存**: 允许一个主存块可以被放在cache中任意位置
     - 搜索的代价很高, 必须同时检查所有缓存行

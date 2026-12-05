@@ -42,6 +42,7 @@ D_i = merge后的树的root \\
 \Phi(D_i) = heavy节点的数量
 \end{aligned}
 $$
+
 ![](../assets/3aa28c75588cbe45ccadb0b8.png)
 定义:
 1. $l_i$: 第i个右路径上节点的轻子树大小

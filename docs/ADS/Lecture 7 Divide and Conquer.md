@@ -13,7 +13,7 @@
     > $O(n^2)$情况下一定能找到答案
     - Divide: draw vertical line L so that $n/2$ points on each side
     (大约即可,只需保证两边的点都是n的量级)
-    - 划分一条带$ \delta$ 来检查左右两个side中点的距离
+    - 划分一条带$\delta$ 来检查左右两个side中点的距离
         - 其中$\delta$是左边与右边区间中的最小距离
     - 划分多个$\frac{\delta}{2}×\frac{\delta}{2}$的小方格,确定每个点落在哪个小方格中,这样一个小方格中最多有一个点(任意一边的两个点间距离都$<\delta$)
     - 假设考察左边side的一个点,去检查右边side的点与他的距离,距离太远的小方格都不用去考察
@@ -29,6 +29,7 @@
         $$
         T(n) = 2T(\frac{n}{2}) + O(nlogn)
         $$
+
         采用某种方法避免y-sorting,可以使其达到$O(n)$:
 
         > [!tip] 保持常数时间的搜索
@@ -41,9 +42,11 @@
         T(N) = 2T(\frac{N}{2}) + O(N)
         $$
 
+
         $$
         T(n) = O(nlogn)
         $$
+
 ### 求解递推式的三种方法
 - 代入法: 先猜测, 然后递归地证明
 - 递归树法
@@ -74,16 +77,21 @@ Given two n-bit integers a and b, compute a × b
 - Divide-and-conquer multiplication:
     ![](../assets/59c134fa19997a6b2cf26d0d.png)
 - To compute middle term $bc + ad$, use identity:
+
     $$
     bc + ad = ac + bd - (a - b)(c - d)
     $$
+
     ![](../assets/12db69a0cf548946cb7a3611.png)
+
     $$
     T(n) = 3T(\frac{n}{2}) + \Theta(n)
     $$
+
     $$  
     T(n) = \Theta(n^{log_{2}{3}})
     $$   
+
 - 根据多项式,我们可以先将多项式的系数表示转换为point value表示,在结束乘法运算后再转换为系数表示
 ## 4. **Matrix multiplication**
     衡量需要进行多少次乘法运算

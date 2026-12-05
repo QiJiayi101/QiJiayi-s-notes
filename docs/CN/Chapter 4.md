@@ -39,12 +39,14 @@ maxLevel: 3
 
 $$T = \frac{1}{\text{service rate} - \text{arrival rate}} = \frac{1}{\mu C - \lambda}$$
 
+
 > [!example] 例：C = 100 Mbps，帧长 10,000 bits，λ = 5,000 frames/sec
 > $\mu C = 10{,}000$ frames/sec，故 $T = 1/(10{,}000 - 5{,}000) = 200\ \mu s$；而无排队时单帧发送时延仅为 $10{,}000 / 100\text{Mbps} = 100\ \mu s$。排队使平均时延翻倍。
 
 把单信道切成 $N$ 个独立子信道后，每个子信道容量为 $C/N$，输入率为 $\lambda/N$，服务率为 $\mu C/N$：
 
 $$T_N = \frac{1}{\mu C/N - \lambda/N} = \frac{N}{\mu C - \lambda} = N T$$
+
 
 > [!important] 结论
 > **静态划分使平均时延变成原来的 $N$ 倍**。同样的结论也适用于 **TDM（Time Division Multiplexing，时分多路复用）** 等其他静态分配方法。类比：银行大厅里让所有 ATM 共用一个队列，优于每台 ATM 前各排一队。
@@ -267,7 +269,9 @@ CSMA/CD 在站点明确抢占信道之后不再冲突，但**争用期内仍会�
 课件给出的经典以太网数字：10 Mbps、最大长度 2500 m、4 个 repeater，最大 RTT 约 **50 µs**：
 
 $$\text{min frame} = 50\ \mu s \times 10\ \text{Mbps} = 500\ \text{bits} \Rightarrow 64\ \text{B (512 bits)}$$
+
 $$\text{min payload} = 64 - 18\ (\text{dst }6 + \text{src }6 + \text{type }2 + \text{crc }4) = 46\ \text{B}$$
+
 
 这正好解释了 3.2 中「最小 payload = 46 B」的来历。
 

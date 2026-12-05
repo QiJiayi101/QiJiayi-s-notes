@@ -101,9 +101,11 @@ maxLevel: 3
 对于某个`codeword`, 发生单bit错误时, 需要的编码模式个数为: $n = m + r$, 加上原本正确的`codeword`, 需要的编码模式个数为`n + 1 = m + r + 1`
 
 对于全部$2^m$个`codeword`来说, 共需要$2^m \times (n + 1)$ 种编码模式, 为了容纳这些编码模式, 需要让$2^m \times (n + 1) <= 2^n$, 最后化简得到
+
 $$
 m+r+1 ≤ 2^r
 $$
+
 它给出了所需校验 bit 数 `r` 的下界
 
 > [!tip] 两种限制的联系
@@ -325,9 +327,12 @@ summary:
 ![](../assets/8372a8615cdfabaaf508e3be.png)
 ![](../assets/eb1de3269567c5014836c79e.png)
 
-可以推导出:$$
+可以推导出:
+
+$$
 Utilization = \frac{N}{2BD + 1}
 $$
+
 
 > [!info] 带宽时延积
 >
