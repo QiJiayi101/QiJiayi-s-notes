@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="zh" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="zh" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -43,13 +40,9 @@
     
     
       
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
-      
     
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaiscreen.css">
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
@@ -59,7 +52,17 @@
 
     
     
-  </head>
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     
@@ -95,12 +98,12 @@
     <a href="../.." title="QiJiayi 的课程笔记" class="md-header__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -128,24 +131,24 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="查找">
         
         <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
         </button>
       </nav>
       
@@ -153,7 +156,7 @@
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             正在初始化搜索引擎
@@ -171,7 +174,7 @@
         <a href="https://github.com/QiJiayi101/QiJiayi-s-notes" title="前往仓库" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
   </div>
   <div class="md-source__repository">
     QiJiayi101/QiJiayi-s-notes
@@ -195,7 +198,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -207,7 +210,7 @@
     <a href="../.." title="QiJiayi 的课程笔记" class="md-nav__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     QiJiayi 的课程笔记
@@ -217,7 +220,7 @@
       <a href="https://github.com/QiJiayi101/QiJiayi-s-notes" title="前往仓库" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
   </div>
   <div class="md-source__repository">
     QiJiayi101/QiJiayi-s-notes
@@ -225,7 +228,7 @@
 </a>
     </div>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list" data-md-scrollfix="">
     
       
       
@@ -262,6 +265,42 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -269,11 +308,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../ADS/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -287,8 +327,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2">
@@ -299,7 +345,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -736,6 +784,24 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -743,11 +809,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -761,8 +828,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3">
@@ -773,7 +846,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -958,6 +1033,20 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -965,11 +1054,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../CN/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -983,8 +1073,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4">
@@ -995,7 +1091,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -1124,6 +1222,22 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -1131,11 +1245,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../Cpp/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1149,8 +1264,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_5">
@@ -1161,7 +1282,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -1320,6 +1443,28 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -1327,11 +1472,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked="">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1345,8 +1491,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_6">
@@ -1357,7 +1509,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -1503,7 +1657,7 @@
       <span class="md-nav__icon md-icon"></span>
       目录
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
   <a href="#process" class="md-nav__link">
@@ -1914,6 +2068,38 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -1921,11 +2107,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../DS/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1939,8 +2126,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_7">
@@ -1951,7 +2144,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -2135,7 +2330,7 @@
   <span class="md-ellipsis">
     
   
-    12. 物理存储系统&13. 数据存储结构
+    12. 物理存储系统&amp;13. 数据存储结构
   
 
     
@@ -2332,6 +2527,14 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+    
     
     
     
@@ -2339,11 +2542,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E5%9B%BE%E5%83%8F%E4%BF%A1%E6%81%AF%E5%A4%84%E7%90%86/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -2357,8 +2561,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_8">
@@ -2369,7 +2579,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -2414,7 +2626,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2428,7 +2640,7 @@
       <span class="md-nav__icon md-icon"></span>
       目录
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
   <a href="#process" class="md-nav__link">
@@ -2732,7 +2944,7 @@
 <p>OS 实现大量程序时: 
 - <strong>Batch system(批处理系统)</strong>
 - <strong>Time-sharing system(时间共享系统)</strong>
-<img alt="" src="../../assets/868ef324d9488542a121b078.png" /></p>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/868ef324d9488542a121b078.png" data-desc-position="bottom"><img alt="" src="../../assets/868ef324d9488542a121b078.png"></a></p>
 <p><strong>进程(Process)</strong>: 执行中的程序;</p>
 <p>进程包括:
 - text section(code)
@@ -2740,14 +2952,14 @@
 - stack(function parameters, local vars, return addresses)
 - heap(dynamically allocated memory)
 - program counter
-<img alt="" src="../../assets/4bee973b09cb623eea54178d.png" /></p>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/4bee973b09cb623eea54178d.png" data-desc-position="bottom"><img alt="" src="../../assets/4bee973b09cb623eea54178d.png"></a></p>
 <p><strong>进程的状态</strong>:
 - <code>new</code>: 进程被创建
 - <code>running</code>: 指令正在执行
 - <code>ready</code>: 进程已经加载到主存中, 等待被分配一个处理器
 - <code>waiting/blocked</code>: 等待或者堵塞等待一些事件发生
 - <code>terminated</code>: 结束执行
-<img alt="" src="../../assets/1c4f6f29a5e3237ea1543390.png" /></p>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/1c4f6f29a5e3237ea1543390.png" data-desc-position="bottom"><img alt="" src="../../assets/1c4f6f29a5e3237ea1543390.png"></a></p>
 <h3 id="11-process-control-block">1.1 Process Control Block</h3>
 <p><strong>PCB</strong>: 保存了每个进程相关信息
 - Process state
@@ -2757,15 +2969,15 @@
 - Memory-management information
 - Accounting information
 - I/O status information
-<img alt="" src="../../assets/c21a85bf46f2c7c0fc7ce11e.png" /></p>
-<p><img alt="" src="../../assets/a5fc2f682cdac687e79c69f5.png" /></p>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/c21a85bf46f2c7c0fc7ce11e.png" data-desc-position="bottom"><img alt="" src="../../assets/c21a85bf46f2c7c0fc7ce11e.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/a5fc2f682cdac687e79c69f5.png" data-desc-position="bottom"><img alt="" src="../../assets/a5fc2f682cdac687e79c69f5.png"></a></p>
 <h2 id="2-process-scheduling">2. Process Scheduling</h2>
 <h3 id="21-process-scheduling-queue">2.1 Process Scheduling Queue</h3>
 <ol>
 <li><code>Job queue</code>：系统中所有进程的集合，保存<code>PCB</code></li>
 <li><code>Ready queue</code>:  内存中ready and waiting to execute 的进程集合</li>
 <li><code>Device queue</code>：等待 I/O 设备的进程 集合
-<img alt="" src="../../assets/ddaa83ea0aaaf5ab2b3726a0.png" /><img alt="" src="../../assets/5b7dc2e91e8c074ad71f5468.png" /></li>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/ddaa83ea0aaaf5ab2b3726a0.png" data-desc-position="bottom"><img alt="" src="../../assets/ddaa83ea0aaaf5ab2b3726a0.png"></a><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/5b7dc2e91e8c074ad71f5468.png" data-desc-position="bottom"><img alt="" src="../../assets/5b7dc2e91e8c074ad71f5468.png"></a></li>
 </ol>
 <h3 id="22-schedulers">2.2 Schedulers</h3>
 <ul>
@@ -2777,12 +2989,12 @@
 <p>Short-term scheduler: 选择哪个process应该被执行， 分配CPU</p>
 <ul>
 <li>被频繁调用 （ms）
-<img alt="" src="../../assets/89bbdbdea18c4b4e5351b750.png" /></li>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/89bbdbdea18c4b4e5351b750.png" data-desc-position="bottom"><img alt="" src="../../assets/89bbdbdea18c4b4e5351b750.png"></a></li>
 </ul>
 </li>
 <li>
 <p>Medium-Term Scheduling：操作系统可以暂时将某些进程从内存中换出（Swap Out），降低内存压力；在合适的时候再换入（Swap In），使其重新参与调度
-<img alt="" src="../../assets/49807cb89556b62639e95093.png" /></p>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/49807cb89556b62639e95093.png" data-desc-position="bottom"><img alt="" src="../../assets/49807cb89556b62639e95093.png"></a></p>
 </li>
 </ul>
 <p>Process 可以分为：
@@ -2812,24 +3024,28 @@
 <p>UNIX examples：
 - <strong>fork</strong>：创建新线程
 - <strong>exec</strong>：在fork之后， 用新程序代替现在Children Process 的内存空间
-<img alt="" src="../../assets/aab047b7a883416ec6145c25.png" /></p>
-<p><img alt="" src="../../assets/11c0845a33b196d0262b7ccc.png" /></p>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/aab047b7a883416ec6145c25.png" data-desc-position="bottom"><img alt="" src="../../assets/aab047b7a883416ec6145c25.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/11c0845a33b196d0262b7ccc.png" data-desc-position="bottom"><img alt="" src="../../assets/11c0845a33b196d0262b7ccc.png"></a></p>
 <h2 id="4-cooperation-processes">4. Cooperation Processes</h2>
 <p>independent process：不会影响其它进程，也不会被其它进程影响</p>
 <p>cooperation process：可能影响其它进程，也可能被其它进程影响</p>
-<p><img alt="689" src="data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb\(13%2C%2013%2C%2013\)%22%20viewBox%3D%220%200%20340%20108%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%223%22%20y%3D%2220%22%20width%3D%22110%22%20height%3D%2264%22%20rx%3D%228%22%20fill%3D%22%23DCEBFF%22%20stroke%3D%22%2380A8D9%22%2F%3E%3Ctext%20x%3D%2258%22%20y%3D%2243%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20font-weight%3D%22600%22%20fill%3D%22%23244A76%22%3EProcess%20P1%3C%2Ftext%3E%3Ctext%20x%3D%2258%22%20y%3D%2262%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22%23244A76%22%3E%E8%AF%BB%E5%8F%96%E6%96%87%E4%BB%B6%3C%2Ftext%3E%3Cpath%20d%3D%22M113%2052%20H224%20M217%2047%20L224%2052%20L217%2057%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.6%22%2F%3E%3Ctext%20x%3D%22169%22%20y%3D%2241%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E6%95%B0%E6%8D%AE%E4%BC%A0%E9%80%92%3C%2Ftext%3E%3Crect%20x%3D%22225%22%20y%3D%2220%22%20width%3D%22112%22%20height%3D%2264%22%20rx%3D%228%22%20fill%3D%22%23DDF3E6%22%20stroke%3D%22%237CB898%22%2F%3E%3Ctext%20x%3D%22281%22%20y%3D%2243%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20font-weight%3D%22600%22%20fill%3D%22%23275F45%22%3EProcess%20P2%3C%2Ftext%3E%3Ctext%20x%3D%22281%22%20y%3D%2262%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22%23275F45%22%3E%E5%88%86%E6%9E%90%E6%95%B0%E6%8D%AE%3C%2Ftext%3E%3C%2Fsvg%3E" /></p>
+<p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb\(13%2C%2013%2C%2013\)%22%20viewBox%3D%220%200%20340%20108%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%223%22%20y%3D%2220%22%20width%3D%22110%22%20height%3D%2264%22%20rx%3D%228%22%20fill%3D%22%23DCEBFF%22%20stroke%3D%22%2380A8D9%22%2F%3E%3Ctext%20x%3D%2258%22%20y%3D%2243%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20font-weight%3D%22600%22%20fill%3D%22%23244A76%22%3EProcess%20P1%3C%2Ftext%3E%3Ctext%20x%3D%2258%22%20y%3D%2262%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22%23244A76%22%3E%E8%AF%BB%E5%8F%96%E6%96%87%E4%BB%B6%3C%2Ftext%3E%3Cpath%20d%3D%22M113%2052%20H224%20M217%2047%20L224%2052%20L217%2057%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.6%22%2F%3E%3Ctext%20x%3D%22169%22%20y%3D%2241%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E6%95%B0%E6%8D%AE%E4%BC%A0%E9%80%92%3C%2Ftext%3E%3Crect%20x%3D%22225%22%20y%3D%2220%22%20width%3D%22112%22%20height%3D%2264%22%20rx%3D%228%22%20fill%3D%22%23DDF3E6%22%20stroke%3D%22%237CB898%22%2F%3E%3Ctext%20x%3D%22281%22%20y%3D%2243%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20font-weight%3D%22600%22%20fill%3D%22%23275F45%22%3EProcess%20P2%3C%2Ftext%3E%3Ctext%20x%3D%22281%22%20y%3D%2262%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22%23275F45%22%3E%E5%88%86%E6%9E%90%E6%95%B0%E6%8D%AE%3C%2Ftext%3E%3C%2Fsvg%3E" data-desc-position="bottom"><img alt="689" src="data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb\(13%2C%2013%2C%2013\)%22%20viewBox%3D%220%200%20340%20108%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%223%22%20y%3D%2220%22%20width%3D%22110%22%20height%3D%2264%22%20rx%3D%228%22%20fill%3D%22%23DCEBFF%22%20stroke%3D%22%2380A8D9%22%2F%3E%3Ctext%20x%3D%2258%22%20y%3D%2243%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20font-weight%3D%22600%22%20fill%3D%22%23244A76%22%3EProcess%20P1%3C%2Ftext%3E%3Ctext%20x%3D%2258%22%20y%3D%2262%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22%23244A76%22%3E%E8%AF%BB%E5%8F%96%E6%96%87%E4%BB%B6%3C%2Ftext%3E%3Cpath%20d%3D%22M113%2052%20H224%20M217%2047%20L224%2052%20L217%2057%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.6%22%2F%3E%3Ctext%20x%3D%22169%22%20y%3D%2241%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E6%95%B0%E6%8D%AE%E4%BC%A0%E9%80%92%3C%2Ftext%3E%3Crect%20x%3D%22225%22%20y%3D%2220%22%20width%3D%22112%22%20height%3D%2264%22%20rx%3D%228%22%20fill%3D%22%23DDF3E6%22%20stroke%3D%22%237CB898%22%2F%3E%3Ctext%20x%3D%22281%22%20y%3D%2243%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20font-weight%3D%22600%22%20fill%3D%22%23275F45%22%3EProcess%20P2%3C%2Ftext%3E%3Ctext%20x%3D%22281%22%20y%3D%2262%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22%23275F45%22%3E%E5%88%86%E6%9E%90%E6%95%B0%E6%8D%AE%3C%2Ftext%3E%3C%2Fsvg%3E"></a></p>
 <h3 id="41-producer-consumer-problem">4.1 Producer-Consumer Problem</h3>
-<p><img alt="696" src="data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb\(13%2C%2013%2C%2013\)%22%20viewBox%3D%220%200%20340%20120%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%222%22%20y%3D%2228%22%20width%3D%2292%22%20height%3D%2256%22%20rx%3D%228%22%20fill%3D%22%23DDEBFF%22%20stroke%3D%22%2387A9D6%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2250%22%20text-anchor%3D%22middle%22%20fill%3D%22%23284A77%22%20font-size%3D%2212%22%20font-weight%3D%22600%22%3EProducer%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%2268%22%20text-anchor%3D%22middle%22%20fill%3D%22%23284A77%22%20font-size%3D%2210%22%3E%E7%94%9F%E4%BA%A7%E6%95%B0%E6%8D%AE%3C%2Ftext%3E%3Crect%20x%3D%22118%22%20y%3D%2228%22%20width%3D%22105%22%20height%3D%2256%22%20rx%3D%228%22%20fill%3D%22%23FFF0D5%22%20stroke%3D%22%23D8AF6F%22%2F%3E%3Crect%20x%3D%22124%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23E7B86F%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22148%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23E7B86F%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22172%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23E7B86F%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22196%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23FFFFFF%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22248%22%20y%3D%2228%22%20width%3D%2290%22%20height%3D%2256%22%20rx%3D%228%22%20fill%3D%22%23DDF3E6%22%20stroke%3D%22%2388B99D%22%2F%3E%3Ctext%20x%3D%22293%22%20y%3D%2250%22%20text-anchor%3D%22middle%22%20fill%3D%22%23265C43%22%20font-size%3D%2212%22%20font-weight%3D%22600%22%3EConsumer%3C%2Ftext%3E%3Ctext%20x%3D%22293%22%20y%3D%2268%22%20text-anchor%3D%22middle%22%20fill%3D%22%23265C43%22%20font-size%3D%2210%22%3E%E6%B6%88%E8%B4%B9%E6%95%B0%E6%8D%AE%3C%2Ftext%3E%3Cpath%20d%3D%22M94%2056%20H115%20M109%2051%20L115%2056%20L109%2061%20M223%2056%20H245%20M239%2051%20L245%2056%20L239%2061%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.6%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%20font-size%3D%2212%22%3EBuffer%EF%BC%88%E7%BC%93%E5%86%B2%E5%8C%BA%EF%BC%89%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22107%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%20font-size%3D%2211%22%3E%E7%94%9F%E4%BA%A7%20%E2%86%92%20%E5%AD%98%E5%85%A5%E7%BC%93%E5%86%B2%E5%8C%BA%20%E2%86%92%20%E5%8F%96%E5%87%BA%E6%B6%88%E8%B4%B9%3C%2Ftext%3E%3C%2Fsvg%3E" />
+<p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb\(13%2C%2013%2C%2013\)%22%20viewBox%3D%220%200%20340%20120%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%222%22%20y%3D%2228%22%20width%3D%2292%22%20height%3D%2256%22%20rx%3D%228%22%20fill%3D%22%23DDEBFF%22%20stroke%3D%22%2387A9D6%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2250%22%20text-anchor%3D%22middle%22%20fill%3D%22%23284A77%22%20font-size%3D%2212%22%20font-weight%3D%22600%22%3EProducer%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%2268%22%20text-anchor%3D%22middle%22%20fill%3D%22%23284A77%22%20font-size%3D%2210%22%3E%E7%94%9F%E4%BA%A7%E6%95%B0%E6%8D%AE%3C%2Ftext%3E%3Crect%20x%3D%22118%22%20y%3D%2228%22%20width%3D%22105%22%20height%3D%2256%22%20rx%3D%228%22%20fill%3D%22%23FFF0D5%22%20stroke%3D%22%23D8AF6F%22%2F%3E%3Crect%20x%3D%22124%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23E7B86F%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22148%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23E7B86F%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22172%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23E7B86F%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22196%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23FFFFFF%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22248%22%20y%3D%2228%22%20width%3D%2290%22%20height%3D%2256%22%20rx%3D%228%22%20fill%3D%22%23DDF3E6%22%20stroke%3D%22%2388B99D%22%2F%3E%3Ctext%20x%3D%22293%22%20y%3D%2250%22%20text-anchor%3D%22middle%22%20fill%3D%22%23265C43%22%20font-size%3D%2212%22%20font-weight%3D%22600%22%3EConsumer%3C%2Ftext%3E%3Ctext%20x%3D%22293%22%20y%3D%2268%22%20text-anchor%3D%22middle%22%20fill%3D%22%23265C43%22%20font-size%3D%2210%22%3E%E6%B6%88%E8%B4%B9%E6%95%B0%E6%8D%AE%3C%2Ftext%3E%3Cpath%20d%3D%22M94%2056%20H115%20M109%2051%20L115%2056%20L109%2061%20M223%2056%20H245%20M239%2051%20L245%2056%20L239%2061%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.6%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%20font-size%3D%2212%22%3EBuffer%EF%BC%88%E7%BC%93%E5%86%B2%E5%8C%BA%EF%BC%89%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22107%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%20font-size%3D%2211%22%3E%E7%94%9F%E4%BA%A7%20%E2%86%92%20%E5%AD%98%E5%85%A5%E7%BC%93%E5%86%B2%E5%8C%BA%20%E2%86%92%20%E5%8F%96%E5%87%BA%E6%B6%88%E8%B4%B9%3C%2Ftext%3E%3C%2Fsvg%3E" data-desc-position="bottom"><img alt="696" src="data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb\(13%2C%2013%2C%2013\)%22%20viewBox%3D%220%200%20340%20120%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%222%22%20y%3D%2228%22%20width%3D%2292%22%20height%3D%2256%22%20rx%3D%228%22%20fill%3D%22%23DDEBFF%22%20stroke%3D%22%2387A9D6%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2250%22%20text-anchor%3D%22middle%22%20fill%3D%22%23284A77%22%20font-size%3D%2212%22%20font-weight%3D%22600%22%3EProducer%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%2268%22%20text-anchor%3D%22middle%22%20fill%3D%22%23284A77%22%20font-size%3D%2210%22%3E%E7%94%9F%E4%BA%A7%E6%95%B0%E6%8D%AE%3C%2Ftext%3E%3Crect%20x%3D%22118%22%20y%3D%2228%22%20width%3D%22105%22%20height%3D%2256%22%20rx%3D%228%22%20fill%3D%22%23FFF0D5%22%20stroke%3D%22%23D8AF6F%22%2F%3E%3Crect%20x%3D%22124%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23E7B86F%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22148%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23E7B86F%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22172%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23E7B86F%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22196%22%20y%3D%2243%22%20width%3D%2221%22%20height%3D%2226%22%20rx%3D%222%22%20fill%3D%22%23FFFFFF%22%20stroke%3D%22%23C39959%22%2F%3E%3Crect%20x%3D%22248%22%20y%3D%2228%22%20width%3D%2290%22%20height%3D%2256%22%20rx%3D%228%22%20fill%3D%22%23DDF3E6%22%20stroke%3D%22%2388B99D%22%2F%3E%3Ctext%20x%3D%22293%22%20y%3D%2250%22%20text-anchor%3D%22middle%22%20fill%3D%22%23265C43%22%20font-size%3D%2212%22%20font-weight%3D%22600%22%3EConsumer%3C%2Ftext%3E%3Ctext%20x%3D%22293%22%20y%3D%2268%22%20text-anchor%3D%22middle%22%20fill%3D%22%23265C43%22%20font-size%3D%2210%22%3E%E6%B6%88%E8%B4%B9%E6%95%B0%E6%8D%AE%3C%2Ftext%3E%3Cpath%20d%3D%22M94%2056%20H115%20M109%2051%20L115%2056%20L109%2061%20M223%2056%20H245%20M239%2051%20L245%2056%20L239%2061%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.6%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%20font-size%3D%2212%22%3EBuffer%EF%BC%88%E7%BC%93%E5%86%B2%E5%8C%BA%EF%BC%89%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22107%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%20font-size%3D%2211%22%3E%E7%94%9F%E4%BA%A7%20%E2%86%92%20%E5%AD%98%E5%85%A5%E7%BC%93%E5%86%B2%E5%8C%BA%20%E2%86%92%20%E5%8F%96%E5%87%BA%E6%B6%88%E8%B4%B9%3C%2Ftext%3E%3C%2Fsvg%3E"></a>
 Buffer：
 - Bounded
 - Unbounded
-<img alt="" src="../../assets/ea0ec86813c52b9d643d9797.png" /></p>
-<blockquote>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/ea0ec86813c52b9d643d9797.png" data-desc-position="bottom"><img alt="" src="../../assets/ea0ec86813c52b9d643d9797.png"></a></p>
+<div class="admonition info">
+<p class="admonition-title">环形缓冲区指针</p>
 <p><code>in</code>: 下一次写入位置
 <code>out</code>: 下一次读取位置</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">保留一个空位的原因</p>
 <p>保留一个位置, 用于区分缓冲区空与缓冲区满</p>
-</blockquote>
-<p><img alt="" src="../../assets/75404bf65d22a47645ed895b.png" /></p>
+</div>
+<p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/75404bf65d22a47645ed895b.png" data-desc-position="bottom"><img alt="" src="../../assets/75404bf65d22a47645ed895b.png"></a></p>
 <h2 id="5-interprocess-communicationipc">5. Interprocess Communication，IPC</h2>
 <p><strong>IPC</strong>: 操作系统提供的进程 交流 和 异步 的 <strong>mechanism</strong></p>
 <p>两种 models：
@@ -2837,7 +3053,7 @@ Buffer：
     - <strong>send</strong> and <strong>receive</strong>
     - 先建立 <strong>communication link</strong>， 再通过 <strong>send receive</strong> 来交换信息
 - shared memory
-<img alt="" src="../../assets/271a2d8b8972f6ead4828fda.png" /></p>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/271a2d8b8972f6ead4828fda.png" data-desc-position="bottom"><img alt="" src="../../assets/271a2d8b8972f6ead4828fda.png"></a></p>
 <h3 id="51-direct-communication">5.1 Direct Communication</h3>
 <p>进程必须<strong>显式</strong>的为彼此命名
 - <code>send(P,message)</code>
@@ -2921,7 +3137,7 @@ Buffer：
 <p><strong>socket</strong> 是通信端点，由 IP 地址和端口号组合表示：</p>
 <p><code>161.25.19.8:1625</code></p>
 <p>表示主机 <code>161.25.19.8</code> 上的端口 <code>1625</code>。通信发生在一对 sockets 之间；IP 用于定位主机，port 用于定位主机上的具体服务或进程。
-<img alt="" src="../../assets/fb9553bba394be1d0e6e24c8.png" /></p>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/fb9553bba394be1d0e6e24c8.png" data-desc-position="bottom"><img alt="" src="../../assets/fb9553bba394be1d0e6e24c8.png"></a></p>
 <h3 id="62-remote-procedure-callsrpc">6.2 Remote Procedure Calls，RPC</h3>
 <p>RPC 将网络中不同进程间的交互抽象为普通的过程调用，使客户端能以“调用本地函数”的方式请求服务器执行操作。</p>
 <ul>
@@ -2930,12 +3146,12 @@ Buffer：
 <li><strong>marshalling，编组</strong>：将参数转换为适合网络传输的字节表示；接收端反向恢复参数。</li>
 </ul>
 <p>基本过程：客户端调用 stub → stub 编组参数并发送请求 → 服务器 stub 解组 → 执行实际过程 → 将结果编组并返回。
-<img alt="" src="../../assets/ea3fcec9f1c4881ad8e3fa0f.png" /></p>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/ea3fcec9f1c4881ad8e3fa0f.png" data-desc-position="bottom"><img alt="" src="../../assets/ea3fcec9f1c4881ad8e3fa0f.png"></a></p>
 <h3 id="63-remote-method-invocationrmi">6.3 Remote Method Invocation，RMI</h3>
 <p><strong>RMI</strong> 是 Java 中与 RPC 类似的机制，但它是 <strong>object-based，面向对象</strong> 的：一台机器上的 Java 程序可调用另一台机器中远程对象的方法。</p>
 <p>Java 2 v1.2 之后，RMI 不再需要 skeleton；远程调用的对象与参数仍需经过序列化/编组后传输。
-<img alt="" src="../../assets/d4401f3d596ea182c6d1a76e.png" /></p>
-<p><img alt="" src="../../assets/1438e2ee0a8fedb5c5d88f52.png" /></p>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/d4401f3d596ea182c6d1a76e.png" data-desc-position="bottom"><img alt="" src="../../assets/d4401f3d596ea182c6d1a76e.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/1438e2ee0a8fedb5c5d88f52.png" data-desc-position="bottom"><img alt="" src="../../assets/1438e2ee0a8fedb5c5d88f52.png"></a></p>
 
 
 
@@ -2943,6 +3159,27 @@ Buffer：
 
 
 
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="最后更新">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:22:58 CST">2026年12月5日</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
 
 
 
@@ -2956,15 +3193,55 @@ Buffer：
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
-          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
   回到页面顶部
 </button>
         
       </main>
       
         <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚">
+        
+          
+          <a href="../Chapter%202/" class="md-footer__link md-footer__link--prev" aria-label="上一页: Chapter 2">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                Chapter 2
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../Chapter%204/" class="md-footer__link md-footer__link--next" aria-label="下一页: Chapter 4">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                Chapter 4
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
   
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
@@ -2991,7 +3268,7 @@ Buffer：
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.top", "toc.follow", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.top", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "navigation.indexes", "navigation.footer"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
@@ -3003,5 +3280,7 @@ Buffer：
         <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

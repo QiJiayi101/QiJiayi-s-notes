@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="zh" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="zh" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -43,13 +40,9 @@
     
     
       
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
-      
     
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaiscreen.css">
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
@@ -59,7 +52,17 @@
 
     
     
-  </head>
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     
@@ -95,12 +98,12 @@
     <a href="../.." title="QiJiayi 的课程笔记" class="md-header__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -128,24 +131,24 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="查找">
         
         <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
         </button>
       </nav>
       
@@ -153,7 +156,7 @@
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             正在初始化搜索引擎
@@ -171,7 +174,7 @@
         <a href="https://github.com/QiJiayi101/QiJiayi-s-notes" title="前往仓库" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
   </div>
   <div class="md-source__repository">
     QiJiayi101/QiJiayi-s-notes
@@ -195,7 +198,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -207,7 +210,7 @@
     <a href="../.." title="QiJiayi 的课程笔记" class="md-nav__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     QiJiayi 的课程笔记
@@ -217,7 +220,7 @@
       <a href="https://github.com/QiJiayi101/QiJiayi-s-notes" title="前往仓库" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
   </div>
   <div class="md-source__repository">
     QiJiayi101/QiJiayi-s-notes
@@ -225,7 +228,7 @@
 </a>
     </div>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list" data-md-scrollfix="">
     
       
       
@@ -262,6 +265,42 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -269,11 +308,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../ADS/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -287,8 +327,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2">
@@ -299,7 +345,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -738,6 +786,24 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -745,11 +811,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked="">
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -763,8 +830,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_3">
@@ -775,7 +848,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -869,7 +944,7 @@
       <span class="md-nav__icon md-icon"></span>
       目录
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
   <a href="#instruction-set" class="md-nav__link">
@@ -1295,6 +1370,20 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -1302,11 +1391,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../CN/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1320,8 +1410,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4">
@@ -1332,7 +1428,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -1461,6 +1559,22 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -1468,11 +1582,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../Cpp/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1486,8 +1601,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_5">
@@ -1498,7 +1619,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -1655,6 +1778,28 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -1662,11 +1807,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../OS/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1680,8 +1826,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_6">
@@ -1692,7 +1844,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -1933,6 +2087,38 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -1940,11 +2126,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../DS/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1958,8 +2145,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_7">
@@ -1970,7 +2163,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -2154,7 +2349,7 @@
   <span class="md-ellipsis">
     
   
-    12. 物理存储系统&13. 数据存储结构
+    12. 物理存储系统&amp;13. 数据存储结构
   
 
     
@@ -2351,6 +2546,14 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+    
     
     
     
@@ -2358,11 +2561,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E5%9B%BE%E5%83%8F%E4%BF%A1%E6%81%AF%E5%A4%84%E7%90%86/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -2376,8 +2580,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_8">
@@ -2388,7 +2598,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -2433,7 +2645,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2449,7 +2661,7 @@
       <span class="md-nav__icon md-icon"></span>
       目录
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
   <a href="#instruction-set" class="md-nav__link">
@@ -2760,7 +2972,7 @@
 
 
 <h1 id="chapter-2">Chapter 2</h1>
-<p><img alt="" src="../../assets/c7813b4cef731ec23cc91e0d.png" /></p>
+<p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/c7813b4cef731ec23cc91e0d.png" data-desc-position="bottom"><img alt="" src="../../assets/c7813b4cef731ec23cc91e0d.png"></a></p>
 <h3 id="instruction-set">Instruction Set 指令集</h3>
 <ul>
 <li>一台计算机全部的指令合集</li>
@@ -2771,7 +2983,7 @@
 <h3 id="_1">寄存器</h3>
 <ul>
 <li>一条指令能对存放在寄存器中的数据执行算数操作
-<img alt="" src="../../assets/c44f293f9ac5e7f321e431f3.png" /></li>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/c44f293f9ac5e7f321e431f3.png" data-desc-position="bottom"><img alt="" src="../../assets/c44f293f9ac5e7f321e431f3.png"></a></li>
 </ul>
 <h3 id="_2">指令</h3>
 <ul>
@@ -2843,11 +3055,14 @@ sd    x9, 96(x22)
 <li>Decimal (十进制)</li>
 <li>Binary (二进制)</li>
 <li>Hexadecimal(十六进制)</li>
-<li>十进制与二进制转换<blockquote>
+<li>十进制与二进制转换</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">进制转换</p>
 <p>整数:除基取余,上为低位,下为高位
 小数:乘基取余,上为高位,下为地位   //小数部分可能永远不为0,此时得到一个近似值//</p>
-</blockquote>
-</li>
+</div>
+<ol>
 <li>先按简便方法将十进制转换为二进制,再按需要转换为八/十六进制</li>
 </ol>
 <h4 id="2s-complement-signed-integers"><strong>2s-complement Signed Integers 二进制补码有符号整数表示</strong></h4>
@@ -2894,7 +3109,7 @@ sd    x9, 96(x22)
 <li>指令的布局形式叫做指令格式(instruction format)</li>
 <li>设计原则3: 好的设计需要好的折中</li>
 </ul>
-<hr />
+<hr>
 <ul>
 <li><strong>R-format Instructions</strong>: 
   |funct7(功能码)|rs2|rs1|funct3|rd|opcode(操作码)|
@@ -2906,7 +3121,7 @@ sd    x9, 96(x22)
 </ul>
 </li>
 </ul>
-<hr />
+<hr>
 <ul>
 <li><strong>I-format Instructions</strong>:
   |immediate|rs1|funct3(功能码)|rd|opcode(操作码)|
@@ -2914,7 +3129,7 @@ sd    x9, 96(x22)
   |12 bits|5 bits|3 bits|5 bits|7 bits|
   |constant operand,or offset added to base address|source or base address register</li>
 </ul>
-<hr />
+<hr>
 <ul>
 <li><strong>S-format Instructions:(立即数分为两部分)</strong><ul>
 <li>常用于store指令
@@ -2924,11 +3139,11 @@ sd    x9, 96(x22)
 </ul>
 </li>
 </ul>
-<hr />
+<hr>
 <h3 id="logical-operations"><strong>Logical Operations</strong></h3>
 <ol>
 <li>Instructions for bitwise manipulation
-    <img alt="" src="../../assets/0eba5265d5353701eedfa201.png" /><ul>
+    <a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/0eba5265d5353701eedfa201.png" data-desc-position="bottom"><img alt="" src="../../assets/0eba5265d5353701eedfa201.png"></a><ul>
 <li>逻辑移位在右移时新位补零</li>
 <li>算数移位在右移时新位补符号位</li>
 </ul>
@@ -2967,31 +3182,50 @@ sd    x9, 96(x22)
 <p><mark>beq rs1, rs2, L1</mark></p>
 <ul>
 <li>if(rs==rs2) branch to instruction labeled L1</li>
-<li>PC=PC+(L1&lt;&lt;1)<blockquote>
-<p>PC为程序计数器,记录了当前程序的地址</p>
-</blockquote>
-</li>
+<li>PC=PC+(L1&lt;&lt;1)</li>
 </ul>
-<blockquote>
+<div class="admonition info">
+<p class="admonition-title">程序计数器</p>
+<p>PC为程序计数器,记录了当前程序的地址</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">理解与方法</p>
 <p>移位1与RISC-V的设计有关,地址固定为2的倍数,最后一位固定为0,为了表示更多的地址,固舍去最后一位,在计算时加上</p>
-<p>在现在的指令系统中,一条指令用一个word表示,即命令之间差四个字节,地址为4的倍数,但为了伸缩性,兼容更多的硬件(有些一条指令用一个半字表示),固移位1
-- 转化为机器码时L1会转化为指令间的距离
-    2. <mark>bne rs1, rs2, L1</mark>
-- if(rs!=rs2) branch to instruction labeled L1<br />
-<img alt="" src="../../assets/08598553fec3dcc8c9fecaaa.png" />
-    &gt;在编写汇编语言时只需用else与exit表示即可,不需要自己计算地址,汇编器会自动转化为需要的机器码
-1. Unconditional branch
-2. Compiling Loop Statements
-  <img alt="" src="../../assets/3b812c4f120f992139f8eb3a.png" />
-  - 计算地址时需要对i乘8,假设save为long long int
-1. More Conditional Operations
-    - bge
-Branch if Greater than or Equal(有符号)
-功能: if rs1 &gt;= rs2, branch to PC + offset
+</div>
+<div class="admonition tip">
+<p class="admonition-title">理解与方法</p>
+<p>在现在的指令系统中,一条指令用一个word表示,即命令之间差四个字节,地址为4的倍数,但为了伸缩性,兼容更多的硬件(有些一条指令用一个半字表示),固移位1</p>
+</div>
+<ul>
+<li>转化为机器码时L1会转化为指令间的距离<ol>
+<li><mark>bne rs1, rs2, L1</mark></li>
+</ol>
+</li>
+<li>if(rs!=rs2) branch to instruction labeled L1<br>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/08598553fec3dcc8c9fecaaa.png" data-desc-position="bottom"><img alt="" src="../../assets/08598553fec3dcc8c9fecaaa.png"></a></li>
+</ul>
+</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">理解与方法</p>
+<p>在编写汇编语言时只需用else与exit表示即可,不需要自己计算地址,汇编器会自动转化为需要的机器码</p>
+</div>
+<ol>
+<li>Unconditional branch</li>
+<li>Compiling Loop Statements
+  <a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/3b812c4f120f992139f8eb3a.png" data-desc-position="bottom"><img alt="" src="../../assets/3b812c4f120f992139f8eb3a.png"></a></li>
+<li>计算地址时需要对i乘8,假设save为long long int</li>
+<li>More Conditional Operations</li>
+<li>
+<p>bge</p>
+<div class="admonition info">
+<p class="admonition-title">概念与定义</p>
+<p>Branch if Greater than or Equal(有符号)</p>
+</div>
+<p>功能: if rs1 &gt;= rs2, branch to PC + offset
     - bgeu(无符号)
 - 基本块: 作为指令的一个序列, 编译器会识别基本块以进行优化</p>
-</blockquote>
-<hr />
+<hr>
 <h3 id="10-produre-calling">10. <strong>过程调用 Produre Calling</strong></h3>
 <div class="highlight"><pre><span></span><code>1. 调用者（主程序）需要把要传给函数的数据（即“参数”）放到函数能读到的地方。
 2. CPU 的执行流程要从主程序跳转到函数的起始地址。
@@ -3008,17 +3242,18 @@ Branch if Greater than or Equal(有符号)
 </li>
 <li>将下一条指令的地址放入x1, 然后跳转到目标地址<ol>
 <li>jump and link register(常用作返回)
-<mark>jalr</mark> x0, 0(x1)<blockquote>
-<p>x10-x17: eight parameter registers in which to pass parameters or return values.
-  x1: one return address register to return to the point of origin
+<mark>jalr</mark> x0, 0(x1)</li>
+</ol>
+</li>
+</ol>
+</li>
+</ol>
+<div class="admonition info">
+<p class="admonition-title">概念与定义</p>
+<p>x10-x17: eight parameter registers in which to pass parameters or return values.</p>
+</div>
+<p>x1: one return address register to return to the point of origin
   x2: sp, point of stack</p>
-</blockquote>
-</li>
-</ol>
-</li>
-</ol>
-</li>
-</ol>
 </li>
 <li>
 <p>Register Usage</p>
@@ -3028,39 +3263,34 @@ Branch if Greater than or Equal(有符号)
 </ul>
 </li>
 <li>x8, x9, x18-x27: saved registers<ul>
-<li>if used, the callee saves and restores them<blockquote>
-<p>callee: 被调用程序
-  caller: 主程序</p>
-</blockquote>
-</li>
+<li>if used, the callee saves and restores them</li>
 </ul>
 </li>
 </ul>
-</li>
-<li>叶过程: 不调用其他过程的过程<ul>
-<li>如果叶过程需要使用被调用者保存的寄存器或临时寄存器,它必须在使用前将其保存到栈上, 并在使用前恢复</li>
-</ul>
-</li>
-<li>非叶过程<ul>
-<li>调用其他过程的过程</li>
-<li>对于嵌套使用,caller需要保存:<ul>
-<li>自己的返回地址</li>
-<li>调用后仍需使用的任何参数和临时变量</li>
-</ul>
-</li>
-<li>调用后从栈恢复
-<img alt="" src="../../assets/58ae6a4cea56bc9aae2c375b.png" />
-<img alt="" src="../../assets/94f19c3f2589096201068245.png" /></li>
-</ul>
+<div class="admonition info">
+<p class="admonition-title">概念与定义</p>
+<p>callee: 被调用程序</p>
+</div>
+<p>caller: 主程序
+- 叶过程: 不调用其他过程的过程
+- 如果叶过程需要使用被调用者保存的寄存器或临时寄存器,它必须在使用前将其保存到栈上, 并在使用前恢复
+- 非叶过程
+- 调用其他过程的过程
+- 对于嵌套使用,caller需要保存:
+    - 自己的返回地址
+    - 调用后仍需使用的任何参数和临时变量
+- 调用后从栈恢复
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/58ae6a4cea56bc9aae2c375b.png" data-desc-position="bottom"><img alt="" src="../../assets/58ae6a4cea56bc9aae2c375b.png"></a>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/94f19c3f2589096201068245.png" data-desc-position="bottom"><img alt="" src="../../assets/94f19c3f2589096201068245.png"></a></p>
 </li>
 </ol>
-<p><img alt="" src="../../assets/f31dac545c250b8aa085f60c.png" />
+<p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/f31dac545c250b8aa085f60c.png" data-desc-position="bottom"><img alt="" src="../../assets/f31dac545c250b8aa085f60c.png"></a>
 1. The Stack
     - Caller saved
-    <img alt="" src="../../assets/f6dda4e8a0bda4d8614af4fb.png" />
+    <a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/f6dda4e8a0bda4d8614af4fb.png" data-desc-position="bottom"><img alt="" src="../../assets/f6dda4e8a0bda4d8614af4fb.png"></a>
     - Callee saved
-    <img alt="" src="../../assets/74f0078a3b6c882fd540e279.png" />
-<img alt="" src="../../assets/67241fe53b0f3be90942b27f.png" />
+    <a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/74f0078a3b6c882fd540e279.png" data-desc-position="bottom"><img alt="" src="../../assets/74f0078a3b6c882fd540e279.png"></a>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/67241fe53b0f3be90942b27f.png" data-desc-position="bottom"><img alt="" src="../../assets/67241fe53b0f3be90942b27f.png"></a>
 1. 内存布局
     - Text : program code
     - Static data: global variables
@@ -3070,7 +3300,7 @@ Branch if Greater than or Equal(有符号)
         - e.g., malloc in C
     - Stack: automatic storage
 2. Memory Organization
-<img alt="" src="../../assets/7bb470ede70cc6a65d940a79.png" /></p>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/7bb470ede70cc6a65d940a79.png" data-desc-position="bottom"><img alt="" src="../../assets/7bb470ede70cc6a65d940a79.png"></a></p>
 <h3 id="11-32-bit-constants">11. <strong>32-bit Constants</strong></h3>
 <ul>
 <li><code>lui rd, constant</code><ul>
@@ -3078,7 +3308,7 @@ Branch if Greater than or Equal(有符号)
 <li>Extends bit 31 to bits[63:32]</li>
 <li>Clears bits[11:0] of rd to 0 </li>
 <li>e.g., 将一个32位的数字放入一个寄存器中:
-<img alt="" src="../../assets/0a819bd0ebda8287739f6405.png" /></li>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/0a819bd0ebda8287739f6405.png" data-desc-position="bottom"><img alt="" src="../../assets/0a819bd0ebda8287739f6405.png"></a></li>
 </ul>
 </li>
 </ul>
@@ -3108,21 +3338,24 @@ Branch if Greater than or Equal(有符号)
 <li>Register addressing</li>
 <li>Base addressing</li>
 <li>PC-relative addressing
-<img alt="" src="../../assets/f7381d37ba7008ab2217f2ea.png" /><img alt="" src="../../assets/dc3c04ad70e109f8a27473b0.png" />、</li>
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/f7381d37ba7008ab2217f2ea.png" data-desc-position="bottom"><img alt="" src="../../assets/f7381d37ba7008ab2217f2ea.png"></a><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/dc3c04ad70e109f8a27473b0.png" data-desc-position="bottom"><img alt="" src="../../assets/dc3c04ad70e109f8a27473b0.png"></a>、</li>
 </ol>
 <h3 id="14-synchronization">14. <strong>Synchronization 同步</strong></h3>
 <ul>
 <li>Two processors sharing an area of memory</li>
-<li>Hardware support required<ul>
-<li>Atomic read/write memory operation 原子兑换操作<blockquote>
-<p>原子性即不可分割的</p>
-</blockquote>
-</li>
+<li>
+<p>Hardware support required</p>
+<ul>
+<li>Atomic read/write memory operation 原子兑换操作</li>
 </ul>
-</li>
+<div class="admonition info">
+<p class="admonition-title">原子性</p>
+<p>原子性即不可分割的</p>
+</div>
+<ul>
 <li>Could be a single instruction or an atomic pair of instructions
-    e.g. atomic swap of register and memory
-<img alt="" src="../../assets/3349b585312e73bca5e737de.png" />
+e.g. atomic swap of register and memory
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/3349b585312e73bca5e737de.png" data-desc-position="bottom"><img alt="" src="../../assets/3349b585312e73bca5e737de.png"></a>
 Example 1: atomic swap
 <div class="highlight"><pre><span></span><code>again:
     lr.d x10, (x20)
@@ -3130,12 +3363,15 @@ Example 1: atomic swap
     bne x11, x0, again
     addi x23, x10, 0
 </code></pre></div>
-Example 2: lock<blockquote>
-<p>1表示加锁, 0表示未加锁</p>
-</blockquote>
+Example 2: lock</li>
+</ul>
 </li>
 </ul>
-<p><div class="highlight"><pre><span></span><code>    addi x12, x0, 1 //copy locked value
+<div class="admonition info">
+<p class="admonition-title">概念与定义</p>
+<p>1表示加锁, 0表示未加锁</p>
+</div>
+<p></p><div class="highlight"><pre><span></span><code>    addi x12, x0, 1 //copy locked value
 again:
     lr.d x10, (x20)  // read lock
     bne x10, x0, again
@@ -3143,17 +3379,18 @@ again:
     bne x11, x0, again
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>    sd x0, 0(x20)   //Unlock
-</code></pre></div></p>
+</code></pre></div><p></p>
 <h3 id="15-pseudo-instruction">15. <strong>Pseudo instruction</strong></h3>
 <ul>
 <li>指令系统中没有的指令, 但是可以被汇编器翻译成一条或多条真实的指令</li>
 <li>e.g.<ol>
 <li><code>Mv x10, x11 // x10 = x11</code> = <code>Add x10, x11, x0</code></li>
-<li>add x9, x10, 15
-    &gt; RISC-V汇编器不要求指定指令的立即数版本,它会生成正确的操作码</li>
-</ol>
-</li>
-</ul>
+<li>
+<p>add x9, x10, 15</p>
+<div class="admonition tip">
+<p class="admonition-title">理解与方法</p>
+<p>RISC-V汇编器不要求指定指令的立即数版本,它会生成正确的操作码</p>
+</div>
 <h3 id="16-linking">16. <strong>Linking</strong></h3>
 <ol>
 <li>Static linking<ul>
@@ -3167,6 +3404,10 @@ again:
 </ul>
 </li>
 </ol>
+</li>
+</ol>
+</li>
+</ul>
 
 
 
@@ -3174,6 +3415,27 @@ again:
 
 
 
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="最后更新">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:22:58 CST">2026年12月5日</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
 
 
 
@@ -3187,15 +3449,55 @@ again:
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
-          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
   回到页面顶部
 </button>
         
       </main>
       
         <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚">
+        
+          
+          <a href="../chapter%201%20%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%8A%BD%E8%B1%A1%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E6%8A%80%E6%9C%AF/" class="md-footer__link md-footer__link--prev" aria-label="上一页: chapter 1 计算机抽象以及相关技术">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                chapter 1 计算机抽象以及相关技术
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../chapter%203%20Arithmetic%20for%20Computers/" class="md-footer__link md-footer__link--next" aria-label="下一页: chapter 3 Arithmetic for Computers">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                chapter 3 Arithmetic for Computers
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
   
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
@@ -3222,7 +3524,7 @@ again:
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.top", "toc.follow", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.top", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "navigation.indexes", "navigation.footer"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
@@ -3234,5 +3536,7 @@ again:
         <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

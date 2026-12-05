@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="zh" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="zh" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -43,13 +40,9 @@
     
     
       
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
-      
     
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaiscreen.css">
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
@@ -59,7 +52,17 @@
 
     
     
-  </head>
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     
@@ -95,12 +98,12 @@
     <a href="../.." title="QiJiayi 的课程笔记" class="md-header__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -128,24 +131,24 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="查找">
         
         <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
         </button>
       </nav>
       
@@ -153,7 +156,7 @@
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             正在初始化搜索引擎
@@ -171,7 +174,7 @@
         <a href="https://github.com/QiJiayi101/QiJiayi-s-notes" title="前往仓库" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
   </div>
   <div class="md-source__repository">
     QiJiayi101/QiJiayi-s-notes
@@ -195,7 +198,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -207,7 +210,7 @@
     <a href="../.." title="QiJiayi 的课程笔记" class="md-nav__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     QiJiayi 的课程笔记
@@ -217,7 +220,7 @@
       <a href="https://github.com/QiJiayi101/QiJiayi-s-notes" title="前往仓库" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
   </div>
   <div class="md-source__repository">
     QiJiayi101/QiJiayi-s-notes
@@ -225,7 +228,7 @@
 </a>
     </div>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list" data-md-scrollfix="">
     
       
       
@@ -262,6 +265,42 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -269,11 +308,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../ADS/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -287,8 +327,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_2">
@@ -299,7 +345,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -736,6 +784,24 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -743,11 +809,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -761,8 +828,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_3">
@@ -773,7 +846,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -958,6 +1033,20 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -965,11 +1054,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../CN/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -983,8 +1073,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4">
@@ -995,7 +1091,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -1124,6 +1222,22 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -1131,11 +1245,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../Cpp/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1149,8 +1264,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_5">
@@ -1161,7 +1282,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -1318,6 +1441,28 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -1325,11 +1470,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../OS/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1343,8 +1489,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_6">
@@ -1355,7 +1507,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -1598,6 +1752,38 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
     
     
     
@@ -1605,11 +1791,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked="">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1623,8 +1810,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_7">
@@ -1635,7 +1828,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -1841,7 +2036,7 @@
       <span class="md-nav__icon md-icon"></span>
       目录
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
   <a href="#1-first-normal-form" class="md-nav__link">
@@ -2116,7 +2311,7 @@
   <span class="md-ellipsis">
     
   
-    12. 物理存储系统&13. 数据存储结构
+    12. 物理存储系统&amp;13. 数据存储结构
   
 
     
@@ -2313,6 +2508,14 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+    
     
     
     
@@ -2320,11 +2523,12 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../%E5%9B%BE%E5%83%8F%E4%BF%A1%E6%81%AF%E5%A4%84%E7%90%86/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -2338,8 +2542,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_8">
@@ -2350,7 +2560,9 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
             
               
                 
@@ -2395,7 +2607,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2411,7 +2623,7 @@
       <span class="md-nav__icon md-icon"></span>
       目录
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
   <a href="#1-first-normal-form" class="md-nav__link">
@@ -2684,7 +2896,7 @@
 
 
 <h1 id="relational-database-design">Relational Database Design</h1>
-<p><img alt="image-20260420211126507" src="../../assets/b0b68ef045fc2e5e2fa4ebb9.png" /></p>
+<p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/b0b68ef045fc2e5e2fa4ebb9.png" data-desc-position="bottom"><img alt="image-20260420211126507" src="../../assets/b0b68ef045fc2e5e2fa4ebb9.png"></a></p>
 <h2 id="1-first-normal-form">1. First Normal Form 第一范式</h2>
 <p>如果域的元素被认为是不可分割的单位，则该域是 <strong>原子的</strong>。</p>
 <ul>
@@ -2723,7 +2935,7 @@
 $$
 R = R_1 \cup R_2
 $$
-<strong>无损连接分解</strong>: <img alt="image-20260420215353355" src="../../assets/9ade8ee3adb582e3e6c71a63.png" /></p>
+<strong>无损连接分解</strong>: <a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/9ade8ee3adb582e3e6c71a63.png" data-desc-position="bottom"><img alt="image-20260420215353355" src="../../assets/9ade8ee3adb582e3e6c71a63.png"></a></p>
 <p>目标 — 为以下内容设计一个理论</p>
 <ul>
 <li>
@@ -2760,7 +2972,7 @@ $$
 <ol>
 <li>在给定函数依赖集合 F 下, 测试关系是否是合法的</li>
 <li>
-<p>如果关系r是合法的, 称作<strong>r satisfies F</strong><img alt="image-20260421105725573" src="../../assets/7d64e81d0e45c50d246627ff.png" /></p>
+<p>如果关系r是合法的, 称作<strong>r satisfies F</strong><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/7d64e81d0e45c50d246627ff.png" data-desc-position="bottom"><img alt="image-20260421105725573" src="../../assets/7d64e81d0e45c50d246627ff.png"></a></p>
 </li>
 <li>
 <p>通过函数依赖, 为关系集(schema)指明<strong>完整性约束</strong></p>
@@ -2776,7 +2988,7 @@ $$
 <ul>
 <li>如果一个函数依赖满足所有关系, 则它是<strong>平凡的(trival)</strong></li>
 <li>例如 <span class="arithmatex">\(A\rightarrow A\)</span></li>
-<li>一般的, 如果<span class="arithmatex">\(\beta \subseteq \alpha\)</span>, 则<span class="arithmatex">\(\alpha \rightarrow \beta\)</span> 是平凡的; 否则, 它是不平凡的<img alt="image-20260421111307584" src="../../assets/ece773531efd680eba5c7077.png" /></li>
+<li>一般的, 如果<span class="arithmatex">\(\beta \subseteq \alpha\)</span>, 则<span class="arithmatex">\(\alpha \rightarrow \beta\)</span> 是平凡的; 否则, 它是不平凡的<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/ece773531efd680eba5c7077.png" data-desc-position="bottom"><img alt="image-20260421111307584" src="../../assets/ece773531efd680eba5c7077.png"></a></li>
 </ul>
 <h3 id="32-closure-of-a-set-of-functional-dependencies">3.2. Closure of a Set of Functional Dependencies 函数依赖集的闭包</h3>
 <p>给定<strong>函数依赖集合 F</strong>, 存在其它一些由 <strong>F 逻辑蕴含</strong> 的函数依赖</p>
@@ -2827,7 +3039,7 @@ $$
 </li>
 </ul>
 <h3 id="33-closure-of-attribute-sets">3.3. Closure of Attribute Sets 属性集的闭包</h3>
-<p><img alt="image-20260421114943265" src="../../assets/42b09ecc1a36af9ae0e73c8f.png" /></p>
+<p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/42b09ecc1a36af9ae0e73c8f.png" data-desc-position="bottom"><img alt="image-20260421114943265" src="../../assets/42b09ecc1a36af9ae0e73c8f.png"></a></p>
 <p><strong>定义</strong>: 对于给定属性集<span class="arithmatex">\(\alpha\)</span>, 在F下由<span class="arithmatex">\(\alpha\)</span>所直接或间接函数决定的属性集合称为<span class="arithmatex">\(\alpha^+\)</span></p>
 <ul>
 <li>测试<span class="arithmatex">\(\alpha \rightarrow \beta\)</span>在<span class="arithmatex">\(F^+\)</span>中, <span class="arithmatex">\(\Leftrightarrow\)</span> <span class="arithmatex">\(\beta\subseteq\alpha^+\)</span></li>
@@ -2845,10 +3057,11 @@ $$
 <ul>
 <li>没有冗余的FD, 且没有冗余的FD部分, 即不包含任何外来属性</li>
 </ul>
-<blockquote>
+<div class="admonition info">
+<p class="admonition-title">外来属性</p>
 <p><strong>外来属性 (Extraneous Attribute)：</strong> 指一个函数依赖 <span class="arithmatex">\(X \to Y\)</span> 中，如果移除 <span class="arithmatex">\(X\)</span> 中的某个属性 <span class="arithmatex">\(A\)</span>（变成 <span class="arithmatex">\(X - \{A\}\)</span>），或者移除 <span class="arithmatex">\(Y\)</span> 中的某个属性 <span class="arithmatex">\(B\)</span>（变成 <span class="arithmatex">\(Y - \{B\}\)</span>），且移除后所得到的函数依赖仍然可以从原始函数依赖集推导出来，那么 <span class="arithmatex">\(A\)</span> 或 <span class="arithmatex">\(B\)</span> 就是外来属性。规范覆盖要求左侧和右侧都没有这样的外来属性。</p>
 <p>形式化表示: <span class="arithmatex">\(F' = (F-\{\alpha\rightarrow \beta\})\cup\{(\alpha-A)\rightarrow\beta\}\)</span>, 其中F'与F等价, 即说明A是α中的外来属性</p>
-</blockquote>
+</div>
 <ul>
 <li>每个函数依赖的左侧是唯一的</li>
 </ul>
@@ -2861,10 +3074,10 @@ $$
 <p>函数依赖集可能包含<strong>冗余依赖</strong>, 这些依赖可以从其它依赖中推断出来</p>
 </li>
 <li>
-<p>部分函数依赖的<strong>左侧</strong>可能是冗余的 <span class="arithmatex">\(\Rightarrow\)</span> 外来属性<img alt="image-20260421135240377" src="../../assets/de443425788c4189f9582070.png" /></p>
+<p>部分函数依赖的<strong>左侧</strong>可能是冗余的 <span class="arithmatex">\(\Rightarrow\)</span> 外来属性<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/de443425788c4189f9582070.png" data-desc-position="bottom"><img alt="image-20260421135240377" src="../../assets/de443425788c4189f9582070.png"></a></p>
 </li>
 <li>
-<p>部分函数依赖的<strong>右侧</strong>可能是冗余的<img alt="image-20260421135311111" src="../../assets/c68b7f964861f5b9a56532bf.png" /></p>
+<p>部分函数依赖的<strong>右侧</strong>可能是冗余的<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/c68b7f964861f5b9a56532bf.png" data-desc-position="bottom"><img alt="image-20260421135311111" src="../../assets/c68b7f964861f5b9a56532bf.png"></a></p>
 </li>
 </ul>
 <h2 id="4-decomposition">4. Decomposition 分解</h2>
@@ -2897,18 +3110,20 @@ $$
 </li>
 </ol>
 <h2 id="5-boyee-codd-normal-form">5. Boyee-Codd Normal Form</h2>
-<blockquote>
+<div class="admonition tip">
+<p class="admonition-title">理解与方法</p>
 <p><strong>关系模式</strong>是基础，它定义了可以存储的数据结构。<strong>函数依赖集</strong>是对这种数据结构的约束。<strong>BCNF</strong> 则是衡量这种数据结构在满足约束的情况下，是否存在冗余和异常的一个“质量标准”。</p>
-</blockquote>
+</div>
 <p><strong>定义</strong>: 一个处于BCNF中的关系模式 R, 对于函数依赖集F来说, 如果对于<span class="arithmatex">\(F^+\)</span>中<strong>所有形如<span class="arithmatex">\(\alpha \rightarrow \beta\)</span>的函数依赖</strong>, 以下条件至少有一个成立:</p>
 <ul>
 <li><span class="arithmatex">\(\alpha \rightarrow \beta\)</span>是平凡的</li>
 <li><span class="arithmatex">\(\alpha\)</span> 是 R 的超键</li>
 </ul>
 <p>任何两个属性的关系范式都处于BCNF</p>
-<blockquote>
+<div class="admonition tip">
+<p class="admonition-title">BCNF 判定范围</p>
 <p>可以在F下判别R是否违反BCNF, 但必须在F+下判别R的分解式是否违反BCNF</p>
-</blockquote>
+</div>
 <p>不能总是满足所有三个设计目标:</p>
 <ul>
 <li>无损链接</li>
@@ -2960,17 +3175,18 @@ $$
     -- 确保无损连接
 </code></pre></div>
 <h2 id="7-mutivalued-dependencies">7. Mutivalued Dependencies 多值依赖</h2>
-<blockquote>
+<div class="admonition example">
+<p class="admonition-title">示例</p>
 <p>对于 classes(course, teacher, book), 其处于BCNF, 但是由于 teacher 和 book 是多值属性, 所以可能会导致冗余 与 插入异常</p>
 <p>所以最好将其分解为 teaches(course, teacher) , book (course, book)</p>
-</blockquote>
+</div>
 <p><strong>多值依赖 定义</strong>: 对于关系模式 R , <span class="arithmatex">\(\alpha,\beta \subseteq R\)</span>, 若 存在多值依赖 <span class="arithmatex">\(\alpha\rightarrow\rightarrow \beta\)</span>:</p>
 <ul>
 <li>对于 <code>α</code> 的<strong>任何一个特定值</strong>（比如 "数据库" 课程），它所关联的 <code>β</code> 值（比如 "Avi" 老师和 "Hank" 老师）</li>
 <li>和它所关联的 <code>Z</code> 值（比如 "DB Concepts" 和 "DB System (Ullman)" 两本书）是<strong>完全独立</strong>的。</li>
 <li><strong>这意味着什么？</strong> 这意味着 <code>α</code> 的每一个值所对应的 <code>β</code> 的每一个值，都必须和 <code>α</code> 的每一个值所对应的 <code>Z</code> 的每一个值<strong>组合出现</strong>。</li>
 </ul>
-<p><strong>表格表示</strong>:<img alt="image-20260423194740723" src="../../assets/6072c80cdba69c839210590c.png" /></p>
+<p><strong>表格表示</strong>:<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/6072c80cdba69c839210590c.png" data-desc-position="bottom"><img alt="image-20260423194740723" src="../../assets/6072c80cdba69c839210590c.png"></a></p>
 <p>若<span class="arithmatex">\(\beta\subseteq\alpha\)</span> 或者 <span class="arithmatex">\(\alpha\cup\beta = R\)</span>, 那么多值依赖是<strong>平凡的</strong></p>
 <p>若将关系 R 分为 Y Z W 三个部分, 若<span class="arithmatex">\(Y\rightarrow\rightarrow Z\)</span>, 那么 <span class="arithmatex">\(Y\rightarrow\rightarrow W\)</span></p>
 <p>若<span class="arithmatex">\(\alpha\rightarrow\beta\)</span>, 那么<span class="arithmatex">\(\alpha\rightarrow\rightarrow \beta\)</span></p>
@@ -3016,14 +3232,14 @@ $$
 <p>当 E-R 图经过精心设计，** **正确识别了所有实体时，从 E-R 图生成的表应该不需要进一步规范化</p>
 </li>
 <li>
-<p>然而，在实际（不完美）的设计中，实体中非键属性之间可能存在函数<img alt="image-20260423205629599" src="../../assets/eafb4ba5e4eec96aeeeaf726.png" /></p>
+<p>然而，在实际（不完美）的设计中，实体中非键属性之间可能存在函数<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/eafb4ba5e4eec96aeeeaf726.png" data-desc-position="bottom"><img alt="image-20260423205629599" src="../../assets/eafb4ba5e4eec96aeeeaf726.png"></a></p>
 </li>
 <li>
 <p>关系集（relationship set）中<strong>非键属性的函数依赖</strong>(非键属性决定了实体中另一个非键属性)是可能的，但很少见 --- 大多数关系是二元的</p>
 </li>
 </ul>
 <h3 id="_1">通用关系方法</h3>
-<p><strong>Dangling tuples 无归属元组</strong>: 在计算 join 时 "消失"的元组<img alt="image-20260423210615757" src="../../assets/41552d4a5887e274eccc37f5.png" /></p>
+<p><strong>Dangling tuples 无归属元组</strong>: 在计算 join 时 "消失"的元组<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/41552d4a5887e274eccc37f5.png" data-desc-position="bottom"><img alt="image-20260423210615757" src="../../assets/41552d4a5887e274eccc37f5.png"></a></p>
 <p>关系 <code>r₁ ⋈ r₂ ⋈ ... ⋈ rₙ</code> 被称为<strong>通用关系</strong>，因为它包含了由 <code>R₁ ∪ R₂ ∪ ... ∪ Rₙ</code> 定义的“宇宙”中的所有属性</p>
 
 
@@ -3032,6 +3248,27 @@ $$
 
 
 
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="最后更新">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:22:58 CST">2026年12月5日</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
 
 
 
@@ -3045,15 +3282,55 @@ $$
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
-          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
   回到页面顶部
 </button>
         
       </main>
       
         <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚">
+        
+          
+          <a href="../6.%20Entity-Relationship%20Model/" class="md-footer__link md-footer__link--prev" aria-label="上一页: 6. Entity-Relationship Model">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                6. Entity-Relationship Model
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../12.%20%E7%89%A9%E7%90%86%E5%AD%98%E5%82%A8%E7%B3%BB%E7%BB%9F%2613.%20%E6%95%B0%E6%8D%AE%E5%AD%98%E5%82%A8%E7%BB%93%E6%9E%84/" class="md-footer__link md-footer__link--next" aria-label="下一页: 12. 物理存储系统&amp;13. 数据存储结构">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                12. 物理存储系统&amp;13. 数据存储结构
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
   
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
@@ -3080,7 +3357,7 @@ $$
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.top", "toc.follow", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.top", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "navigation.indexes", "navigation.footer"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
@@ -3092,5 +3369,7 @@ $$
         <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
