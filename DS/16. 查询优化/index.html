@@ -2933,14 +2933,18 @@
 <p>对于一个给定查询, 通常存在许多不同的执行方式:</p>
 <ul>
 <li><strong>等价的关系代数表达式</strong></li>
-<li>例如:
-$$
+<li>例如:</li>
+</ul>
+<div class="arithmatex">\[
 \sigma_{r.A=s.A}(r \times s) \equiv r \bowtie_{r.A=s.A} s
-$$</li>
-<li>又如 join 的结合律:
-$$
+\]</div>
+<ul>
+<li>又如 join 的结合律:</li>
+</ul>
+<div class="arithmatex">\[
 (r_1 \bowtie r_2) \bowtie r_3 \equiv r_1 \bowtie (r_2 \bowtie r_3)
-$$</li>
+\]</div>
+<ul>
 <li>每个关系代数操作又可以使用不同算法</li>
 <li>例如 join 可以使用 nested-loop join, merge-join, hash-join 等</li>
 </ul>
@@ -2980,54 +2984,56 @@ $$</li>
 <li>这是查询优化器 做transformation的依据</li>
 </ul>
 <h3 id="21-equivalence-rules">2.1 Equivalence Rules</h3>
-<p><strong>1. 合取选择可以拆分</strong>
-$$
+<p><strong>1. 合取选择可以拆分</strong></p>
+<div class="arithmatex">\[
 \sigma_{\theta_1 \land \theta_2}(E) \equiv \sigma_{\theta_1}(\sigma_{\theta_2}(E))
-$$</p>
-<p><strong>2. 选择操作满足交换律</strong>
-$$
+\]</div>
+<p><strong>2. 选择操作满足交换律</strong></p>
+<div class="arithmatex">\[
 \sigma_{\theta_1}(\sigma_{\theta_2}(E)) \equiv \sigma_{\theta_2}(\sigma_{\theta_1}(E))
-$$</p>
-<p><strong>3. 连续投影中只有最后一个投影是必要的</strong>
-$$
+\]</div>
+<p><strong>3. 连续投影中只有最后一个投影是必要的</strong></p>
+<div class="arithmatex">\[
 \Pi_{L_1}(\Pi_{L_2}(...(\Pi_{L_n}(E)))) \equiv \Pi_{L_1}(E)
-$$</p>
-<p><strong>4. 选择 + 笛卡尔积可以合并为 theta join</strong>
-$$
+\]</div>
+<p><strong>4. 选择 + 笛卡尔积可以合并为 theta join</strong></p>
+<div class="arithmatex">\[
 \sigma_{\theta}(E_1 \times E_2) \equiv E_1 \bowtie_{\theta} E_2
-$$</p>
-<p>也可以将 join 上的选择并入 join condition:
-$$
+\]</div>
+<p>也可以将 join 上的选择并入 join condition:</p>
+<div class="arithmatex">\[
 \sigma_{\theta_1}(E_1 \bowtie_{\theta_2} E_2) \equiv E_1 \bowtie_{\theta_1 \land \theta_2} E_2
-$$</p>
-<p><strong>5. theta join 和 natural join 满足交换律</strong>
-$$
+\]</div>
+<p><strong>5. theta join 和 natural join 满足交换律</strong></p>
+<div class="arithmatex">\[
 E_1 \bowtie_{\theta} E_2 \equiv E_2 \bowtie_{\theta} E_1
-$$</p>
-<p><strong>6. natural join 满足结合律</strong>
-$$
+\]</div>
+<p><strong>6. natural join 满足结合律</strong></p>
+<div class="arithmatex">\[
 (E_1 \bowtie E_2) \bowtie E_3 \equiv E_1 \bowtie (E_2 \bowtie E_3)
-$$</p>
-<p><strong>Theta joins</strong> 有以下结合性质:
-$$
+\]</div>
+<p><strong>Theta joins</strong> 有以下结合性质:</p>
+<div class="arithmatex">\[
 (E_1 \bowtie_{\theta_1} E_2) \bowtie_{\theta_2 \land \theta_3} E_3
 =
 E_1 \bowtie_{\theta_1 \land \theta_3} (E_2 \bowtie_{\theta_2} E_3)
-$$
-- 当 <span class="arithmatex">\(\theta_2\)</span> 中 涉及到的属性只来自于 <span class="arithmatex">\(E_2 and E_3\)</span>
+\]</div>
+<ul>
+<li>当 <span class="arithmatex">\(\theta_2\)</span> 中 涉及到的属性只来自于 <span class="arithmatex">\(E_2 and E_3\)</span>
 <a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/dd4b27f54163ea2794458511.png" data-desc-position="bottom"><img alt="Pasted image 20260625182744" src="../../assets/dd4b27f54163ea2794458511.png"></a>
-<strong>7. selection 对 theta join 的分配律</strong></p>
+<strong>7. selection 对 theta join 的分配律</strong></li>
+</ul>
 <p>先连后选 <span class="arithmatex">\(\Rightarrow\)</span> 先选后连</p>
-<p>若 <span class="arithmatex">\(\theta_0\)</span> 只涉及 <span class="arithmatex">\(E_1\)</span> 的属性:
-$$
+<p>若 <span class="arithmatex">\(\theta_0\)</span> 只涉及 <span class="arithmatex">\(E_1\)</span> 的属性:</p>
+<div class="arithmatex">\[
 \sigma_{\theta_0}(E_1 \bowtie_{\theta} E_2) \equiv (\sigma_{\theta_0}(E_1)) \bowtie_{\theta} E_2
-$$</p>
-<p>若 <span class="arithmatex">\(\theta_1\)</span> 只涉及 <span class="arithmatex">\(E_1\)</span>, <span class="arithmatex">\(\theta_2\)</span> 只涉及 <span class="arithmatex">\(E_2\)</span>:
-$$
+\]</div>
+<p>若 <span class="arithmatex">\(\theta_1\)</span> 只涉及 <span class="arithmatex">\(E_1\)</span>, <span class="arithmatex">\(\theta_2\)</span> 只涉及 <span class="arithmatex">\(E_2\)</span>:</p>
+<div class="arithmatex">\[
 \sigma_{\theta_1 \land \theta_2}(E_1 \bowtie_{\theta} E_2)
 \equiv
 (\sigma_{\theta_1}(E_1)) \bowtie_{\theta} (\sigma_{\theta_2}(E_2))
-$$</p>
+\]</div>
 <div class="admonition tip">
 <p class="admonition-title">理解与方法</p>
 <p>尽早执行 selection 可以减少后续 join 的关系大小</p>
@@ -3040,17 +3046,17 @@ $$</p>
 <li><span class="arithmatex">\(L_1 \subseteq E_1\)</span></li>
 <li><span class="arithmatex">\(L_2 \subseteq E_2\)</span></li>
 </ul>
-<p>则:
-$$
+<p>则:</p>
+<div class="arithmatex">\[
 \Pi_{L_1 \cup L_2}(E_1 \bowtie_{\theta} E_2)
 \equiv
 (\Pi_{L_1}(E_1)) \bowtie_{\theta} (\Pi_{L_2}(E_2))
-$$</p>
+\]</div>
 <p>情况 2: join condition 还需要额外属性</p>
-<p>考虑:
-$$
+<p>考虑:</p>
+<div class="arithmatex">\[
 E_1 \bowtie_{\theta} E_2
-$$</p>
+\]</div>
 <p>设:</p>
 <ul>
 <li><span class="arithmatex">\(L_1\)</span>: 最终需要从 <span class="arithmatex">\(E_1\)</span> 保留的属性集合</li>
@@ -3058,8 +3064,8 @@ $$</p>
 <li><span class="arithmatex">\(L_3\)</span>: <span class="arithmatex">\(E_1\)</span> 中参与 join condition <span class="arithmatex">\(\theta\)</span>、但不在 <span class="arithmatex">\(L_1 \cup L_2\)</span> 中的属性</li>
 <li><span class="arithmatex">\(L_4\)</span>: <span class="arithmatex">\(E_2\)</span> 中参与 join condition <span class="arithmatex">\(\theta\)</span>、但不在 <span class="arithmatex">\(L_1 \cup L_2\)</span> 中的属性</li>
 </ul>
-<p>则:
-$$
+<p>则:</p>
+<div class="arithmatex">\[
 \Pi_{L_1 \cup L_2}(E_1 \bowtie_{\theta} E_2)
 \equiv
 \Pi_{L_1 \cup L_2}
@@ -3068,81 +3074,81 @@ $$
 \bowtie_{\theta}
 (\Pi_{L_2 \cup L_4}(E_2))
 \right)
-$$</p>
+\]</div>
 <div class="admonition tip">
 <p class="admonition-title">理解与方法</p>
 <p>尽早执行 projection 可以减少中间 tuple 的属性数, 从而降低中间结果大小</p>
 </div>
-<p><strong>9. union 和 intersection 满足交换律</strong>
-$$
+<p><strong>9. union 和 intersection 满足交换律</strong></p>
+<div class="arithmatex">\[
 E_1 \cup E_2 \equiv E_2 \cup E_1
-$$
-$$
+\]</div>
+<div class="arithmatex">\[
 E_1 \cap E_2 \equiv E_2 \cap E_1
-$$</p>
+\]</div>
 <div class="admonition warning">
 <p class="admonition-title">差集不满足交换律</p>
 <p>set difference 不满足交换律</p>
 </div>
-<p><strong>10. union 和 intersection 满足结合律</strong>
-$$
+<p><strong>10. union 和 intersection 满足结合律</strong></p>
+<div class="arithmatex">\[
 (E_1 \cup E_2) \cup E_3 \equiv E_1 \cup (E_2 \cup E_3)
-$$
-$$
+\]</div>
+<div class="arithmatex">\[
 (E_1 \cap E_2) \cap E_3 \equiv E_1 \cap (E_2 \cap E_3)
-$$</p>
-<p><strong>11. selection 对集合操作的分配律</strong>
-$$
+\]</div>
+<p><strong>11. selection 对集合操作的分配律</strong></p>
+<div class="arithmatex">\[
 \sigma_{\theta}(E_1 - E_2) \equiv \sigma_{\theta}(E_1) - \sigma_{\theta}(E_2)
-$$
-$$
+\]</div>
+<div class="arithmatex">\[
 \sigma_{\theta}(E_1 \cup E_2) \equiv \sigma_{\theta}(E_1) \cup \sigma_{\theta}(E_2)
-$$
-$$
+\]</div>
+<div class="arithmatex">\[
 \sigma_{\theta}(E_1 \cap E_2) \equiv \sigma_{\theta}(E_1) \cap \sigma_{\theta}(E_2)
-$$</p>
-<p>也有:
-$$
+\]</div>
+<p>也有:</p>
+<div class="arithmatex">\[
 \sigma_{\theta}(E_1 - E_2) \equiv \sigma_{\theta}(E_1) - E_2
-$$
-$$
+\]</div>
+<div class="arithmatex">\[
 \sigma_{\theta}(E_1 \cap E_2) \equiv \sigma_{\theta}(E_1) \cap E_2
-$$</p>
+\]</div>
 <p>但 union 不能这样单侧下推
 <a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/33b47ab3058e42866de672d9.png" data-desc-position="bottom"><img alt="Pasted image 20260625193447" src="../../assets/33b47ab3058e42866de672d9.png"></a>
-<strong>12. projection 对 union 的分配律</strong>
-$$
+<strong>12. projection 对 union 的分配律</strong></p>
+<div class="arithmatex">\[
 \Pi_L(E_1 \cup E_2) \equiv \Pi_L(E_1) \cup \Pi_L(E_2)
-$$</p>
+\]</div>
 <h3 id="22-transformation-example">2.2 Transformation Example</h3>
 <p>查询: 找出 Music 系教师的名字以及他们教授课程的标题</p>
-<p>原表达式:
-$$
-\Pi_{name,title}(\sigma_{dept_name="Music"}(instructor \bowtie (teaches \bowtie \Pi_{course_id,title}(course))))
-$$</p>
-<p>将 selection 下推:
-$$
-\Pi_{name,title}((\sigma_{dept_name="Music"}(instructor)) \bowtie (teaches \bowtie \Pi_{course_id,title}(course)))
-$$</p>
+<p>原表达式:</p>
+<div class="arithmatex">\[
+\Pi_{name,title}(\sigma_{dept\_name="Music"}(instructor \bowtie (teaches \bowtie \Pi_{course\_id,title}(course))))
+\]</div>
+<p>将 selection 下推:</p>
+<div class="arithmatex">\[
+\Pi_{name,title}((\sigma_{dept\_name="Music"}(instructor)) \bowtie (teaches \bowtie \Pi_{course\_id,title}(course)))
+\]</div>
 <div class="admonition example">
 <p class="admonition-title">示例</p>
 <p>先筛选 Music 系教师, 再 join, 可以显著减少 join 输入大小</p>
 </div>
 <h3 id="23-join-ordering">2.3 Join Ordering</h3>
 <p>join 顺序会影响临时结果大小</p>
-<p>根据结合律:
-$$
+<p>根据结合律:</p>
+<div class="arithmatex">\[
 (r_1 \bowtie r_2) \bowtie r_3 \equiv r_1 \bowtie (r_2 \bowtie r_3)
-$$</p>
+\]</div>
 <p>但如果:</p>
 <ul>
 <li><span class="arithmatex">\(r_1 \bowtie r_2\)</span> 的结果很小</li>
 <li><span class="arithmatex">\(r_2 \bowtie r_3\)</span> 的结果很大</li>
 </ul>
-<p>则应优先计算:
-$$
+<p>则应优先计算:</p>
+<div class="arithmatex">\[
 (r_1 \bowtie r_2) \bowtie r_3
-$$</p>
+\]</div>
 <div class="admonition tip">
 <p class="admonition-title">理解与方法</p>
 <p>让连接结果较小的 join 先进行, 可以减少临时关系大小</p>
@@ -3181,139 +3187,139 @@ $$</p>
 <li><span class="arithmatex">\(V(A,r)\)</span>: 关系 <span class="arithmatex">\(r\)</span> 中属性 <span class="arithmatex">\(A\)</span> 的 distinct values 数</li>
 <li><span class="arithmatex">\(SC(A,r)\)</span>: selection cardinality, 属性 <span class="arithmatex">\(A\)</span> 上等值选择平均满足的记录数</li>
 </ul>
-<p>若值均匀分布:
-$$
+<p>若值均匀分布:</p>
+<div class="arithmatex">\[
 SC(A,r) \approx \frac{n_r}{V(A,r)}
-$$</p>
+\]</div>
 <h3 id="32-catalog-information-about-indices">3.2 Catalog Information about Indices</h3>
 <p>对索引也需要维护统计量:</p>
 <ul>
 <li><span class="arithmatex">\(F_i\)</span>: 对于B+树等树状结构索引，第i个索引内部节点的平均分支数</li>
 <li><span class="arithmatex">\(H_i\)</span>: index 高度</li>
 </ul>
-<p>对于 B+ tree:
-$$
+<p>对于 B+ tree:</p>
+<div class="arithmatex">\[
 H_i = \lceil \log_{F_i}(V(A,r)) \rceil
-$$</p>
-<p>对于 hash index:
-$$
+\]</div>
+<p>对于 hash index:</p>
+<div class="arithmatex">\[
 H_i = 1
-$$</p>
+\]</div>
 <h3 id="33-estimate-the-size-of-selection">3.3 Estimate the Size of Selection</h3>
-<p><strong>等值选择</strong>:
-$$
+<p><strong>等值选择</strong>:</p>
+<div class="arithmatex">\[
 \sigma_{A=v}(r)
-$$</p>
-<p>满足条件的记录数约为:
-$$
+\]</div>
+<p>满足条件的记录数约为:</p>
+<div class="arithmatex">\[
 SC(A,r)
-$$</p>
-<p>占用 block 数约为:
-$$
+\]</div>
+<p>占用 block 数约为:</p>
+<div class="arithmatex">\[
 \lceil \frac{SC(A,r)}{f_r} \rceil
-$$</p>
-<p>若 <span class="arithmatex">\(A\)</span> 是 key:
-$$
+\]</div>
+<p>若 <span class="arithmatex">\(A\)</span> 是 key:</p>
+<div class="arithmatex">\[
 SC(A,r)=1
-$$</p>
-<p><strong>比较选择</strong>:
-$$
+\]</div>
+<p><strong>比较选择</strong>:</p>
+<div class="arithmatex">\[
 \sigma_{A \leq v}(r)
-$$</p>
+\]</div>
 <p>若 catalog 中有 <span class="arithmatex">\(min(A,r)\)</span> 和 <span class="arithmatex">\(max(A,r)\)</span>, 并假设值均匀分布:</p>
 <ul>
 <li>若 <span class="arithmatex">\(v &lt; min(A,r)\)</span>, 结果大小为 0</li>
 <li>若 <span class="arithmatex">\(v \geq max(A,r)\)</span>, 结果大小为 <span class="arithmatex">\(n_r\)</span></li>
-<li>否则按区间比例估计:
-$$
-n_r \times \frac{v - min(A,r)}{max(A,r)-min(A,r)}
-$$</li>
+<li>否则按区间比例估计:</li>
 </ul>
-<p>没有统计信息时, 通常估计:
-$$
+<div class="arithmatex">\[
+n_r \times \frac{v - min(A,r)}{max(A,r)-min(A,r)}
+\]</div>
+<p>没有统计信息时, 通常估计:</p>
+<div class="arithmatex">\[
 \frac{n_r}{2}
-$$</p>
+\]</div>
 <h3 id="34-complex-selections">3.4 Complex Selections</h3>
 <p><strong>selectivity 中选率</strong>:</p>
-<p>若条件 <span class="arithmatex">\(\theta_i\)</span> 满足的 tuple 数为 <span class="arithmatex">\(S_i\)</span>, 则:
-$$
+<p>若条件 <span class="arithmatex">\(\theta_i\)</span> 满足的 tuple 数为 <span class="arithmatex">\(S_i\)</span>, 则:</p>
+<div class="arithmatex">\[
 selectivity(\theta_i)=\frac{S_i}{n_r}
-$$</p>
-<p><strong>合取条件</strong>:
-$$
+\]</div>
+<p><strong>合取条件</strong>:</p>
+<div class="arithmatex">\[
 \sigma_{\theta_1 \land \theta_2 \land ... \land \theta_n}(r)
-$$</p>
-<p>在独立性假设下, 结果大小估计为:
-$$
+\]</div>
+<p>在独立性假设下, 结果大小估计为:</p>
+<div class="arithmatex">\[
 n_r * \prod_{i=1}^{n}\frac{S_i}{n_r}
-$$</p>
-<p><strong>否定条件</strong>:
-$$
+\]</div>
+<p><strong>否定条件</strong>:</p>
+<div class="arithmatex">\[
 \sigma_{\neg\theta}(r)
-$$</p>
-<p>结果大小估计为:
-$$
+\]</div>
+<p>结果大小估计为:</p>
+<div class="arithmatex">\[
 n_r\times (1 - \frac{S_i}{n_r})
-$$</p>
-<p><strong>析取条件</strong>:
-$$
+\]</div>
+<p><strong>析取条件</strong>:</p>
+<div class="arithmatex">\[
 \sigma_{\theta_1 \lor \theta_2 \lor ... \lor \theta_n}(r)
-$$</p>
-<p>利用:
-$$
+\]</div>
+<p>利用:</p>
+<div class="arithmatex">\[
 \theta_1 \lor \theta_2 \equiv \neg(\neg\theta_1 \land \neg\theta_2)
-$$</p>
-<p>估计为:
-$$
+\]</div>
+<p>估计为:</p>
+<div class="arithmatex">\[
 n_r * (1 - \prod_{i=1}^{n}(1-\frac{S_i}{n_r}))
-$$</p>
+\]</div>
 <h3 id="35-estimation-of-the-size-of-joins">3.5 Estimation of the Size of Joins</h3>
-<p><strong>Cartesian product 笛卡尔积</strong>:
-$$
+<p><strong>Cartesian product 笛卡尔积</strong>:</p>
+<div class="arithmatex">\[
 r \times s
-$$</p>
-<p>tuple 数:
-$$
+\]</div>
+<p>tuple 数:</p>
+<div class="arithmatex">\[
 n_r * n_s
-$$</p>
-<p>tuple 大小:
-$$
+\]</div>
+<p>tuple 大小:</p>
+<div class="arithmatex">\[
 l_r + l_s
-$$</p>
+\]</div>
 <p>若 <span class="arithmatex">\(R\cap S = \emptyset\)</span>, 则 <span class="arithmatex">\(r \bowtie s = r \times s\)</span></p>
 <p>若 <span class="arithmatex">\(R \cup S\)</span> 是 r 的一个 key, 则 s 中的每个tuple最多与 r 中一个tuple连接
 - 因此, 若连接属性是 r 的candidate key, 则连接结果得到的行数 <span class="arithmatex">\(\leq\)</span> s的行数</p>
 <p><strong>外码连接</strong></p>
-<p>若 <span class="arithmatex">\(R \cap S\)</span> 是 <span class="arithmatex">\(r\)</span> 中引用 <span class="arithmatex">\(s\)</span> 的 foreign key, 则 结果行数等于参照关系行数
-$$
+<p>若 <span class="arithmatex">\(R \cap S\)</span> 是 <span class="arithmatex">\(r\)</span> 中引用 <span class="arithmatex">\(s\)</span> 的 foreign key, 则 结果行数等于参照关系行数</p>
+<div class="arithmatex">\[
 size(r \bowtie s)=n_r
-$$</p>
+\]</div>
 <p><strong>普通单属性连接</strong></p>
-<p>若 <span class="arithmatex">\(R \cap S = \{A\}\)</span>, 且 <span class="arithmatex">\(A\)</span> 不是任何一方的 key, 在均匀分布假设下:
-$$
+<p>若 <span class="arithmatex">\(R \cap S = \{A\}\)</span>, 且 <span class="arithmatex">\(A\)</span> 不是任何一方的 key, 在均匀分布假设下:</p>
+<div class="arithmatex">\[
 \begin{gathered}
-size(r \bowtie s) \approx \frac{n_r * n_s}{V(A,s)} \
+size(r \bowtie s) \approx \frac{n_r * n_s}{V(A,s)} \\
 平均选中几率 = \frac{n_s}{V(A,s)}
 \end{gathered}
-$$</p>
-<p>或:
-$$
+\]</div>
+<p>或:</p>
+<div class="arithmatex">\[
 size(r \bowtie s) \approx \frac{n_r * n_s}{V(A,r)}
-$$</p>
+\]</div>
 <p>若 <span class="arithmatex">\(V(A,r) \neq V(A,s)\)</span>, 取二者中较小的估计通常更准确</p>
 <h3 id="36-size-estimation-for-other-operations">3.6 Size Estimation for Other Operations</h3>
-<p><strong>projection:</strong>
-$$
+<p><strong>projection:</strong></p>
+<div class="arithmatex">\[
 size(\Pi_A(r)) \approx V(A,r)
-$$</p>
+\]</div>
 <div class="admonition warning">
 <p class="admonition-title">注意事项</p>
 <p>关系代数中会默认去重</p>
 </div>
-<p><strong>aggregation:</strong>
-$$
+<p><strong>aggregation:</strong></p>
+<div class="arithmatex">\[
 size(_A g_F(r)) \approx V(A,r)
-$$</p>
+\]</div>
 <p>对于同一关系上的<strong>集合操作</strong>, 可改写为 selection 后估计:</p>
 <ul>
 <li><span class="arithmatex">\(\sigma_{\theta_1}(r) \cap \sigma_{\theta_2}(r)\)</span> 可改写为 <span class="arithmatex">\(\sigma_{\theta_1 \land \theta_2}(r)\)</span></li>
@@ -3327,86 +3333,94 @@ $$</p>
 </ul>
 <p><strong>outer join</strong></p>
 <ul>
-<li>估计左外连接的结果大小：</li>
-</ul>
-<p>$$
-  \text{size of } r \;\text{leftouterjoin}\; s
-  =
-  \text{size of } r \bowtie s
-  +
-  \text{size of } r
-  $$</p>
-<ul>
+<li>
+<p>估计左外连接的结果大小：</p>
+<div class="arithmatex">\[
+\text{size of } r \;\text{leftouterjoin}\; s
+=
+\text{size of } r \bowtie s
++
+\text{size of } r
+\]</div>
+</li>
 <li>
 <p>右外连接的情况是对称的</p>
 </li>
 <li>
 <p>估计全外连接的结果大小：</p>
+<div class="arithmatex">\[
+\text{size of } r \;\text{fullouterjoin}\; s
+=
+\text{size of } r \bowtie s
++
+\text{size of } r
++
+\text{size of } s
+\]</div>
 </li>
-</ul>
-<p>$$
-  \text{size of } r \;\text{fullouterjoin}\; s
-  =
-  \text{size of } r \bowtie s
-  +
-  \text{size of } r
-  +
-  \text{size of } s
-  $$</p>
-<ul>
-<li>所有这些估计都可能相当不准确，但它们提供了结果大小的上界。</li>
+<li>
+<p>所有这些估计都可能相当不准确，但它们提供了结果大小的上界。</p>
+</li>
 </ul>
 <h3 id="37-estimation-of-number-of-distinct-values">3.7 Estimation of Number of Distinct Values</h3>
 <p>对于 selection <span class="arithmatex">\(\sigma_\theta(r)\)</span>:</p>
 <ul>
-<li>若 <span class="arithmatex">\(\theta\)</span> 强制 <span class="arithmatex">\(A\)</span> 为某个指定值:
-$$
-V(A,\sigma_\theta(r))=1
-$$</li>
-<li>若 <span class="arithmatex">\(\theta\)</span> 限制 <span class="arithmatex">\(A\)</span> 为若干指定值之一:
-$$
-V(A,\sigma_\theta(r))=指定值个数
-$$</li>
-<li>若 <span class="arithmatex">\(\theta\)</span> 为 <span class="arithmatex">\(A\ op\ v\)</span>:
-$$
-\begin{gathered}
-V(A,\sigma_\theta(r)) \approx V(A,r) * selectivity(\theta) \
-op = {&lt;, &gt;, &gt;=, &lt;=, &lt;&gt;}
-\end{gathered}
-$$</li>
-<li>其他情况:
-$$
-min(V(A,r), n(\sigma_\theta(r)))
-$$</li>
+<li>若 <span class="arithmatex">\(\theta\)</span> 强制 <span class="arithmatex">\(A\)</span> 为某个指定值:</li>
 </ul>
+<div class="arithmatex">\[
+V(A,\sigma_\theta(r))=1
+\]</div>
+<ul>
+<li>若 <span class="arithmatex">\(\theta\)</span> 限制 <span class="arithmatex">\(A\)</span> 为若干指定值之一:</li>
+</ul>
+<div class="arithmatex">\[
+V(A,\sigma_\theta(r))=指定值个数
+\]</div>
+<ul>
+<li>若 <span class="arithmatex">\(\theta\)</span> 为 <span class="arithmatex">\(A\ op\ v\)</span>:</li>
+</ul>
+<div class="arithmatex">\[
+\begin{gathered}
+V(A,\sigma_\theta(r)) \approx V(A,r) * selectivity(\theta) \\
+op = \{&lt;, &gt;, &gt;=, &lt;=, &lt;&gt;\}
+\end{gathered}
+\]</div>
+<ul>
+<li>其他情况:</li>
+</ul>
+<div class="arithmatex">\[
+min(V(A,r), n(\sigma_\theta(r)))
+\]</div>
 <p>对于 joins:</p>
 <ul>
-<li>若 A 中的所有属性都来自关系r: 
-$$
-V(A, r\bowtie s) = min(V(A,r), n_{r\bowtie s})
-$$</li>
-<li>若 A 中含有属性 A1 from r 和 A2 from s:
-$$
-V(A,r\bowtie s)= min{V(A1,r)<em>V(A2-A1,s), V(A1-A2,r)</em>V(A2,s), n_{r\bowtie s}}
-$$</li>
+<li>若 A 中的所有属性都来自关系r: </li>
 </ul>
+<div class="arithmatex">\[
+V(A, r\bowtie s) = min(V(A,r), n_{r\bowtie s})
+\]</div>
+<ul>
+<li>若 A 中含有属性 A1 from r 和 A2 from s:</li>
+</ul>
+<div class="arithmatex">\[
+V(A,r\bowtie s)= min\{V(A1,r)*V(A2-A1,s), V(A1-A2,r)*V(A2,s), n_{r\bowtie s}\}
+\]</div>
 <div class="admonition note">
 <p class="admonition-title">补充说明</p>
 <p>因为 A = A1 <span class="arithmatex">\(\cup\)</span> A2, 二者可能重叠</p>
 </div>
-<p>对于 projection:
-$$
+<p>对于 projection:</p>
+<div class="arithmatex">\[
 V(A,\Pi_A(r))=V(A,r)
-$$</p>
+\]</div>
 <p>对于 aggregation:</p>
 <ul>
 <li>grouping attribute 的 distinct value 与原关系相同</li>
 <li><code>sum</code>, <code>count</code>, <code>avg</code> 的结果可近似看作每组不同</li>
-<li><code>min(A)</code>, <code>max(A)</code> 可估计为:
-$$
-min(V(A,r), V(G,r))
-$$</li>
+<li><code>min(A)</code>, <code>max(A)</code> 可估计为:</li>
 </ul>
+<div class="arithmatex">\[
+min(V(A,r), V(G,r))
+\]</div>
 <div class="admonition info">
 <p class="admonition-title">概念与定义</p>
 <p>其中 G 定义为分组属性</p>
@@ -3560,18 +3574,18 @@ $$</li>
 </ul>
 <h3 id="56-query-optimization-and-materialized-views">5.6 Query Optimization and Materialized Views</h3>
 <p>优化器可以考虑使用 materialized view 重写查询</p>
-<p>例如已有:
-$$
+<p>例如已有:</p>
+<div class="arithmatex">\[
 v = r \bowtie s
-$$</p>
-<p>用户查询:
-$$
+\]</div>
+<p>用户查询:</p>
+<div class="arithmatex">\[
 r \bowtie s \bowtie t
-$$</p>
-<p>可重写为:
-$$
+\]</div>
+<p>可重写为:</p>
+<div class="arithmatex">\[
 v \bowtie t
-$$</p>
+\]</div>
 <p>但是否使用 materialized view 取决于代价估计</p>
 <p>有时反而应该将 materialized view 展开为原定义</p>
 <p>例如:</p>
@@ -3580,10 +3594,10 @@ $$</p>
 <li>用户查询 <span class="arithmatex">\(\sigma_{A=10}(v)\)</span></li>
 <li>若 <span class="arithmatex">\(r\)</span> 在 <span class="arithmatex">\(A\)</span> 上有索引, <span class="arithmatex">\(s\)</span> 在公共属性上有索引</li>
 </ul>
-<p>更好计划可能是:
-$$
+<p>更好计划可能是:</p>
+<div class="arithmatex">\[
 \sigma_{A=10}(r) \bowtie s
-$$</p>
+\]</div>
 <div class="admonition tip">
 <p class="admonition-title">理解与方法</p>
 <p>查询优化器应该同时考虑使用 materialized view 和展开 materialized view 两种选择</p>
@@ -3626,7 +3640,7 @@ $$</p>
     <span class="md-icon" title="最后更新">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:22:58 CST">2026年12月5日</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:42:19 CST">2026年12月5日</span>
   </span>
 
     

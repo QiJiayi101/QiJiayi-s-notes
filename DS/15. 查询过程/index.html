@@ -3148,10 +3148,10 @@
 <li><span class="arithmatex">\(t_T\)</span>: 传输一个块的时间, 约为 <span class="arithmatex">\(0.1ms\)</span></li>
 <li><span class="arithmatex">\(t_S\)</span>: 一次 seek 的时间, 约为 <span class="arithmatex">\(4ms\)</span></li>
 </ul>
-<p>若有 <span class="arithmatex">\(b\)</span> 次 block transfer 和 <span class="arithmatex">\(S\)</span> 次 seek, 则代价为:
-$$
+<p>若有 <span class="arithmatex">\(b\)</span> 次 block transfer 和 <span class="arithmatex">\(S\)</span> 次 seek, 则代价为:</p>
+<div class="arithmatex">\[
 b * t_T + S * t_S
-$$</p>
+\]</div>
 <div class="admonition warning">
 <p class="admonition-title">代价模型的简化假设</p>
 <p>简化公式中忽略 CPU 代价, 也不计入最终查询结果写回磁盘的代价</p>
@@ -3180,15 +3180,15 @@ $$</p>
 <li>扫描文件中的每个块</li>
 <li>检查每条记录是否满足选择条件</li>
 </ul>
-<p>代价估计:
-$$
+<p>代价估计:</p>
+<div class="arithmatex">\[
 1\ seek + b_r\ t_T
-$$</p>
+\]</div>
 <p>其中 <span class="arithmatex">\(b_r\)</span> 表示关系 <span class="arithmatex">\(r\)</span> 的文件块数</p>
-<p>若选择条件在<strong>key attribute</strong>上:
-$$
+<p>若选择条件在<strong>key attribute</strong>上:</p>
+<div class="arithmatex">\[
 1\ seek + \frac{b_r}{2}\ t_T
-$$</p>
+\]</div>
 <div class="admonition tip">
 <p class="admonition-title">理解与方法</p>
 <p>对于等值查询操作一般是<span class="arithmatex">\(\frac{1}{2}\)</span>, 若是范围查询则仍需要扫描全部文件</p>
@@ -3213,10 +3213,10 @@ $$</p>
 <ul>
 <li>最多取回一条满足条件的记录</li>
 </ul>
-<p>代价:
-$$
+<p>代价:</p>
+<div class="arithmatex">\[
 (H_i + 1) * (t_S + t_T)
-$$</p>
+\]</div>
 <div class="admonition note">
 <p class="admonition-title">补充说明</p>
 <p>其中 <span class="arithmatex">\(H_i\)</span> 为索引树高, 其中<span class="arithmatex">\(H_i \times (t_S + t_T)\)</span>表示访问索引树的代价, +1表示的是访问真正数据块的代价</p>
@@ -3228,20 +3228,20 @@ $$</p>
 <li>可能取回多条记录</li>
 <li>因为主索引对应文件的物理顺序, 匹配记录通常在连续 block 上</li>
 </ul>
-<p>代价:
-$$
+<p>代价:</p>
+<div class="arithmatex">\[
 H_i * (t_T + t_S) + t_S + t_T * b
-$$</p>
+\]</div>
 <p>其中 <span class="arithmatex">\(b\)</span> 为包含取回记录的块数, 由于记录连续, 所以只需要 1 次seek</p>
 <p><strong>A4 equality on search-key of secondary index</strong></p>
 <p>利用辅助索引做等值比较</p>
 <ol>
-<li>
-<p>若 search-key 是 candidate key:
-$$
+<li>若 search-key 是 candidate key:</li>
+</ol>
+<div class="arithmatex">\[
 (H_i + 1) * (t_T + t_S)
-$$</p>
-</li>
+\]</div>
+<ol>
 <li>
 <p>若 search-key 不是 candidate key:</p>
 </li>
@@ -3250,10 +3250,10 @@ $$</p>
 </li>
 <li>每条匹配记录可能位于不同 block</li>
 </ol>
-<p>代价:
-$$
+<p>代价:</p>
+<div class="arithmatex">\[
 (H_i + n) * (t_T + t_S)
-$$</p>
+\]</div>
 <p>其中 <span class="arithmatex">\(n\)</span> 为匹配记录数</p>
 <div class="admonition warning">
 <p class="admonition-title">辅助索引未必更快</p>
@@ -3292,10 +3292,10 @@ $$</p>
 <p>辅助索引的范围查询可能对每条记录产生一次 I/O, 若取回记录很多, linear file scan 可能更便宜, 因为seek的次数可能少得多</p>
 </div>
 <h3 id="34">3.4 复杂选择的实现</h3>
-<p><strong>合取选择 Conjunction</strong>:
-$$
+<p><strong>合取选择 Conjunction</strong>:</p>
+<div class="arithmatex">\[
 \sigma_{\theta_1 \land \theta_2 \land ... \land \theta_n}(r)
-$$</p>
+\]</div>
 <p><strong>A7 conjunctive selection using one index</strong></p>
 <ol>
 <li>从 <span class="arithmatex">\(\theta_1, ..., \theta_n\)</span> 中选择代价最低的条件先执行</li>
@@ -3325,10 +3325,10 @@ $$</p>
 <p class="admonition-title">理解与方法</p>
 <p>先合并指针, 再取数据, 可以减少大量随机取记录的代价</p>
 </div>
-<p><strong>析取选择 Disjunction</strong>:
-$$
+<p><strong>析取选择 Disjunction</strong>:</p>
+<div class="arithmatex">\[
 \sigma_{\theta_1 \lor \theta_2 \lor ... \lor \theta_n}(r)
-$$</p>
+\]</div>
 <p><strong>A10 disjunctive selection by union of identifiers</strong></p>
 <ul>
 <li>若所有条件都有可用索引:</li>
@@ -3338,19 +3338,19 @@ $$</p>
 <li>若并非所有条件都有索引:</li>
 <li>使用 linear scan</li>
 </ul>
-<p><strong>否定 Negation</strong>:
-$$
+<p><strong>否定 Negation</strong>:</p>
+<div class="arithmatex">\[
 \sigma_{\neg \theta}(r)
-$$</p>
+\]</div>
 <p>实现方式:</p>
 <ul>
 <li>直接 linear scan</li>
 <li>或将否定条件改写为可使用索引的形式</li>
 </ul>
-<p>例如:
-$$
+<p>例如:</p>
+<div class="arithmatex">\[
 \sigma_{\neg(A &lt; 50)}(r) \Rightarrow \sigma_{A \geq 50}(r)
-$$</p>
+\]</div>
 <hr>
 <h2 id="4-sorting">4. Sorting 排序</h2>
 <p>排序的用途:</p>
@@ -3379,10 +3379,10 @@ $$</p>
 <li>在内存中排序</li>
 <li>将排序结果写入 run <span class="arithmatex">\(R_i\)</span></li>
 </ol>
-<p>初始 run 数:
-$$
+<p>初始 run 数:</p>
+<div class="arithmatex">\[
 N_0 = \lceil \frac{b}{M} \rceil
-$$</p>
+\]</div>
 <p><strong>Step 2: Merge the runs</strong></p>
 <p>使用 <span class="arithmatex">\(M - 1\)</span> 个 buffer 作为输入 run 的缓冲区, 剩下 1 个 buffer 作为输出</p>
 <ul>
@@ -3395,26 +3395,26 @@ $$</p>
 <li>每一轮将连续的 <span class="arithmatex">\(M - 1\)</span> 个 runs 合并成一个新 run</li>
 <li>每一轮使 run 的数量减少约 <span class="arithmatex">\(M - 1\)</span> 倍</li>
 </ul>
-<p>merge pass 数:
-$$
+<p>merge pass 数:</p>
+<div class="arithmatex">\[
 \lceil \log_{M-1}(\frac{b}{M}) \rceil
-$$</p>
+\]</div>
 <h3 id="42">4.2 外部排序代价</h3>
 <p>每一轮 run generation 和 merge pass 都需要读写全部数据, 代价约为 <span class="arithmatex">\(2b\)</span></p>
 <p>最终 pass 不计入最终写回结果的代价(可以一边归并一边被上层调用)</p>
-<p>block transfer 总代价:
-$$
+<p>block transfer 总代价:</p>
+<div class="arithmatex">\[
 2b_r(\lceil \log_{M-1}(\frac{b_r}{M}) \rceil + 1) - b_r
-$$</p>
-<p>即:
-$$
+\]</div>
+<p>即:</p>
+<div class="arithmatex">\[
 b_r(2\lceil \log_{M-1}(\frac{b_r}{M}) \rceil + 1)
-$$</p>
+\]</div>
 <p>seek 代价:
-<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/d448acfc3c5c384530eb0b02.png" data-desc-position="bottom"><img alt="Pasted image 20260622174501" src="../../assets/d448acfc3c5c384530eb0b02.png"></a>
-$$
+<a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/d448acfc3c5c384530eb0b02.png" data-desc-position="bottom"><img alt="Pasted image 20260622174501" src="../../assets/d448acfc3c5c384530eb0b02.png"></a></p>
+<div class="arithmatex">\[
 2\lceil \frac{b_r}{M} \rceil + \lceil \frac{b_r}{b_b} \rceil(2\lceil \log_{M-1}(\frac{b_r}{M}) \rceil - 1)
-$$</p>
+\]</div>
 <hr>
 <h2 id="5-join-operation">5. Join Operation 连接操作</h2>
 <p>常见 join 算法:</p>
@@ -3426,10 +3426,10 @@ $$</p>
 <li>Hash-join</li>
 </ul>
 <h3 id="51-nested-loop-join">5.1 Nested-Loop Join 嵌套循环连接</h3>
-<p>用于计算 theta join:
-$$
+<p>用于计算 theta join:</p>
+<div class="arithmatex">\[
 r \bowtie_\theta s
-$$</p>
+\]</div>
 <p>基本思想:</p>
 <div class="highlight"><pre><span></span><code>for each tuple tr in r:
     for each tuple ts in s:
@@ -3444,27 +3444,27 @@ $$</p>
 <li>代价高, 因为需要检查两个关系中的每一对 tuple</li>
 </ul>
 <p><strong>最坏情况</strong>, 内存只能容纳每个关系各一个 block:</p>
-<p>block transfer:
-$$
+<p>block transfer:</p>
+<div class="arithmatex">\[
 n_r * b_s + b_r
-$$</p>
-<p>seek:
-$$
+\]</div>
+<p>seek:</p>
+<div class="arithmatex">\[
 n_r + b_r
-$$</p>
+\]</div>
 <div class="admonition note">
 <p class="admonition-title">补充说明</p>
 <p>这里假设 <span class="arithmatex">\(s\)</span> 可以顺序读, 所以每次只需要 seek <span class="arithmatex">\(s\)</span> 的开头就可以</p>
 </div>
 <p><strong>最好情况</strong>, 较小关系能完全放入内存:</p>
-<p>block transfer:
-$$
+<p>block transfer:</p>
+<div class="arithmatex">\[
 b_r + b_s
-$$</p>
-<p>seek:
-$$
+\]</div>
+<p>seek:</p>
+<div class="arithmatex">\[
 2
-$$</p>
+\]</div>
 <h3 id="52-block-nested-loop-join">5.2 Block Nested-Loop Join</h3>
 <p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/9260061441535215fc377e0c.png" data-desc-position="bottom"><img alt="Pasted image 20260622190333" src="../../assets/9260061441535215fc377e0c.png"></a>
 block nested-loop join 是 nested-loop join 的改进:</p>
@@ -3480,35 +3480,35 @@ block nested-loop join 是 nested-loop join 的改进:</p>
 </code></pre></div></li>
 </ul>
 <p><strong>最坏情况:</strong>
-- block transfer
-$$
+- block transfer</p>
+<div class="arithmatex">\[
 b_r * b_s + b_r
-$$</p>
+\]</div>
 <ul>
-<li>seek:
-$$
-b_r + b_r = 2 * b_r
-$$</li>
+<li>seek:</li>
 </ul>
+<div class="arithmatex">\[
+b_r + b_r = 2 * b_r
+\]</div>
 <div class="admonition tip">
 <p class="admonition-title">外层关系的选择</p>
 <p>通常选择 block 数较少的关系作为 outer relation</p>
 </div>
 <p><strong>最好情况,</strong> inner relation 全部且始终在内存中:
-- block transfer
-$$
+- block transfer</p>
+<div class="arithmatex">\[
 b_r + b_s
-$$</p>
+\]</div>
 <p><strong>改进</strong>:
 - 若内存大小为 <span class="arithmatex">\(M\)</span> 个 blocks, 可以用 <span class="arithmatex">\(M - 2\)</span> 个 blocks 作为 outer relation 的 blocking unit:</p>
-<p>block transfer:
-$$
+<p>block transfer:</p>
+<div class="arithmatex">\[
 \lceil \frac{b_r}{M-2} \rceil * b_s + b_r
-$$</p>
-<p>seek:
-$$
+\]</div>
+<p>seek:</p>
+<div class="arithmatex">\[
 2\lceil \frac{b_r}{M-2} \rceil
-$$</p>
+\]</div>
 <ul>
 <li>若是 equi-join, 且 join attribute 是 inner relation 的 key, 找到第一个匹配后即可停止 inner loop</li>
 <li>inner loop 可交替向前/向后扫描, 利用 LRU 策略下 buffer 中残留的块
@@ -3537,24 +3537,24 @@ $$</p>
 <li>对 outer relation <span class="arithmatex">\(r\)</span> 中的每个 tuple <span class="arithmatex">\(t_r\)</span></li>
 <li>使用 inner relation <span class="arithmatex">\(s\)</span> 上的索引查找满足 join 条件的 tuple</li>
 </ul>
-<p>最坏情况:
-$$
+<p>最坏情况:</p>
+<div class="arithmatex">\[
 n_r * c + b_r
-$$</p>
+\]</div>
 <div class="admonition note">
 <p class="admonition-title">补充说明</p>
 <p>其中:
 -  <span class="arithmatex">\(c\)</span> : 对 <span class="arithmatex">\(s\)</span> 做一次索引查找并取回所有匹配 tuple 的代价
 - <span class="arithmatex">\(n_r\)</span> : outer relation 的 tuple 数</p>
 </div>
-<p>若使用 B+ tree 索引:
-$$
+<p>若使用 B+ tree 索引:</p>
+<div class="arithmatex">\[
 c = H_i + 1
-$$</p>
-<p>因此:
-$$
+\]</div>
+<p>因此:</p>
+<div class="arithmatex">\[
 cost = [n_r * (H_i + 1) + b_r] * (t_T + t_S)
-$$</p>
+\]</div>
 <p>若两个关系的 join attribute 上都有索引: 
 - 选择 tuple 数更少的关系作为 outer relation</p>
 <h3 id="54-merge-join-sort-merge-join">5.4 Merge-Join / Sort-Merge Join 排序归并连接</h3>
@@ -3569,19 +3569,17 @@ $$</p>
 <a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/2220574a40ed6f93af5585db.png" data-desc-position="bottom"><img alt="Pasted image 20260622194621" src="../../assets/2220574a40ed6f93af5585db.png"></a>
 若关系已经有序, 且相同 join attribute 值对应的所有 tuple 能放入内存:</li>
 <li>那么每个 block 通常只需要读一次</li>
-<li>
-<p>block transfer:
-$$
-b_r + b_s
-$$</p>
-</li>
-<li>
-<p>seek:
-$$
-\lceil \frac{b_r}{b_b} \rceil + \lceil \frac{b_s}{b_b} \rceil
-$$</p>
-</li>
+<li>block transfer:</li>
 </ol>
+<div class="arithmatex">\[
+b_r + b_s
+\]</div>
+<ul>
+<li>seek:</li>
+</ul>
+<div class="arithmatex">\[
+\lceil \frac{b_r}{b_b} \rceil + \lceil \frac{b_s}{b_b} \rceil
+\]</div>
 <p>若关系未排序, 需要额外加上排序代价</p>
 <p><strong>Hybrid merge-join 混合归并连接</strong>:</p>
 <p>适用情况:</p>
@@ -3613,14 +3611,14 @@ $$</p>
 <li><span class="arithmatex">\(H_{r0}, H_{r1}, ..., H_{rn}\)</span> 为关系 <span class="arithmatex">\(r\)</span> 的分区</li>
 <li><span class="arithmatex">\(H_{s0}, H_{s1}, ..., H_{sn}\)</span> 为关系 <span class="arithmatex">\(s\)</span> 的分区</li>
 </ul>
-<p>若:
-$$
+<p>若:</p>
+<div class="arithmatex">\[
 i = h(t_r[JoinAttrs])
-$$</p>
-<p>则:
-$$
+\]</div>
+<p>则:</p>
+<div class="arithmatex">\[
 t_r \in H_{ri}
-$$</p>
+\]</div>
 <p>分区的 <strong>BT cost</strong>：
 - block transfer：<span class="arithmatex">\(2\times b_r\)</span>
 - seek: <span class="arithmatex">\(2\frac{b_r}{b_b}\)</span></p>
@@ -3669,66 +3667,68 @@ $$</p>
 <h3 id="57-hash-join-overflow">* 5.7 Hash-Join Overflow</h3>
 <h3 id="58-hash-join">5.8 Hash-Join 代价</h3>
 <p>若不需要 recursive partitioning:</p>
-<p><strong>block transfer:</strong>
-$$
+<p><strong>block transfer:</strong></p>
+<div class="arithmatex">\[
 3(b_r + b_s) + 4n_h
-$$</p>
+\]</div>
 <p>其中:</p>
 <ul>
 <li>分区阶段读写两个关系: <span class="arithmatex">\(2(b_r + b_s)\)</span></li>
 <li>join 阶段再读两个关系: <span class="arithmatex">\((b_r + b_s)\)</span></li>
 <li><span class="arithmatex">\(4n_h\)</span> 用于估计每个分区部分块不满带来的额外代价</li>
 </ul>
-<p><strong>seek:</strong>
-$$
+<p><strong>seek:</strong></p>
+<div class="arithmatex">\[
 2(\lceil \frac{b_r}{b_b} \rceil + \lceil \frac{b_s}{b_b} \rceil) + 2n_h
-$$</p>
-<p>若需要 recursive partitioning, 且对 <span class="arithmatex">\(s\)</span> 分区的 pass 数为:
-$$
+\]</div>
+<p>若需要 recursive partitioning, 且对 <span class="arithmatex">\(s\)</span> 分区的 pass 数为:</p>
+<div class="arithmatex">\[
 \lceil \log_{M-1}(b_s) - 1 \rceil
-$$</p>
-<p>总 block transfer:
-$$
+\]</div>
+<p>总 block transfer:</p>
+<div class="arithmatex">\[
 [2(b_r + b_s)\lceil \log_{M-1}(b_s) - 1 \rceil + b_r + b_s] * t_T
-$$</p>
-<p>seek cost:
-$$
+\]</div>
+<p>seek cost:</p>
+<div class="arithmatex">\[
 [2(\lceil \frac{b_r}{b_b} \rceil + \lceil \frac{b_s}{b_b} \rceil)\lceil \log_{M-1}(b_s) - 1 \rceil + 2n_h] * t_S
-$$</p>
+\]</div>
 <p>最好情况:</p>
 <ul>
 <li>整个 build input 可以放入内存</li>
 <li>不需要产生临时分区文件</li>
 </ul>
-<p>代价下降为:
-$$
+<p>代价下降为:</p>
+<div class="arithmatex">\[
 b_r + b_s
-$$</p>
+\]</div>
 <h3 id="59-hybrid-hash-join">* 5.9 Hybrid Hash-Join</h3>
 <h3 id="510-complex-joins">5.10 Complex Joins</h3>
-<p><strong>合取连接条件</strong>:
-$$
+<p><strong>合取连接条件</strong>:</p>
+<div class="arithmatex">\[
 r \bowtie_{\theta_1 \land \theta_2 \land ... \land \theta_n} s
-$$</p>
+\]</div>
 <p>实现方式:</p>
 <ol>
-<li>使用 nested-loop 或 block nested-loop 先计算其中一个较简单的 join:
-$$
-r \bowtie_{\theta_i} s
-$$</li>
-<li>对中间结果测试其他条件:
-$$
-\theta_1 \land ... \land \theta_{i-1} \land \theta_{i+1} \land ... \land \theta_n
-$$</li>
+<li>使用 nested-loop 或 block nested-loop 先计算其中一个较简单的 join:</li>
 </ol>
-<p><strong>析取连接条件</strong>:
-$$
+<div class="arithmatex">\[
+r \bowtie_{\theta_i} s
+\]</div>
+<ol>
+<li>对中间结果测试其他条件:</li>
+</ol>
+<div class="arithmatex">\[
+\theta_1 \land ... \land \theta_{i-1} \land \theta_{i+1} \land ... \land \theta_n
+\]</div>
+<p><strong>析取连接条件</strong>:</p>
+<div class="arithmatex">\[
 r \bowtie_{\theta_1 \lor \theta_2 \lor ... \lor \theta_n} s
-$$</p>
-<p>可分别计算每个 join, 然后求并:
-$$
+\]</div>
+<p>可分别计算每个 join, 然后求并:</p>
+<div class="arithmatex">\[
 (r \bowtie_{\theta_1} s) \cup (r \bowtie_{\theta_2} s) \cup ... \cup (r \bowtie_{\theta_n} s)
-$$</p>
+\]</div>
 <hr>
 <h2 id="6-other-operations">* 6. Other Operations 其他操作</h2>
 <hr>
@@ -3757,10 +3757,10 @@ $$</p>
 <ul>
 <li>中间结果写磁盘再读回, 代价可能很高</li>
 </ul>
-<p>总代价:
-$$
+<p>总代价:</p>
+<div class="arithmatex">\[
 各个操作代价之和 + 中间结果写入磁盘的代价
-$$</p>
+\]</div>
 <p>优化: <strong>Double buffering</strong></p>
 <ul>
 <li>每个操作使用两个输出 buffer</li>
@@ -3854,7 +3854,7 @@ $$</p>
     <span class="md-icon" title="最后更新">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:22:58 CST">2026年12月5日</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:42:19 CST">2026年12月5日</span>
   </span>
 
     

@@ -3225,11 +3225,11 @@ maxLevel: 3
 <h3 id="22-error-correcting-codes">2.2 Error-Correcting Codes 纠错码</h3>
 <p>为了纠正全部单 bit 错误，需满足：</p>
 <p>对于某个<code>codeword</code>, 发生单bit错误时, 需要的编码模式个数为: <span class="arithmatex">\(n = m + r\)</span>, 加上原本正确的<code>codeword</code>, 需要的编码模式个数为<code>n + 1 = m + r + 1</code></p>
-<p>对于全部<span class="arithmatex">\(2^m\)</span>个<code>codeword</code>来说, 共需要<span class="arithmatex">\(2^m \times (n + 1)\)</span> 种编码模式, 为了容纳这些编码模式, 需要让<span class="arithmatex">\(2^m \times (n + 1) &lt;= 2^n\)</span>, 最后化简得到
-$$
+<p>对于全部<span class="arithmatex">\(2^m\)</span>个<code>codeword</code>来说, 共需要<span class="arithmatex">\(2^m \times (n + 1)\)</span> 种编码模式, 为了容纳这些编码模式, 需要让<span class="arithmatex">\(2^m \times (n + 1) &lt;= 2^n\)</span>, 最后化简得到</p>
+<div class="arithmatex">\[
 m+r+1 ≤ 2^r
-$$
-它给出了所需校验 bit 数 <code>r</code> 的下界</p>
+\]</div>
+<p>它给出了所需校验 bit 数 <code>r</code> 的下界</p>
 <div class="admonition tip">
 <p class="admonition-title">两种限制的联系</p>
 <p><strong>与Hamming Code限制的联系</strong>(个人理解): 在设计一个具体的纠错模式的过程中, 需要明确两个事情:</p>
@@ -3427,9 +3427,10 @@ summary:</li>
 <h2 id="4-sliding-window-protocols">4. Sliding Window Protocols 滑动窗口协议</h2>
 <p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/8372a8615cdfabaaf508e3be.png" data-desc-position="bottom"><img alt="" src="../../assets/8372a8615cdfabaaf508e3be.png"></a>
 <a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/eb1de3269567c5014836c79e.png" data-desc-position="bottom"><img alt="" src="../../assets/eb1de3269567c5014836c79e.png"></a></p>
-<p>可以推导出:$$
+<p>可以推导出:</p>
+<div class="arithmatex">\[
 Utilization = \frac{N}{2BD + 1}
-$$</p>
+\]</div>
 <div class="admonition info">
 <p class="admonition-title">带宽时延积</p>
 <p>BDP = B * D, 带宽时延积: 在发送方连续发送数据的情况下，<strong>同一时刻能够容纳在链路中的数据量</strong>, 其中B表示带宽, D表示单向传播时延</p>
@@ -3513,7 +3514,7 @@ $$</p>
     <span class="md-icon" title="最后更新">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:22:58 CST">2026年12月5日</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:42:19 CST">2026年12月5日</span>
   </span>
 
     

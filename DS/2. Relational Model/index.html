@@ -3053,10 +3053,10 @@
 <li><span class="arithmatex">\(R = (A_1, ..., A_m, B_1, ..., B_n)\)</span></li>
 <li><span class="arithmatex">\(S = (B_1, ..., B_n)\)</span></li>
 </ul>
-<p>则<span class="arithmatex">\(r \div s\)</span>的结果是定义在关系模式 <span class="arithmatex">\(R - S = (A_1, ..., A_m)\)</span> 上的关系,
-$$
-R \div S  = {t | t \in \Pi_{R-S}(r) \land \forall u\in s (tu \in r) }
-$$</p>
+<p>则<span class="arithmatex">\(r \div s\)</span>的结果是定义在关系模式 <span class="arithmatex">\(R - S = (A_1, ..., A_m)\)</span> 上的关系,</p>
+<div class="arithmatex">\[
+R \div S  = \{t | t \in \Pi_{R-S}(r) \land \forall u\in s (tu \in r) \}
+\]</div>
 <div class="admonition info">
 <p class="admonition-title">概念与定义</p>
 <p>商来自于<span class="arithmatex">\(\Pi _{R-S}(r)\)</span>, 并且其元组t与s所有元组的拼接被r覆盖</p>
@@ -3065,10 +3065,10 @@ $$</p>
 <p><strong>性质</strong>: 假设 <span class="arithmatex">\(q = r \div s\)</span>, 那么<strong>q</strong>就是满足<span class="arithmatex">\(q\times s \subseteq r\)</span>的<strong>最大关系</strong></p>
 <p>该预算适用于所有带有<strong>"for all"</strong>字样的语句</p>
 <p>用基本代数运算定义除法操作: 设<span class="arithmatex">\(r(R)和s(S)\)</span>是两个关系, 且<span class="arithmatex">\(S\subseteq R\)</span></p>
-<p>则:
-$$
-r \div s = \Pi <em r-s="">{R-S}(r) - \Pi</em>(r))
-$$}((\Pi_{R-S}(r)\times s) - \Pi_{R-S, S</p>
+<p>则:</p>
+<div class="arithmatex">\[
+r \div s = \Pi _{R-S}(r) - \Pi_{R-S}((\Pi_{R-S}(r)\times s) - \Pi_{R-S, S}(r))
+\]</div>
 <ul>
 <li>
 <p>其中<span class="arithmatex">\(\Pi_{R-S, S}(r)\)</span>只是对r的简单重排序</p>
@@ -3085,12 +3085,12 @@ $$}((\Pi_{R-S}(r)\times s) - \Pi_{R-S, S</p>
 <li>后跟一个表达式, 其结果作为查询输出显示</li>
 <li>赋值必须总是赋给一个临时关系变量</li>
 </ul>
-<p>示例: 将<span class="arithmatex">\(r \div s\)</span>写为: 
-$$
-temp1 \leftarrow \Pi_{R-S}(r)   \
-temp2 \leftarrow \Pi_{(temp1 \times s) - \Pi_{R-S,S}(r)}    \
+<p>示例: 将<span class="arithmatex">\(r \div s\)</span>写为: </p>
+<div class="arithmatex">\[
+temp1 \leftarrow \Pi_{R-S}(r)   \\
+temp2 \leftarrow \Pi_{(temp1 \times s) - \Pi_{R-S,S}(r)}    \\
 result = temp1 - temp2
-$$</p>
+\]</div>
 <div class="admonition tip">
 <p class="admonition-title">理解与方法</p>
 <p>右边表达式的结果被赋值给临时变量</p>
@@ -3127,10 +3127,10 @@ $$</p>
 <li>Outer join 外连接</li>
 </ul>
 <h3 id="41-generalized-projection">4.1 Generalized Projection 广义投影</h3>
-<p>扩展了投影操作, 允许在投影列表中使用<strong>算数函数</strong>
-$$
+<p>扩展了投影操作, 允许在投影列表中使用<strong>算数函数</strong></p>
+<div class="arithmatex">\[
 \Pi_{F_1, F_2, ...,F_n}(E)
-$$</p>
+\]</div>
 <ul>
 <li>E 是任意的关系代数表达式</li>
 <li>每个<span class="arithmatex">\(F_1,...,F_n\)</span>都是包含常量和E的模式中的属性的算数表达式</li>
@@ -3142,10 +3142,10 @@ $$</p>
 <h3 id="42-aggregate-functions-and-operations">4.2 Aggregate Functions and Operations 聚合函数以及操作</h3>
 <p><strong>聚合函数</strong>接收一系列值, 并且返回一个单一值作为结果</p>
 <p><a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/0da2c86ca3ca122ee9ec3c88.png" data-desc-position="bottom"><img alt="image-20260324112151814" src="../../assets/0da2c86ca3ca122ee9ec3c88.png"></a></p>
-<p><strong>聚合函数</strong>在关系代数中:
-$$
-<em f1_a1_="" f2_a2_="" fn_an_="" class="..,">{G1, G2, ...,Gn}g</em>(E)
-$$</p>
+<p><strong>聚合函数</strong>在关系代数中:</p>
+<div class="arithmatex">\[
+_{G1, G2, ...,Gn}g_{F1(A1), F2(A2), ..., Fn(An)}(E)
+\]</div>
 <ul>
 <li>E 是任意的关系代数表达式</li>
 <li><span class="arithmatex">\(G1, G2, ..., Gn\)</span>是用于分组的一系列的属性（可以为空）</li>
@@ -3233,10 +3233,10 @@ $$</p>
 </ul>
 <p><strong>4.5.3 Updating</strong></p>
 <p>一种机制去修改元组中的一个值， 而不是改变元组中的所有值</p>
-<p>使用<strong>广义投影</strong>去完成这个任务：
-$$
+<p>使用<strong>广义投影</strong>去完成这个任务：</p>
+<div class="arithmatex">\[
 r \leftarrow \Pi_{F1, F2,...,Fi,}(r)
-$$</p>
+\]</div>
 <ul>
 <li>
 <p>每个<span class="arithmatex">\(F_i\)</span>:</p>
@@ -3266,7 +3266,7 @@ $$</p>
     <span class="md-icon" title="最后更新">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:22:58 CST">2026年12月5日</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:42:19 CST">2026年12月5日</span>
   </span>
 
     

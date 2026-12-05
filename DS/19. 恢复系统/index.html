@@ -3210,15 +3210,15 @@
 <p>流程:</p>
 <ol>
 <li>事务开始时写 <code>&lt;Ti start&gt;</code></li>
-<li>每个 <code>write(X)</code> 只写 log record:
-$$
-<t_i, x,="" v="">
-$$
-其中 <span class="arithmatex">\(V\)</span> 是 X 的新值, 不再记录 old value</t_i,></li>
-<li>此时不修改数据库</li>
-<li>事务 partial commit 时写 <code>&lt;Ti commit&gt;</code></li>
-<li>读取 log, 根据 log 执行之前推迟的写操作</li>
+<li>每个 <code>write(X)</code> 只写 log record:</li>
 </ol>
+<div class="arithmatex">\[
+&lt;T_i, X, V&gt;
+\]</div>
+<p>其中 <span class="arithmatex">\(V\)</span> 是 X 的新值, 不再记录 old value
+3. 此时不修改数据库
+4. 事务 partial commit 时写 <code>&lt;Ti commit&gt;</code>
+5. 读取 log, 根据 log 执行之前推迟的写操作</p>
 <div class="admonition tip">
 <p class="admonition-title">理解与方法</p>
 <p>因为 commit 前数据库未被修改, 所以不需要 old value</p>
@@ -3306,12 +3306,12 @@ $$
 <ol>
 <li>将内存中的所有 log records 输出到 stable storage</li>
 <li>将所有 modified buffer blocks 输出到磁盘</li>
-<li>写 log record:
-$$
-<checkpoint\ l="">
-$$
-其中 <span class="arithmatex">\(L\)</span> 是一个<code>list</code> 是 checkpoint 时仍 active 的事务列表, 即已经<code>start</code>但是没有<code>commit</code></checkpoint\></li>
+<li>写 log record:</li>
 </ol>
+<div class="arithmatex">\[
+&lt;checkpoint\ L&gt;
+\]</div>
+<p>其中 <span class="arithmatex">\(L\)</span> 是一个<code>list</code> 是 checkpoint 时仍 active 的事务列表, 即已经<code>start</code>但是没有<code>commit</code></p>
 <div class="admonition warning">
 <p class="admonition-title">注意事项</p>
 <p>checkpoint 期间会暂停所有更新</p>
@@ -3332,10 +3332,12 @@ $$
 <li>从 log 尾部向前扫描 <span class="arithmatex">\(T_i\)</span> 的 log records</li>
 <li>对 <code>&lt;Ti, Xj, V1, V2&gt;</code>:</li>
 <li>将 <span class="arithmatex">\(X_j\)</span> 恢复为 <span class="arithmatex">\(V_1\)</span></li>
-<li>写 compensation log record 补偿日志记录(也要遵循WAL):
-$$
-<t_i, x_j,="" v_1="">
-$$</t_i,></li>
+<li>写 compensation log record 补偿日志记录(也要遵循WAL):</li>
+</ol>
+<div class="arithmatex">\[
+&lt;T_i, X_j, V_1&gt;
+\]</div>
+<ol>
 <li>找到 <code>&lt;Ti start&gt;</code> 后停止</li>
 <li>写 <code>&lt;Ti abort&gt;</code></li>
 </ol>
@@ -3538,17 +3540,19 @@ $$</t_i,></li>
 <h3 id="113-operation-logging">11.3 Operation Logging</h3>
 <p>operation logging 过程:</p>
 <ol>
-<li>操作开始:
-$$
-<t_i, o_j,="" operation\text{-}begin="">
-$$</t_i,></li>
+<li>操作开始:</li>
+</ol>
+<div class="arithmatex">\[
+&lt;T_i, O_j, operation\text{-}begin&gt;
+\]</div>
+<ol>
 <li>操作执行中:</li>
 <li>记录普通 physical redo / physical undo log</li>
-<li>操作完成:
-$$
-<t_i, o_j,="" operation\text{-}end,="" u="">
-$$</t_i,></li>
+<li>操作完成:</li>
 </ol>
+<div class="arithmatex">\[
+&lt;T_i, O_j, operation\text{-}end, U&gt;
+\]</div>
 <p>其中 <span class="arithmatex">\(U\)</span> 包含 logical undo 所需信息
 <a class="glightbox" data-type="image" data-width="90%" data-height="auto" href="../../assets/855a14276ebfd63c9f946d2d.png" data-desc-position="bottom"><img alt="Pasted image 20260627224652" src="../../assets/855a14276ebfd63c9f946d2d.png"></a>
 若 crash/rollback 发生在 operation 完成前:</p>
@@ -3570,18 +3574,18 @@ $$</t_i,></li>
 <li>若遇到普通 update record:</li>
 <li>执行 physical undo</li>
 <li>写 redo-only log record</li>
-<li>若遇到:$<span class="arithmatex">\(&lt;T_i, O_j, operation\text{-}end, U&gt;\)</span>$</li>
+<li>若遇到:<span class="arithmatex">\(&lt;T_i, O_j, operation\text{-}end, U&gt;\)</span></li>
 <li>用 <span class="arithmatex">\(U\)</span> 执行 logical undo</li>
 <li>undo 过程中产生的更新也正常记 log</li>
-<li>操作回滚结束后写:$<span class="arithmatex">\(&lt;T_i, O_j, operation\text{-}abort&gt;\)</span>$</li>
+<li>操作回滚结束后写:<span class="arithmatex">\(&lt;T_i, O_j, operation\text{-}abort&gt;\)</span></li>
 <li>跳过该 operation-begin 之前的内部 log records</li>
 <li>
 <p>遇到 <code>&lt;Ti start&gt;</code> 后写 <code>&lt;Ti abort&gt;</code></p>
 <p>若遇到：<code>redo-only record</code>，忽略
-若遇到：$<span class="arithmatex">\(&lt;T_i,O_j,operation-abort&gt;\)</span>$
-- 跳过所有前面的<span class="arithmatex">\(T_i\)</span>的log记录，直到找到$<span class="arithmatex">\(&lt;T_i,O_j,operation-begin&gt;\)</span>$
-若遇到：$<span class="arithmatex">\(&lt;T_i,start&gt;\)</span>$停止 scan</p>
-<p>最后向日志中添加$<span class="arithmatex">\(&lt;T_i,abort&gt;\)</span>$</p>
+若遇到：<span class="arithmatex">\(&lt;T_i,O_j,operation-abort&gt;\)</span>
+- 跳过所有前面的<span class="arithmatex">\(T_i\)</span>的log记录，直到找到<span class="arithmatex">\(&lt;T_i,O_j,operation-begin&gt;\)</span>
+若遇到：<span class="arithmatex">\(&lt;T_i,start&gt;\)</span>停止 scan</p>
+<p>最后向日志中添加<span class="arithmatex">\(&lt;T_i,abort&gt;\)</span></p>
 </li>
 </ol>
 <p>跳过已撤销操作的 log 很重要:</p>
@@ -3725,22 +3729,22 @@ $$</t_i,></li>
 <ol>
 <li>从最后一个完整 checkpoint log record 开始</li>
 <li>读取 checkpoint 中的 DirtyPageTable</li>
-<li>设置:
-$$
-RedoLSN = min(DirtyPageTable 中所有 RecLSN)
-$$
-若没有 dirty page, 则 RedoLSN 为 checkpoint record 的 LSN</li>
-<li>将 undo-list 设为 checkpoint 中 active transactions</li>
-<li>读取undo-list 中每个事务的最后一条日志，让事务知道从哪里开始rollback</li>
-<li>从 checkpoint 向前扫描</li>
-<li>若发现某事务 log record 但事务不在 undo-list, 加入 undo-list</li>
-<li>遇到 update log:</li>
-<li>更新 DirtyPageTable</li>
-<li>若 page 不在表中, 加入并设置 RecLSN 为该 log 的 LSN</li>
-<li>遇到 transaction end log:</li>
-<li>从 undo-list 删除事务</li>
-<li>记录每个 undo-list 事务的 last log record</li>
+<li>设置:</li>
 </ol>
+<div class="arithmatex">\[
+RedoLSN = min(DirtyPageTable 中所有 RecLSN)
+\]</div>
+<p>若没有 dirty page, 则 RedoLSN 为 checkpoint record 的 LSN
+4. 将 undo-list 设为 checkpoint 中 active transactions
+5. 读取undo-list 中每个事务的最后一条日志，让事务知道从哪里开始rollback
+6. 从 checkpoint 向前扫描
+7. 若发现某事务 log record 但事务不在 undo-list, 加入 undo-list
+8. 遇到 update log:
+   - 更新 DirtyPageTable
+   - 若 page 不在表中, 加入并设置 RecLSN 为该 log 的 LSN
+8. 遇到 transaction end log:
+   - 从 undo-list 删除事务
+9. 记录每个 undo-list 事务的 last log record</p>
 <p>结束后:</p>
 <ul>
 <li>RedoLSN 确定 redo 起点</li>
@@ -3847,7 +3851,7 @@ $$
     <span class="md-icon" title="最后更新">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:22:58 CST">2026年12月5日</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月5日 22:42:19 CST">2026年12月5日</span>
   </span>
 
     
