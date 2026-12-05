@@ -264,20 +264,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
   
@@ -743,20 +738,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
   
@@ -970,20 +960,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
             
   
   
@@ -1141,20 +1126,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -1342,20 +1322,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
@@ -1866,20 +1841,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
             
   
   
@@ -2289,20 +2259,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
             
   
   
@@ -2622,10 +2587,10 @@ maxLevel: 3
 </ol>
 </li>
 </ul>
-<blockquote>
-<p>[!info]
-<strong>CPU brust</strong>: CPU 执行周期, 也叫CPU突发, 指的是两次I/O等待之间, CPU执行计算的时间</p>
-</blockquote>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p><strong>CPU brust</strong>: CPU 执行周期, 也叫CPU突发, 指的是两次I/O等待之间, CPU执行计算的时间</p>
+</div>
 <p><img alt="" src="../../assets/f6c29916e66d0ee111db9c99.png" /></p>
 <h3 id="11-cpu-scheduler">1.1 CPU Scheduler</h3>
 <p>CPU Scheduler 从内存中 ready 状态的进程中选择一个, 并将 CPU 分配给它</p>
@@ -2634,10 +2599,10 @@ maxLevel: 3
 2. 从 <code>running</code> 切换到 <code>ready</code> (如发生中断)
 3. 从 <code>waiting</code> 切换到 <code>ready</code> (如 I/O 完成)
 4. 终止 (terminated)</p>
-<blockquote>
-<p>[!tip] 
-1 和 4 属于 <strong>nonpreemptive (非抢占式)</strong> 调度; 其余情况均为 <strong>preemptive (抢占式)</strong> 调度</p>
-</blockquote>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>1 和 4 属于 <strong>nonpreemptive (非抢占式)</strong> 调度; 其余情况均为 <strong>preemptive (抢占式)</strong> 调度</p>
+</div>
 <h3 id="12-dispatcher">1.2 Dispatcher 分派器</h3>
 <p><strong>Dispatcher</strong>: 将 CPU 控制权交给 short-term scheduler 选中的进程, 涉及:
 - 切换上下文 (switching context)
@@ -2682,20 +2647,20 @@ maxLevel: 3
 </tr>
 </tbody>
 </table>
-<blockquote>
-<p>[!info]
-带权周转时间 = 周转时间 / 执行时间
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>带权周转时间 = 周转时间 / 执行时间
 注意 waiting time 不要与进程的 <code>waiting</code> 状态混淆</p>
-</blockquote>
+</div>
 <h2 id="3-scheduling-algorithms">3. Scheduling Algorithms 调度算法</h2>
 <h3 id="31-first-come-first-served-fcfs">3.1 First-Come, First-Served (FCFS)</h3>
 <p>先来先服务, <strong>非抢占式</strong>
 <img alt="" src="../../assets/938cc2ce655be6267c1f880d.png" />
 <img alt="" src="../../assets/3813fd5b57cff8c5a6e7c0b7.png" /></p>
-<blockquote>
-<p>[!tip]
-可以看到进程到达的顺序很重要</p>
-</blockquote>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>可以看到进程到达的顺序很重要</p>
+</div>
 <ul>
 <li><strong>Convoy effect (护航效应)</strong>: 短进程排在长进程后面, 平均等待时间可能很长, 导致 CPU/I/O 设备空闲</li>
 <li>有利于长作业, 不利于短作业; </li>
@@ -2709,10 +2674,10 @@ maxLevel: 3
 <p><img alt="" src="../../assets/65b805a11116daa4f62c3945.png" />
 <img alt="" src="../../assets/887cca895bc805ffe22d1ef0.png" /></p>
 <h4 id="cpu-burst">预测下一个 CPU burst 的长度</h4>
-<blockquote>
-<p>[!tip]
-<strong>OS 不知道每个进程在下一次主动释放 CPU（例如发起阻塞式 I/O 请求或进程结束）之前，还需要执行多长时间</strong></p>
-</blockquote>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p><strong>OS 不知道每个进程在下一次主动释放 CPU（例如发起阻塞式 I/O 请求或进程结束）之前，还需要执行多长时间</strong></p>
+</div>
 <p>无法预知下一个 burst 的长度, 可以根据之前的长度, 使用<strong>指数平均法 (exponential averaging)</strong> 估计:</p>
 <div class="arithmatex">\[
 τ_{n+1} = α·t_n + (1-α)·τ_n
@@ -2739,10 +2704,10 @@ maxLevel: 3
 <p>解决: <strong>Aging (老化)</strong> —— 随时间推移提高进程的优先级, 即 <strong>Dynamic Priority (动态优先级)</strong></p>
 </li>
 </ul>
-<blockquote>
-<p>[!example]
-MIT 的 IBM7094机器在1973年关机时, 发现一个1967年提交的低优先级进程还没被运行!!! (就很离谱)</p>
-</blockquote>
+<div class="admonition example">
+<p class="admonition-title">Example</p>
+<p>MIT 的 IBM7094机器在1973年关机时, 发现一个1967年提交的低优先级进程还没被运行!!! (就很离谱)</p>
+</div>
 <h3 id="34-highest-response-ratio-next-hrrn">3.4 Highest Response Ratio Next (HRRN, 高响应比优先)</h3>
 <p><strong>响应比 R = (waiting time + CPU brust)/CPU brust</strong>, 将 R 当作优先级
 - R 越高, 优先级越高</p>
@@ -2759,19 +2724,19 @@ MIT 的 IBM7094机器在1973年关机时, 发现一个1967年提交的低优先�
 </ul>
 <h3 id="35-round-robin-rr">3.5 Round Robin (RR)</h3>
 <p>每个进程获得一个小的 CPU 时间片 (<strong>time quantum</strong>, 通常 10-100 ms), 时间片用完后被抢占, 加到 ready queue 末尾</p>
-<blockquote>
-<p>[!example]+
-<img alt="" src="../../assets/140d7707492610f4416962eb.png" /></p>
-</blockquote>
+<details class="example" open="open">
+<summary>Example</summary>
+<p><img alt="" src="../../assets/140d7707492610f4416962eb.png" /></p>
+</details>
 <p>性质:</p>
 <ul>
 <li>平均周转时间通常高于 SJF, 但<strong>响应更好</strong></li>
 </ul>
-<blockquote>
-<p>[!tip]
-Response time 与 CPU utilization不能同时满足: 
-  因为提升CPU utilization需要频繁进行调度, 但是过程中带来的开销会使得Response time下降</p>
-</blockquote>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Response time 与 CPU utilization不能同时满足: 
+    因为提升CPU utilization需要频繁进行调度, 但是过程中带来的开销会使得Response time下降</p>
+</div>
 <ul>
 <li>若 ready queue 有 n 个进程、时间片为 q, 则每个进程获得 1/n 的 CPU 时间(每次至多 q), 没有进程等待超过 <strong>(n-1)q</strong></li>
 <li><strong>q 很大</strong> → 退化为 FCFS; <strong>q 很小</strong> → 上下文切换开销过大</li>
@@ -2779,10 +2744,10 @@ Response time 与 CPU utilization不能同时满足:
 <li>无饥饿;</li>
 <li>应用于 Time-sharing system (分时系统)、Multi-tasking system</li>
 </ul>
-<blockquote>
-<p>[!note]
-<img alt="" src="../../assets/10d12595eb04eb16495b150f.png" /></p>
-</blockquote>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><img alt="" src="../../assets/10d12595eb04eb16495b150f.png" /></p>
+</div>
 <h3 id="36-multilevel-queue">3.6 Multilevel Queue (多级队列)</h3>
 <p>Ready queue 被划分为多个独立的队列, 每个queue有自己的调度算法, 如:
 - <strong>foreground (交互)</strong> —— 用 RR
@@ -2805,18 +2770,25 @@ Response time 与 CPU utilization不能同时满足:
 - <strong>优先级越高的队列, 时间片越短</strong>: 提升响应速度与交互性
 - 每个队列内部采用 FCFS; <strong>若时间片内未完成</strong>, 转入下一级队列
 - 按队列优先级调度, 仅当上一级为空时才运行下一级</p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>OS通常认为:</p>
+<div class="highlight"><pre><span></span><code>1. 如果一个进程在时间片耗尽之前主动释放, 则它可能是I/O密集型或交互型进程
+2. 如果一个进程经常用完整个时间片, 则它可能是CPU密集型
+</code></pre></div>
+</div>
+<details class="example">
+<summary>Example</summary>
+</details>
+<p>例: 三个队列</p>
 <blockquote>
-<p>[!tip]
-OS通常认为:
-  1. 如果一个进程在时间片耗尽之前主动释放, 则它可能是I/O密集型或交互型进程
-  2. 如果一个进程经常用完整个时间片, 则它可能是CPU密集型</p>
-<p>[!example]-</p>
-<p>例: 三个队列
-1.  Q0 – RR, time quantum 8 ms
-2. Q1 – RR, time quantum 16 ms
-3.  Q2 – FCFS
+<ol>
+<li>Q0 – RR, time quantum 8 ms</li>
+<li>Q1 – RR, time quantum 16 ms</li>
+<li>Q2 – FCFS
 <img alt="" src="../../assets/f7926aa6b040cdb5614963f5.png" />
-  新作业进入 Q0, 8 ms 内未完成则移入 Q1; 在 Q1 再获得 16 ms, 仍未完成则被移入 Q2</p>
+  新作业进入 Q0, 8 ms 内未完成则移入 Q1; 在 Q1 再获得 16 ms, 仍未完成则被移入 Q2</li>
+</ol>
 </blockquote>
 <h2 id="4-multiple-processor-scheduling">4. Multiple-Processor Scheduling</h2>
 <p>多 CPU 时调度更复杂:
@@ -2828,12 +2800,14 @@ OS通常认为:
 <li><strong>Asymmetric Multiprocessing (ASMP, 非对称多处理)</strong>: 只有一个处理器访问系统数据结构, 其他处理器只执行用户代码</li>
 <li><strong>Symmetric Multiprocessing (SMP, 对称多处理)</strong>: 每个处理器自调度, 多个处理器可能访问并更新公共数据结构</li>
 </ul>
-<blockquote>
-<p>[!info]
-1. <strong>多处理器系统中的同构处理器:</strong> 指的是系统中的处理器具有相同或等价的计算能力, 体系结构, 能够执行相同的任务
-2. <strong>处理器亲和性</strong>: 操作系统倾向于让进程继续在之前执行过的CPU上运行
-3. <strong>负载均衡</strong>: OS尽可能均衡各个CPU的工作负载, 避免部分CPU过于繁忙</p>
-</blockquote>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<ol>
+<li><strong>多处理器系统中的同构处理器:</strong> 指的是系统中的处理器具有相同或等价的计算能力, 体系结构, 能够执行相同的任务</li>
+<li><strong>处理器亲和性</strong>: 操作系统倾向于让进程继续在之前执行过的CPU上运行</li>
+<li><strong>负载均衡</strong>: OS尽可能均衡各个CPU的工作负载, 避免部分CPU过于繁忙</li>
+</ol>
+</div>
 <h2 id="5-real-time-scheduling">5. Real-Time Scheduling</h2>
 <p>实时调度器的根本目标: <strong>保证所有任务都满足 deadline</strong></p>
 <p>性能以<strong>可预测性和可靠性</strong>衡量, 而非平均吞吐率或周转时间</p>
@@ -2844,21 +2818,23 @@ OS通常认为:
 <p>算法:
 - <strong>Earliest Deadline First (EDF, 最早截止时间优先)</strong>
 - <strong>Least Laxity First (LLF, 最低松弛度优先)</strong>: 松弛度 = 必须完成的时间 − 运行需要的时间 − 当前时间</p>
-<blockquote>
-<p>[!example]
- 例: 任务须在 400ms 时完成, 需运行 150ms, 当前 100ms, 松弛度 = 400 − 150 − 100 = 150ms
-- <strong>Rate Monotonic Scheduling (速率单调调度)</strong>: 基于任务周期分配优先级, <strong>周期越短优先级越高</strong></p>
-</blockquote>
+<div class="admonition example">
+<p class="admonition-title">Example</p>
+<p>例: 任务须在 400ms 时完成, 需运行 150ms, 当前 100ms, 松弛度 = 400 − 150 − 100 = 150ms</p>
+</div>
+<ul>
+<li><strong>Rate Monotonic Scheduling (速率单调调度)</strong>: 基于任务周期分配优先级, <strong>周期越短优先级越高</strong></li>
+</ul>
 <h2 id="6-thread-scheduling">6. Thread Scheduling</h2>
 <p>又称 <strong>Contention Scope (竞争范围)</strong>: 描述一个线程需要和哪些线程竞争执行资源, 以及由谁决定竞争结果
 - <strong>Local Scheduling (Process-Contention Scope, PCS)</strong>: 线程库决定哪个线程放到可用的 LWP 上 (many-to-one 模型)
 <img alt="" src="../../assets/899795ea188283356ebf2e56.png" />
 - <strong>Global Scheduling (System-Contention Scope, SCS)</strong>: 内核决定下一个运行哪个 kernel thread (one-to-one 模型)
 <img alt="" src="../../assets/a0ee9f02f270e1a784d8d148.png" /></p>
-<blockquote>
-<p>[!info]
-<strong>LWP</strong>, Lightweight Process: 轻量级线程, 在经典线程模型中充当用户级线程和内核执行资源之间的桥梁</p>
-</blockquote>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p><strong>LWP</strong>, Lightweight Process: 轻量级线程, 在经典线程模型中充当用户级线程和内核执行资源之间的桥梁</p>
+</div>
 
 
 
@@ -2914,12 +2890,14 @@ OS通常认为:
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.top", "toc.follow", "search.suggest", "search.highlight", "navigation.sections"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.top", "toc.follow", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="../../javascripts/toc.js"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
       
