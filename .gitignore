@@ -1,0 +1,6 @@
+# Only the reviewed publication tree and its configuration may be added.
+/*
+!/.gitignore
+!/mkdocs.yml
+!/requirements.txt
+!/docs/
