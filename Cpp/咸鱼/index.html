@@ -1,0 +1,5180 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://qijiayi101.github.io/QiJiayi-s-notes/Cpp/%E5%92%B8%E9%B1%BC/">
+      
+      
+        <link rel="prev" href="../%E5%8F%98%E9%87%8F/">
+      
+      
+        <link rel="next" href="../%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+    
+    
+      
+        <title>咸鱼 - QiJiayi 的课程笔记</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1-abstraction" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="QiJiayi 的课程笔记" class="md-header__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            QiJiayi 的课程笔记
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              咸鱼
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/QiJiayi101/QiJiayi-s-notes" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    QiJiayi101/QiJiayi-s-notes
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="QiJiayi 的课程笔记" class="md-nav__button md-logo" aria-label="QiJiayi 的课程笔记" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    QiJiayi 的课程笔记
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/QiJiayi101/QiJiayi-s-notes" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    QiJiayi101/QiJiayi-s-notes
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ADS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/lecture%201%20AVL%20and%20Splay%20Tree/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lecture 1 AVL and Splay Tree
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/lecture%202%20Red-Black%20and%20B%2BTree/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lecture 2 Red-Black and B+Tree
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/lecture%203%20%E5%80%92%E6%8E%92%E7%B4%A2%E5%BC%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lecture 3 倒排索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/lecture%204%20%E5%B7%A6%E5%8A%BF%E5%A0%86%E5%92%8C%E6%96%9C%E5%A0%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lecture 4 左势堆和斜堆
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/Lecture%205%20Binomial%20Queue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 5 Binomial Queue
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/lecture%206%20Backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lecture 6 Backtracking
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/Lecture%207%20Divide%20and%20Conquer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 7 Divide and Conquer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/Lecture%208%20Dynamic%20Programming/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 8 Dynamic Programming
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/Lecture%209%20Greedy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 9 Greedy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/lecture%2010%20NP-completement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lecture 10 NP-completement
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/lecture%2011%20%E8%BF%91%E4%BC%BC%E7%AE%97%E6%B3%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lecture 11 近似算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/lecture%2012%20Local%20Search/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lecture 12 Local Search
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/lecture%2013%20%E9%9A%8F%E6%9C%BA%E7%AE%97%E6%B3%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lecture 13 随机算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/lecture%2014%20%E5%B9%B6%E8%A1%8C%E7%AE%97%E6%B3%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lecture 14 并行算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ADS/lecture%2015%20%E5%A4%96%E9%83%A8%E6%8E%92%E5%BA%8F/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lecture 15 外部排序
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机系统原理
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    计算机系统原理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%201%20%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%8A%BD%E8%B1%A1%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E6%8A%80%E6%9C%AF/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    chapter 1 计算机抽象以及相关技术
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%202%20Instructions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    chapter 2 Instructions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%203%20Arithmetic%20for%20Computers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    chapter 3 Arithmetic for Computers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%204%20Processor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    chapter 4 Processor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%205%20%E5%BC%80%E5%8F%91%E5%AD%98%E5%82%A8%E5%99%A8%E5%B1%82%E6%AC%A1%E7%BB%93%E6%9E%84/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    chapter 5 开发存储器层次结构
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86/chapter%206%20%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E7%B3%BB%E7%BB%9F/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    chapter 6 输入输出系统
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CN
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CN
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CN/Chapter%201/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CN/Chapter%202/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CN/Chapter%203/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CN/Chapter%204/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cpp
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cpp
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../C%2B%2B%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    C++笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E5%8F%98%E9%87%8F/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    变量
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    咸鱼
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    咸鱼
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-abstraction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Abstraction 抽象
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-oop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. OOP
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. OOP">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. 封装
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 继承&amp;多态
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.2 继承&amp;多态">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#221" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.1. 继承
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#222" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.2. 多态
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.类
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.类">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 类的定义&amp;定义与声明
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 类的成员
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.2 类的成员">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#this" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        this指针
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-inline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 inline 函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 构造函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 默认参数与函数重载
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.5 默认参数与函数重载">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#351" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.1 默认参数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#352" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.2 函数重载
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#353-nullptr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.3 nullptr
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 成员初始化&amp;委托构造
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.6 成员初始化&amp;委托构造">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#361" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.1 默认构造函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#362" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.2 成员初始化列表
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#363" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.3 委托构造
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#37" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7 析构函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#38" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8 构造与析构的时机与顺序
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-ii" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 类(II) 拷贝赋值,运算符重载与引用
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. 类(II) 拷贝赋值,运算符重载与引用">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 拷贝赋值运算符及其重载
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 运算符重载
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 引用
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.3 引用">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#const" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        const
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        引用与临时对象
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        引用与重载解析
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#const_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        类的引用与const成员
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-cincout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 输入输出: cin&amp;cout
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45-const-and-static" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5 const and static
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.5 const and static">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#const_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        const 成员函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#static" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        static成员变量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#static_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        static成员函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-iii-smfs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. 类(III)隐式类型转换, 拷贝构造, SMFs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. 类(III)隐式类型转换, 拷贝构造, SMFs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 标准类型转换与用户自定义转换
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.1 标准类型转换与用户自定义转换">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        标准转换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        用户定义的转换
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="用户定义的转换">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#converting-constructor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        转换构造函数 converting constructor
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        用户自定义的转换函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#contextual-conversions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        上下文转换 Contextual conversions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 拷贝构造函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-copy-elision-rvo-nrvo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 拷贝省略(copy elision): RVO &amp; NRVO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-smfs-rule-of-three-rule-of-zero" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 SMFs, Rule of Three, Rule of Zero
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.4 SMFs, Rule of Three, Rule of Zero">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#special-member-functions-smf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Special Member Functions (SMF)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rule-of-three" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rule of Three
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rule-of-zero" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rule of Zero
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-stl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. 模板基础知识以及STL的使用
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. 模板基础知识以及STL的使用">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 泛型编程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 模板与隐式实例化
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.2 模板与隐式实例化">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        隐式实例化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        模板参数推导
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        运算符模板
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        默认模板参数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        模板成员
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-stl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 STL基本使用
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.3 STL基本使用">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        vector
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sort" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sort
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#contain-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contain library
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#algorithm-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Algorithm library
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-stl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. 模板-理解STL: 迭代器与函数对象
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. 模板-理解STL: 迭代器与函数对象">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 迭代器
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 迭代器分类
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. 智能指针基础
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. 智能指针基础">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 模板的显示特化与偏特化
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9.1 模板的显示特化与偏特化">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#explicit-specialization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        显示特化 Explicit Specialization
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        偏特化
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2 智能指针
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9.2 智能指针">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#stdunique_ptr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        std::unique_ptr
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stdshared_ptr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        std::shared_ptr
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3 垃圾回收
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-iv-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. 类(Ⅳ)-继承
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. 类(Ⅳ)-继承">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-hiding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1 继承与hiding
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2 多继承与虚继承
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#103" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3 访问控制
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#104-object-slicing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.4 向上转型与object slicing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#105-virtual-call" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.5 虚函数与virtual call
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10.5 虚函数与virtual call">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        纯虚函数与抽象类
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基本语法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E5%B8%B8%E9%87%8F/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    常量
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OS/0.%20%E8%AF%BE%E7%A8%8B%E8%A6%81%E6%B1%82/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    0. 课程要求
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OS/1.%20introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OS/Chapter%202/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OS/Chapter%203/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OS/Chapter%204/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OS/Chapter%205/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OS/Chapter%206/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OS/Chapter%207/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数据库系统 DS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    数据库系统 DS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../1.%20%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BB%8B%E7%BB%8D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. 数据库介绍
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../2.%20Relational%20Model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Relational Model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../3.%20Introduction%20to%20SQL/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Introduction to SQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../4.%20Intermediate%20SQL/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Intermediate SQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6.%20Entity-Relationship%20Model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Entity-Relationship Model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../7.%20Relational%20Database%20Design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Relational Database Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../12.%20%E7%89%A9%E7%90%86%E5%AD%98%E5%82%A8%E7%B3%BB%E7%BB%9F%2613.%20%E6%95%B0%E6%8D%AE%E5%AD%98%E5%82%A8%E7%BB%93%E6%9E%84/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. 物理存储系统&13. 数据存储结构
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../14.%20%E7%B4%A2%E5%BC%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. 索引
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../15.%20%E6%9F%A5%E8%AF%A2%E8%BF%87%E7%A8%8B/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. 查询过程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../16.%20%E6%9F%A5%E8%AF%A2%E4%BC%98%E5%8C%96/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16. 查询优化
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../17.%20%E4%BA%8B%E5%8A%A1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17. 事务
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../18.%20%E5%B9%B6%E5%8F%91%E6%8E%A7%E5%88%B6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    18. 并发控制
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../19.%20%E6%81%A2%E5%A4%8D%E7%B3%BB%E7%BB%9F/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19. 恢复系统
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    图像信息处理
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    图像信息处理
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%9B%BE%E5%83%8F%E4%BF%A1%E6%81%AF%E5%A4%84%E7%90%86/dip_note/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dip_note
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-abstraction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Abstraction 抽象
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-oop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. OOP
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. OOP">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. 封装
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 继承&amp;多态
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.2 继承&amp;多态">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#221" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.1. 继承
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#222" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.2. 多态
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.类
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.类">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 类的定义&amp;定义与声明
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 类的成员
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.2 类的成员">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#this" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        this指针
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-inline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 inline 函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 构造函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 默认参数与函数重载
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.5 默认参数与函数重载">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#351" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.1 默认参数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#352" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.2 函数重载
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#353-nullptr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.3 nullptr
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 成员初始化&amp;委托构造
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.6 成员初始化&amp;委托构造">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#361" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.1 默认构造函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#362" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.2 成员初始化列表
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#363" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.3 委托构造
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#37" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7 析构函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#38" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8 构造与析构的时机与顺序
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-ii" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 类(II) 拷贝赋值,运算符重载与引用
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. 类(II) 拷贝赋值,运算符重载与引用">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 拷贝赋值运算符及其重载
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 运算符重载
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 引用
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.3 引用">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#const" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        const
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        引用与临时对象
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        引用与重载解析
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#const_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        类的引用与const成员
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-cincout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 输入输出: cin&amp;cout
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45-const-and-static" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5 const and static
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.5 const and static">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#const_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        const 成员函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#static" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        static成员变量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#static_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        static成员函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-iii-smfs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. 类(III)隐式类型转换, 拷贝构造, SMFs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. 类(III)隐式类型转换, 拷贝构造, SMFs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 标准类型转换与用户自定义转换
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.1 标准类型转换与用户自定义转换">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        标准转换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        用户定义的转换
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="用户定义的转换">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#converting-constructor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        转换构造函数 converting constructor
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        用户自定义的转换函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#contextual-conversions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        上下文转换 Contextual conversions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 拷贝构造函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-copy-elision-rvo-nrvo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 拷贝省略(copy elision): RVO &amp; NRVO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-smfs-rule-of-three-rule-of-zero" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 SMFs, Rule of Three, Rule of Zero
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.4 SMFs, Rule of Three, Rule of Zero">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#special-member-functions-smf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Special Member Functions (SMF)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rule-of-three" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rule of Three
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rule-of-zero" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rule of Zero
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-stl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. 模板基础知识以及STL的使用
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. 模板基础知识以及STL的使用">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 泛型编程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 模板与隐式实例化
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.2 模板与隐式实例化">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        隐式实例化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        模板参数推导
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        运算符模板
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        默认模板参数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        模板成员
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-stl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 STL基本使用
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.3 STL基本使用">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        vector
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sort" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sort
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#contain-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contain library
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#algorithm-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Algorithm library
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-stl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. 模板-理解STL: 迭代器与函数对象
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. 模板-理解STL: 迭代器与函数对象">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 迭代器
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 迭代器分类
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. 智能指针基础
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. 智能指针基础">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 模板的显示特化与偏特化
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9.1 模板的显示特化与偏特化">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#explicit-specialization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        显示特化 Explicit Specialization
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        偏特化
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2 智能指针
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9.2 智能指针">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#stdunique_ptr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        std::unique_ptr
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stdshared_ptr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        std::shared_ptr
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3 垃圾回收
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-iv-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. 类(Ⅳ)-继承
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. 类(Ⅳ)-继承">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-hiding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1 继承与hiding
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2 多继承与虚继承
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#103" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3 访问控制
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#104-object-slicing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.4 向上转型与object slicing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#105-virtual-call" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.5 虚函数与virtual call
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10.5 虚函数与virtual call">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        纯虚函数与抽象类
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+  <h1>咸鱼</h1>
+
+<h2 id="1-abstraction">1. Abstraction 抽象</h2>
+<blockquote>
+<p>抽象数据类型: 一组数据+一系列操作, e.g. 线性表</p>
+<p>编程语言的发展也是不断抽象化的过程: 机器码 -&gt; 汇编语言,使用助记符替代二进制操作码 -&gt; 非结构化编程语言 -&gt; 结构化编程语言</p>
+</blockquote>
+<ul>
+<li>抽象: 从符合机器范式到符合人类思维的过程, 隐藏复杂的实现细节, 只暴露必要的接口<ul>
+<li>数据抽象</li>
+<li>接口抽象</li>
+</ul>
+</li>
+<li>能够提升程序的通用性,易读性,易写性,可移植性; 但可能损失精细的控制
+<img alt="" src="../../assets/925b917f52f7794ac7666486.png" /></li>
+<li>C++ 的期望是在不损失性能的前提下提供必要的数据抽象</li>
+</ul>
+<hr />
+<blockquote>
+<p>编程范式 说明了语言的不同特点: 代码组织方式, 运行时的模型, 语言风格;</p>
+<p>OOP是强调封装,继承,多态的编程范式</p>
+</blockquote>
+<hr />
+<h2 id="2-oop">2. OOP</h2>
+<h3 id="21">2.1. 封装</h3>
+<blockquote>
+<p>在C中, 若对于不同的结构定义了同名函数, 便出现了冲突, C中的抽象数据类型只包含成员变量而不包含函数</p>
+</blockquote>
+<ol>
+<li>扩展struct: 现在的struct不仅仅能包含成员变量, 还能包含成员函数
+<img alt="" src="../../assets/742d494ecb23da25198eb373.png" /></li>
+<li>这种将数据与函数捆绑在一起是封装思想的一部分, 这种扩展后的struct在C++中即为<code>class</code></li>
+<li><code>class</code>与<code>object</code><ul>
+<li>ADT = 值 + 操作</li>
+<li>对象 = 状态 + 行为, 状态由数据变量表示, 行为由函数来实现</li>
+<li>每个对象都属于一个描述其特性的类, 类是一个共享相同结构与行为的对象的集合</li>
+</ul>
+</li>
+<li>访问控制</li>
+<li>防止类中的成员变量对外暴露</li>
+<li>解决方案: access-specifier<ul>
+<li><code>public</code>,<code>private</code>,<code>protected</code></li>
+<li>private后的类内变量与函数, 只能由类内函数访问</li>
+<li><code>setter</code> and <code>getter</code>:
+    <img alt="" src="../../assets/ac4383dc61d540a6ca5ff66e.png" /></li>
+<li><code>struct</code>与<code>class</code>在CPP中的唯一区别是<code>class</code>默认成员变量为private, <code>struct</code>相反</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h3 id="22">2.2 继承&amp;多态</h3>
+<h4 id="221">2.2.1. 继承</h4>
+<blockquote>
+<p>反映了类的一种层级关系
+- <strong>继承</strong> 允许克隆已经存在的类的状态与行为, 并在克隆的基础上进行一些增加或修改
+- 被继承的类成为<strong>基类</strong>, 而继承产生的新类称为<strong>派生类</strong>
+<img alt="" src="../../assets/446d01c40bd78b6b4f6a7e38.png" />
+<img alt="" src="../../assets/bfb98e642439a77f0a6bae93.png" /></p>
+</blockquote>
+<h4 id="222">2.2.2. 多态</h4>
+<ul>
+<li>根据实际调用对象的类型决定调用哪个函数</li>
+<li>把判断对象的子类的任务交给计算机</li>
+<li>可以将指向子类的指针当作指向父类的指针处理, 称为<strong>向上转型</strong></li>
+</ul>
+<blockquote>
+<p>若问题本身不具有继承的结构, 就没必要强行使用OOP
+在一些情况中, 使用单独的或组合的类而非继承, 继承的逻辑不是'你有的我都有',而是'我是一种你'</p>
+</blockquote>
+<hr />
+<h2 id="3">3.类</h2>
+<h3 id="31">3.1 类的定义&amp;定义与声明</h3>
+<blockquote>
+<p><strong>声明与定义</strong>:
+  - 声明是将一个名字引入或者重新引入程序中, 不分配储存空间;C++中允许重复声明但是不允许重复定义 
+       - 声明一个函数但是未具体说明函数体
+       - 声明一个外部变量
+  - 定义属于声明中的一种, 指的是引入的名字对应的实体足以被使用的声明
+- 定义:
+    - 使用关键字<code>class</code>
+    - <code>:</code>表示继承关系
+    - <code>public</code>,<code>private</code>,<code>protected</code>表示访问权限
+    <img alt="" src="../../assets/f0f2d87e0f810058548e748e.png" />
+    - <code>class-head</code>:
+        - <code>base-clause</code>: 表示继承关系
+- 声明:
+    &gt; 在C++中, 若现有了一个类或结构的定义, 那么声明一个object时不必要再添加<code>struct</code>或<code>class</code>, 添加与否都是合法语句</p>
+</blockquote>
+<hr />
+<h3 id="32">3.2 类的成员</h3>
+<ul>
+<li>member-specification:
+    <img alt="" src="../../assets/f373aae78f9d275f56ff1dc8.png" /></li>
+<li>包括成员变量, 成员函数, 嵌套的类, 枚举, 声明类型的别名<code>typedef</code>,<code>using</code><ul>
+<li>类型别名的声明作用域是类的作用域, 同样受访问控制的影响
+<div class="highlight"><pre><span></span><code><span class="k">struct</span><span class="w"> </span><span class="nc">Foo</span><span class="p">{</span>
+<span class="w">    </span><span class="k">using</span><span class="w"> </span><span class="n">elem</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">int</span><span class="p">;</span>
+<span class="w">    </span><span class="n">elem</span><span class="w"> </span><span class="n">x</span><span class="p">;</span><span class="w"> </span><span class="c1">//OK, x被定义为int类型</span>
+<span class="w">    </span><span class="n">elem</span><span class="w"> </span><span class="nf">add</span><span class="p">(</span><span class="n">elem</span><span class="w"> </span><span class="n">v</span><span class="p">){</span><span class="n">x</span><span class="o">+=</span><span class="n">v</span><span class="p">;</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="n">x</span><span class="p">;}</span>
+
+<span class="k">private</span><span class="o">:</span>
+<span class="w">    </span><span class="k">using</span><span class="w"> </span><span class="n">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">char</span><span class="p">;</span>
+<span class="w">    </span><span class="n">type</span><span class="w"> </span><span class="n">c</span><span class="p">;</span><span class="w"> </span><span class="c1">//OK, c被定义为char类型</span>
+<span class="p">};</span>
+
+<span class="c1">//elem y;    //Error: unknown type name &#39;elem&#39;</span>
+<span class="n">Foo</span><span class="o">::</span><span class="n">elem</span><span class="w"> </span><span class="n">z</span><span class="p">;</span><span class="w">   </span><span class="c1">//OK, z has type int</span>
+<span class="c1">//Foo::type c; //Error: &#39;type&#39; is a private member of &#39;Foo&#39;</span>
+</code></pre></div></li>
+<li>类的成员函数可以只在类内给出声明, 再在类外给出定义, 并且不影响成员函数的访问控制</li>
+<li>例3.2.1:
+    <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Foo</span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">add</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">v</span><span class="p">){</span><span class="w"> </span><span class="n">x</span><span class="o">+=</span><span class="n">v</span><span class="p">;}</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">sub</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">v</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="n">Foo</span><span class="o">::</span><span class="n">sub</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">v</span><span class="p">){</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">-=</span><span class="w"> </span><span class="n">v</span><span class="p">;}</span><span class="w">    </span><span class="c1">//需要指明是Foo中的函数</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">main</span><span class="p">(){</span>
+<span class="w">    </span><span class="n">Foo</span><span class="w"> </span><span class="n">f</span><span class="p">;</span>
+<span class="w">    </span><span class="n">f</span><span class="p">.</span><span class="n">bar</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span><span class="w"> </span><span class="c1">//Error: &#39;bar&#39; is a private member of &#39;Foo&#39;</span>
+<span class="p">}</span>
+</code></pre></div></li>
+</ul>
+</li>
+</ul>
+<h4 id="this"><code>this</code>指针</h4>
+<blockquote>
+<p>早期C++会被编译为C语言, 再翻译汇编, 在例3.2.1中, 编译器如何知道<code>Foo::bar</code>中的<code>x</code>变量是什么?
+-  类的每个成员函数都会被视为有一个隐式参数, 就是调用这个函数的<code>object</code>, 而在成员函数的函数体中, <code>this</code>就指向其的地址
+   -  例子3.2.2:
+   <div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="nf">Foo::bar</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">v</span><span class="p">){</span><span class="n">x</span><span class="o">+=</span><span class="n">v</span><span class="p">;}</span>
+<span class="c1">// 其中的x+=v; 实际上是 this-&gt;x+=v;</span>
+</code></pre></div>
+   - <code>this</code>是一个表达式的值, 并不是变量所以无法改变</p>
+</blockquote>
+<hr />
+<h3 id="33-inline">3.3 inline 函数</h3>
+<blockquote>
+<p>函数调用是需要一定的开销的, 所以引入内联函数来节省调用函数时的开销</p>
+<p>为了达到封装的目的常常使用<code>get</code>函数来访问<code>private</code>的变量, 但是这会带来额外的开销
+- 内联替换: 类似于C中的宏函数, 编译器帮助进行内联展开;其相较于宏来说, 内联函数会进行类型检查, 并且无需担心括号等问题
+- 在 C with Classes的版本, 只有写在类的定义中的成员函数才可能被内联
+- 在后续的C++版本中, <code>inline</code>函数被引入, 用在函数声明中, 向编译器表明一个建议: 这里优先考虑内联替换而非函数调用
+    <div class="highlight"><pre><span></span><code><span class="kr">inline</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">foo</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">x</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">add</span><span class="p">(</span><span class="n">x</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+- <strong>弊端</strong>:
+    - 内联会在每次调用时被展开, 所以如果内联的函数十分大, 这会带来内存紧张或局部性问题, 也可能会对性能产生一定影响
+    - 不是所有函数都可以进行内联, 例如递归函数, 如果进行内联展开会十分困难
+- 在现在的Cpp中, <code>inline</code>关键字常常被用于其它地方, 编译器更能判断一个函数是否需要内联</p>
+</blockquote>
+<hr />
+<h3 id="34">3.4 构造函数</h3>
+<ul>
+<li><strong>构造函数</strong>是一种特殊的成员函数, 用于初始化该类的对象</li>
+<li>目的: 使得程序员能够建立某种保证, 其他成员函数都可以依赖这个函数<ul>
+<li>在这个例子中, "保证"即<code>ptr</code>不会是一个随机的值
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">container</span><span class="p">{</span>
+<span class="w">    </span><span class="n">elem</span><span class="o">*</span><span class="w"> </span><span class="n">ptr</span><span class="p">;</span>
+<span class="k">public</span><span class="o">:</span><span class="w"> </span>
+<span class="w">    </span><span class="n">container</span><span class="p">(){</span>
+<span class="w">        </span><span class="n">ptr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">nullptr</span><span class="p">;</span><span class="w">     </span><span class="c1">// `nullptr`类似于`NULL`</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">};</span>
+</code></pre></div></li>
+</ul>
+</li>
+<li>构造函数与类同名, 并且不需要返回值</li>
+<li>构造函数的调用
+<div class="highlight"><pre><span></span><code><span class="n">container</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">container</span><span class="p">();</span>
+<span class="n">container</span><span class="w"> </span><span class="n">c</span><span class="p">;</span><span class="w">    </span><span class="c1">//为了使得代码更简洁, 两种方式作用相同</span>
+</code></pre></div></li>
+<li><strong>构造函数的参数</strong>: <ul>
+<li>这个构造函数允许传递一个需要开辟空间的大小
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">container</span><span class="p">{</span>
+<span class="w">    </span><span class="n">elem</span><span class="o">*</span><span class="w"> </span><span class="n">ptr</span><span class="p">;</span>
+<span class="k">public</span><span class="o">:</span><span class="w"> </span>
+<span class="w">    </span><span class="n">container</span><span class="p">(</span><span class="kt">unsigned</span><span class="w"> </span><span class="n">size</span><span class="p">){</span>
+<span class="w">        </span><span class="n">ptr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">elem</span><span class="o">*</span><span class="p">)</span><span class="n">malloc</span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="n">elem</span><span class="p">)</span><span class="o">*</span><span class="n">size</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">};</span>
+
+<span class="n">container</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">container</span><span class="p">(</span><span class="mi">64</span><span class="p">);</span>
+<span class="n">container</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="mi">64</span><span class="p">);</span><span class="w">         </span><span class="c1">//两种方式相同</span>
+</code></pre></div><blockquote>
+<p>无参的构造不需要写括号,而有参构造需要写在括号中,为什么?</p>
+</blockquote>
+<ul>
+<li>如果写<code>container c();</code>那么这个语句是声明了一个函数, 还是声明了一个类?所以无参时不需要括号</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>动态内存分配</strong>: <ul>
+<li>如果调用<code>container* p = (container *)malloc(sizeof(container))</code>,C++中不会调用构造函数,只是申请下来了一片内存空间</li>
+<li>为了解决这个问题引入了新的创建动态对象操作符<code>new</code>及回收<code>delete</code><ul>
+<li><code>new</code>用来创建对象或者数组: <code>int* ptr = new int;</code>或<code>int *ptr = new int [n];</code>这其中的n允许使用变量</li>
+<li>必须使用<code>delete</code>来释放<code>new</code>申请的空间, 并且如果删除一个个体<code>delete p;</code> 如果是数组需要<code>delete[] p;</code> 否则会发生未定义行为的错误</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h3 id="35">3.5 默认参数与函数重载</h3>
+<h4 id="351">3.5.1 默认参数</h4>
+<blockquote>
+<p>假如既支持给定大小, 又可以在无法给出的时候使用默认大小, 该怎么办? 
+- C++ 在函数声明中支持<strong>默认参数</strong>, 允许函数调用时省略<strong>结尾</strong>的若干参数
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="nf">point</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4</span><span class="p">);</span>
+
+<span class="n">point</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">);</span><span class="w">    </span><span class="c1">//calls point(1,2)</span>
+<span class="n">point</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span><span class="w">      </span><span class="c1">//calls point(1,4)</span>
+<span class="n">point</span><span class="p">();</span><span class="w">       </span><span class="c1">//calls point(3,4)</span>
+</code></pre></div>
+- 默认参数必须出现在末尾的若干个参数, 不允许<code>void point(int x=3, int y);</code></p>
+</blockquote>
+<h4 id="352">3.5.2 函数重载</h4>
+<div class="highlight"><pre><span></span><code><span class="n">container</span><span class="o">::</span><span class="n">container</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">size</span><span class="p">,</span><span class="w"> </span><span class="n">elem</span><span class="w"> </span><span class="n">inti</span><span class="p">){</span>
+<span class="w">    </span><span class="n">ptr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">elem</span><span class="o">*</span><span class="p">)</span><span class="n">malloc</span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="n">elem</span><span class="p">)</span><span class="o">*</span><span class="n">size</span><span class="p">);</span>
+<span class="w">    </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;</span><span class="n">size</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+<span class="w">        </span><span class="n">ptr</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">inti</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<blockquote>
+<p>在这样一个函数中, 我们希望当传入<code>inti</code>时进行初始化, 而不传入的时候就不进行初始化, 该怎么办呢?</p>
+</blockquote>
+<ul>
+<li>函数重载: 一个函数可以有不同的实体, 编译器会通过函数的调用方式选择调用哪个函数体
+    <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">container</span><span class="p">{</span>
+<span class="w">    </span><span class="n">elem</span><span class="o">*</span><span class="w"> </span><span class="n">ptr</span><span class="p">;</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">container</span><span class="p">(){</span><span class="n">ptr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">nullptr</span><span class="p">;}</span>
+<span class="w">    </span><span class="n">container</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">size</span><span class="p">){</span>
+<span class="w">        </span><span class="n">ptr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">elem</span><span class="o">*</span><span class="p">)</span><span class="n">malloc</span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="n">elem</span><span class="p">)</span><span class="o">*</span><span class="n">size</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="n">container</span><span class="p">...</span>
+<span class="p">}</span>
+</code></pre></div></li>
+<li>不仅仅构造函数, 几乎所有函数都支持函数重载</li>
+<li>如果一个名字引用多个函数, 则称其<strong>重载(overloaded)</strong>, 当使用这样的名字时, 编译器决定调用哪个, 该过程称为<strong>重载解析</strong><ul>
+<li>首先搜集候选函数集</li>
+<li>然后检查参数列表形成可行函数集</li>
+<li>再在可行函数集中按照一定规则比较,当且仅当最终有一个最优的则解析成功, 否则会发生错误</li>
+<li>如果两个函数只有返回值不同, 是不支持重载解析的</li>
+</ul>
+</li>
+<li>当默认参数与函数重载混合:
+    <div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">1</span><span class="p">);</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">f</span><span class="p">();</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">foo</span><span class="p">(){</span>
+<span class="w">    </span><span class="n">f</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span><span class="w">    </span><span class="c1">//OK, call the first one</span>
+<span class="w">    </span><span class="n">f</span><span class="p">();</span><span class="w">     </span><span class="c1">//Error: ambiguous</span>
+<span class="p">}</span>
+</code></pre></div><ul>
+<li>对于<code>f()</code>来说无法比较哪个函数更好, 因此发生了解析失败的错误</li>
+</ul>
+</li>
+</ul>
+<h4 id="353-nullptr">3.5.3 nullptr</h4>
+<ul>
+<li>为了类型安全, C++中不允许<code>void*</code>隐式转换为其它类型的指针</li>
+<li>因此如果将<code>NULL</code>定义为<code>void*</code>类型的常量, 那么<code>int* p = NULL;</code>就是不合法的
+<div class="highlight"><pre><span></span><code><span class="c1">//`malloc`函数返回一个`void*`的指针</span>
+<span class="kt">int</span><span class="w"> </span><span class="o">*</span><span class="n">p</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">malloc</span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="kt">int</span><span class="p">));</span><span class="w">  </span><span class="c1">//允许</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="o">*</span><span class="n">p</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">malloc</span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="kt">int</span><span class="p">));</span><span class="w"> </span><span class="c1">//报错! 不允许使用(void*)去初始化(int*)的变量</span>
+</code></pre></div></li>
+<li>最初空指针常量是值为0的整形字面量
+    <div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="o">*</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="c1">//合法</span>
+<span class="c1">//int* p = 1; //不合法!</span>
+</code></pre></div></li>
+<li>如果将<code>NULL</code>定义为0的整形, 那么以下函数重载的情况下就会发生错误, 会调用参数为<code>int</code>类型的函数
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="kt">int</span><span class="o">*</span><span class="p">);</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="kt">int</span><span class="p">);</span>
+
+<span class="cp">#define NULL 0</span>
+<span class="n">f</span><span class="p">(</span><span class="nb">NULL</span><span class="p">);</span><span class="w">  </span><span class="c1">//希望调用`f(int*)`但是调用了`f(int)`</span>
+</code></pre></div></li>
+<li>引入<code>nullptr</code>来表示空指针常量,不同于<code>NULL</code>是宏定义, <code>nullptr</code>拥有自己的类型,它只用于表示空指针,而不能隐式转化为整数</li>
+</ul>
+<hr />
+<h3 id="36">3.6 成员初始化&amp;委托构造</h3>
+<h4 id="361">3.6.1 默认构造函数</h4>
+<ul>
+<li><code>default constructor</code>: 能够无参调用的构造函数</li>
+<li><code>implicitly-declared default constructor</code>: 对于一个类, 如果一个用户没有提供任何构造函数, 则编译器会自动创建一个<code>public</code>的隐式无参构造函数, 其不接收任何参数, 也什么都不做 <ul>
+<li>但是若用户提供了任何构造函数, 这个默认构造函数被标记为<code>deleted</code><blockquote>
+<p><code>deleted</code>的函数无法被调用</p>
+</blockquote>
+</li>
+<li>若用户提供了构造函数, 还可以通过<code>Classname() = default;</code>来引入默认构造函数</li>
+<li>还可以通过<code>Classname() = delete</code>显式地将默认构造函数标记</li>
+</ul>
+</li>
+</ul>
+<h4 id="362">3.6.2 成员初始化列表</h4>
+<ul>
+<li>考虑以下情形:
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">User</span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">age</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">char</span><span class="o">*</span><span class="w"> </span><span class="n">password</span><span class="p">;</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">User</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">age</span><span class="p">,</span><span class="w"> </span><span class="kt">char</span><span class="o">*</span><span class="n">pw</span><span class="p">){</span>
+<span class="w">        </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">id</span><span class="p">;</span><span class="w">      </span><span class="c1">//此处如果不使用`this`类中的`id`将被同名参数隐藏</span>
+<span class="w">        </span><span class="k">this</span><span class="o">-&gt;</span><span class="n">id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">id</span><span class="p">;</span>
+<span class="w">        </span><span class="p">...</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></li>
+<li>初始化列表: <code>: member(expr), member(expr)</code>, 用来指明成员变量的初始化列表; 这些初始化会在构造函数函数体执行前完成
+<div class="highlight"><pre><span></span><code><span class="n">User</span><span class="o">::</span><span class="n">User</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">age</span><span class="p">,</span><span class="w"> </span><span class="kt">char</span><span class="o">*</span><span class="w"> </span><span class="n">pw</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">id</span><span class="p">(</span><span class="n">id</span><span class="p">),</span><span class="w"> </span><span class="n">age</span><span class="p">(</span><span class="n">age</span><span class="p">),</span><span class="w"> </span><span class="n">password</span><span class="p">(</span><span class="n">copyStr</span><span class="p">(</span><span class="n">pw</span><span class="p">))</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="p">...</span>
+<span class="p">};</span>
+</code></pre></div></li>
+<li>一些情况下初始化成员列表是必要的:<ul>
+<li>在C++中规定, 构造函数的函数体执行前, 所有成员要么按照初始化列表初始化, 要么以默认方式初始化
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Point</span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="p">;</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="c1">//此处定义了含参的构造函数, 默认构造函数被标记为`deleted`, 所以定义对象时必须传入参数</span>
+<span class="w">    </span><span class="n">Point</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">y</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">x</span><span class="p">(</span><span class="n">x</span><span class="p">),</span><span class="w"> </span><span class="n">y</span><span class="p">(</span><span class="n">y</span><span class="p">)</span><span class="w"> </span><span class="p">{}</span>
+<span class="p">};</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Circle</span><span class="p">{</span>
+<span class="w">    </span><span class="n">Point</span><span class="w"> </span><span class="n">center</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">r</span><span class="p">;</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="c1">// 此处必须将类的构造函数的参数传入</span>
+<span class="w">    </span><span class="n">Circle</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">cx</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">cy</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">r</span><span class="p">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">center</span><span class="p">(</span><span class="n">cx</span><span class="p">,</span><span class="n">cy</span><span class="p">),</span><span class="w"> </span><span class="n">r</span><span class="p">(</span><span class="n">r</span><span class="p">){}</span><span class="w"> </span>
+<span class="p">}</span>
+</code></pre></div></li>
+</ul>
+</li>
+<li>若构造函数的声明与定义分离, 则初始化列表应该出现在定义中</li>
+<li>初始化成员列表的顺序不会影响成员初始化的顺序, 严格按照类内定义的顺序</li>
+<li><strong>默认初始化列表</strong>: <ul>
+<li>若存在初始化列表则优先, 默认初始化列表会被忽略
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">User</span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">age</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-1</span><span class="p">,</span><span class="w"> </span><span class="n">failTimes</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">User</span><span class="p">...</span>
+<span class="p">}</span>
+</code></pre></div></li>
+<li>默认初始化列表只允许<code>=</code>或者<code>{}</code>的形式, 而不允许<code>()</code>的形式
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Circle</span><span class="p">{</span>
+<span class="w">    </span><span class="n">Point</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Point</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">);</span>
+<span class="w">    </span><span class="c1">//Point c(0,0); //这种方式是不允许的</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">r</span><span class="p">;</span>
+<span class="w">    </span><span class="p">...</span>
+<span class="p">}</span>
+</code></pre></div></li>
+</ul>
+</li>
+</ul>
+<h4 id="363">3.6.3 委托构造</h4>
+<ul>
+<li><strong>初始化成员列表</strong>可以将构造委托给同一类型的另一个构造函数, 做出这一委托的函数称为<code>delegating constructor</code></li>
+<li><code>delegating constructor</code>的初始化成员列表应该只包含这一个项目</li>
+<li>目标构造函数的选取由<strong>重载解析</strong>选取</li>
+<li>一个构造函数不能委托给自己</li>
+</ul>
+<hr />
+<h3 id="37">3.7 析构函数</h3>
+<ul>
+<li>构造函数中使用的<code>malloc</code>申请的空间需要手动通过<code>free</code>回收, 就需要析构函数</li>
+<li><strong>析构函数</strong>在每个对象的生命周期结束时调用, 用来释放对象可能获取的资源, 如: 申请的内存, 打开的文件</li>
+<li>其形如<code>~classname()</code>, <code>~</code>也被当做取反运算符</li>
+<li>若用户未定义析构函数, 编译器会自动生成一个<code>public</code>的默认析构函数, 因此当类的成员中没有什么需要释放的资源时,不需要写析构函数</li>
+<li>同样, 可以通过<code>=default</code>与<code>=delete</code>引用或删除</li>
+<li>如果类的析构函数是<code>deleted</code>的 或 在当前范围内不可访问, 那么这种变量的定义是非法的; 但是可以通过<code>new</code>创建一个动态的对象, 因为这样创建的对象并不隐式地在同一个作用域内调用析构函数</li>
+</ul>
+<hr />
+<h3 id="38">3.8 构造与析构的时机与顺序</h3>
+<ul>
+<li>对于一个类对象, 其<strong>生命周期</strong>由初始化完成开始,到其析构函数调用被启动为止</li>
+<li>析构的顺序基本与构造时的顺序相反</li>
+<li>storage duration<ul>
+<li>automatic</li>
+<li>static</li>
+<li>dynamic</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2 id="4-ii">4. 类(II) 拷贝赋值,运算符重载与引用</h2>
+<h3 id="41">4.1 拷贝赋值运算符及其重载</h3>
+<ul>
+<li>考虑这个情景, <code>c1=c2</code>后, 两个指针指向同一个内存, 如果析构任意一个对象, 那么未被释放的指针将悬空;若c1原来的<code>val</code>也指向了一块申请来的内存, 这样的复制导致内存泄漏
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">container</span><span class="p">{</span>
+<span class="w">    </span><span class="n">elem</span><span class="o">*</span><span class="w"> </span><span class="n">val</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div></li>
+<li><code>=</code>作为拷贝赋值运算符, C++允许重新定义其语义
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">container</span><span class="p">{</span>
+<span class="w">    </span><span class="n">elem</span><span class="o">*</span><span class="w"> </span><span class="n">val</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="n">size</span><span class="w"> </span><span class="o">=</span><span class="w">  </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">capa</span><span class="p">;</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="c1">//拷贝赋值运算符重载</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="k">operator</span><span class="o">=</span><span class="p">(</span><span class="n">container</span><span class="w"> </span><span class="n">from</span><span class="p">){</span>
+<span class="w">        </span><span class="k">delete</span><span class="p">[]</span><span class="w"> </span><span class="n">val</span><span class="p">;</span>
+<span class="w">        </span><span class="n">val</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">elem</span><span class="p">[</span><span class="n">from</span><span class="o">-&gt;</span><span class="n">capa</span><span class="p">];</span>
+<span class="w">        </span><span class="k">for</span><span class="p">(</span><span class="kt">unsigned</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;</span><span class="n">from</span><span class="o">-&gt;</span><span class="n">size</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+<span class="w">            </span><span class="n">val</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">from</span><span class="o">-&gt;</span><span class="n">val</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="n">size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">from</span><span class="o">-&gt;</span><span class="n">size</span><span class="p">;</span>
+<span class="w">        </span><span class="n">capa</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">from</span><span class="o">-&gt;</span><span class="n">capa</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">};</span>
+</code></pre></div></li>
+<li>这样调用<code>c1 = c2</code>等价于调用<code>c1.operator(c2);</code></li>
+<li>对于以上情形, 若<code>x=x</code>则会出现错误,进行以下优化:
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">container</span><span class="p">{</span>
+<span class="w">    </span><span class="n">elem</span><span class="o">*</span><span class="w"> </span><span class="n">val</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="n">size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">capa</span><span class="p">;</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="k">operator</span><span class="o">=</span><span class="p">(</span><span class="n">container</span><span class="w"> </span><span class="n">from</span><span class="p">){</span>
+<span class="w">        </span><span class="k">if</span><span class="p">(</span><span class="n">from</span><span class="o">-&gt;</span><span class="n">val</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">val</span><span class="p">){</span>
+<span class="w">            </span><span class="c1">//若两个的`capa`相等,则没必要将原指针指向的内存`delete`</span>
+<span class="w">            </span><span class="k">if</span><span class="p">(</span><span class="n">from</span><span class="o">-&gt;</span><span class="n">capa</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">capa</span><span class="p">){</span>
+<span class="w">                </span><span class="k">delete</span><span class="p">[]</span><span class="w"> </span><span class="n">val</span><span class="p">;</span>
+<span class="w">                </span><span class="n">val</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">elem</span><span class="p">[</span><span class="n">from</span><span class="o">-&gt;</span><span class="n">capa</span><span class="p">];</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">            </span><span class="k">for</span><span class="p">(</span><span class="kt">unsigned</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;</span><span class="n">from</span><span class="o">-&gt;</span><span class="n">size</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+<span class="w">                </span><span class="n">val</span><span class="o">-&gt;</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">from</span><span class="o">-&gt;</span><span class="n">val</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">            </span><span class="n">size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">from</span><span class="o">-&gt;</span><span class="n">size</span><span class="p">;</span>
+<span class="w">            </span><span class="n">capa</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">from</span><span class="o">-&gt;</span><span class="n">capa</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">};</span>
+</code></pre></div><blockquote>
+<p><strong>浅拷贝</strong>: 只是拷贝地址
+<strong>深拷贝</strong>: 开辟一块完全相同的地址</p>
+</blockquote>
+</li>
+<li><code>operator</code>同样允许重载
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">container</span><span class="p">{</span>
+<span class="w">    </span><span class="p">...</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="k">operator</span><span class="o">=</span><span class="p">(</span><span class="n">container</span><span class="w"> </span><span class="n">from</span><span class="p">);</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="k">operator</span><span class="o">=</span><span class="p">(</span><span class="n">elem</span><span class="o">*</span><span class="w"> </span><span class="n">ptr</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div></li>
+<li>同样的, 若用户未显示给出<code>operator=</code>,则编译器会自动生成一个默认拷贝赋值运算符的声明;若其被使用,则编译器生成其定义,将各个成员变量用它们的<code>operator=</code>拷贝一遍</li>
+<li>可以使用<code>= default;</code>或者<code>= delete;</code></li>
+<li>但是若<code>operator=</code>在上下文中不可见, 则类似<code>a=b</code>的表达式非法</li>
+</ul>
+<hr />
+<h3 id="42">4.2 运算符重载</h3>
+<ul>
+<li>重载: 同一函数根据参数列表的不同具有不同行为<ul>
+<li><code>a*b</code>,<code>*p</code>,<code>a**p</code></li>
+</ul>
+</li>
+<li>事实上, 运算符重载可以放到全局</li>
+<li>当<code>x*y</code>的操作数中有类实例时, 重载解析不仅会找<code>x.operator*(y)</code>,还会找<code>operator*(x,y)</code><blockquote>
+<p>但是全局函数如何访问类中的私有变量?</p>
+</blockquote>
+</li>
+<li><code>friend</code>友元: 授予一个外部函数授权其访问<code>private</code>成员的权限, 在类内声明<ul>
+<li>由于友元不属于类内的函数成员, 因此其不受访问控制的影响</li>
+</ul>
+</li>
+<li><code>::</code>,<code>.</code>,<code>.*</code>,<code>?:</code>不能重载</li>
+</ul>
+<hr />
+<h3 id="43">4.3 引用</h3>
+<blockquote>
+<p>对于类的对象, 可能占用的内存很大, 因此将对象作为参数传递,由于函数调用时使用值传递,会产生极大的开销
+- 可以通过传递指针减少不必要的拷贝
+- <strong>引用</strong>: 引用是一个已存在的对象或函数的别名, 这样对引用的操作都相当于对原对象的操作, 获取引用的地址也与原对象相同;
+    - 没有办法重新改变一个引用所引用的变量(与指针相同)
+- 显然在同一个作用域内, 给一个变量起一个别名并不会有太多意义, 所以<strong>引用最广泛的用法是参数传递</strong> 
+- 引用时只可以加上一些限制, 而不可以减少限制
+    - 例如:
+    <div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">x</span><span class="p">;</span>
+
+<span class="kt">int</span><span class="o">&amp;</span><span class="w"> </span><span class="n">rx1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">x</span><span class="p">;</span>
+<span class="n">rx1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span><span class="w"> </span>
+
+<span class="k">const</span><span class="w"> </span><span class="kt">int</span><span class="o">&amp;</span><span class="w"> </span><span class="n">rx2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">x</span><span class="p">;</span>
+<span class="n">rx2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4</span><span class="p">;</span><span class="w">    </span><span class="c1">//Error</span>
+
+<span class="kt">int</span><span class="o">&amp;</span><span class="w"> </span><span class="n">ry1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">y</span><span class="p">;</span><span class="w">   </span><span class="c1">//Error</span>
+</code></pre></div>
+- <strong>引用作为返回值</strong>: 
+  <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">container</span><span class="p">{</span>
+<span class="w">    </span><span class="n">elem</span><span class="o">*</span><span class="w"> </span><span class="n">val</span><span class="p">;</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="n">elem</span><span class="o">&amp;</span><span class="w"> </span><span class="k">operator</span><span class="p">[](</span><span class="kt">unsigned</span><span class="w"> </span><span class="n">index</span><span class="p">){</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">val</span><span class="p">[</span><span class="n">index</span><span class="p">];</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">};</span>
+<span class="w">    </span><span class="c1">//...</span>
+</code></pre></div>
+  - 这样我们可以通过<code>c[i]</code>直接访问容器中的值, 而不是得到一个临时的<code>value</code>
+  - 返回引用时注意避免<code>dangling reference</code>
+  <div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="o">&amp;</span><span class="w"> </span><span class="nf">foo</span><span class="p">(){</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">temp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">10</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">//这里temp是局部变量, 函数结束时销毁, 所以返回了一个不存在的变量的引用</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">temp</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+- 但是C++会被编译为C语言, 但是C中并没有引用的概念, 那么引用是如何实现的呢?
+    - 实现角度,可以近似看作使用了<code>const</code>指针</p>
+</blockquote>
+<h4 id="const">const</h4>
+<ul>
+<li>由于<code>const</code>的变量不可修改, 所以其必须初始化</li>
+<li><code>const int*</code>与<code>int const *</code>表示指向一个不可变的<code>int</code>指针: 指针本身可以修改, 但是指向的变量是只读的;</li>
+<li><code>int* const</code>表示一个不可变的指针: 指针本身不能修改, 但是指向的变量是可以修改的</li>
+<li><code>const int* const</code>与<code>int const * const</code>表示指向一个不可变的<code>int</code>的且本身不可变的指针</li>
+</ul>
+<h4 id="_1">引用与临时对象</h4>
+<p><div class="highlight"><pre><span></span><code><span class="n">x</span><span class="o">-</span><span class="n">y</span><span class="p">;</span><span class="w">   </span><span class="c1">//这句话结束之后临时变量就会被析构</span>
+</code></pre></div>
+- 上式是一个<strong>临时对象</strong>
+- 临时对象会在它所在的<strong>完整表达式</strong>结束后被销毁
+<div class="highlight"><pre><span></span><code><span class="kt">void</span><span class="w"> </span><span class="nf">print</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="o">&amp;</span><span class="p">);</span>
+
+<span class="n">print</span><span class="p">(</span><span class="n">m1</span><span class="p">);</span><span class="w"> </span><span class="c1">// 1</span>
+<span class="n">print</span><span class="p">(</span><span class="n">m2</span><span class="p">);</span><span class="w"> </span><span class="c1">// 2</span>
+<span class="n">print</span><span class="p">(</span><span class="n">m1</span><span class="o">-</span><span class="n">m2</span><span class="p">);</span><span class="w"> </span><span class="c1">// 3</span>
+</code></pre></div>
+- 在上述例子中, 1 2式显然合法, 3式中会被作为一个临时对象后被引用
+<div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="n">z</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">y</span><span class="p">;</span>
+<span class="c1">// 上式中, 先将`x+y`创建为一个临时变量</span>
+<span class="c1">// 再拷贝给变量z, 最后将`x+y`析构</span>
+<span class="c1">// 是否可以在表达式结束后不将`x+y`析构, 而是作为变量继续使用?</span>
+<span class="kt">int</span><span class="w"> </span><span class="o">&amp;</span><span class="n">z</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">y</span><span class="p">;</span>
+</code></pre></div>
+- 可以将一个临时对象绑定给一个<code>const</code>引用, 这个临时对象的生命周期被延长</p>
+<h4 id="_2">引用与重载解析</h4>
+<ul>
+<li><code>int</code>类型变量与<code>int&amp;</code>类型的参数优先级相同</li>
+</ul>
+<h4 id="const_1">类的引用与const成员</h4>
+<ul>
+<li>由于必须在构造函数调用前完成所有初始化, 但是引用与<code>const</code>必须在初始化时赋值, 就必须由<code>member initializer list</code>或者<code>default member intializer</code>提供初始化</li>
+</ul>
+<hr />
+<h3 id="44-cincout">4.4 输入输出: cin&amp;cout</h3>
+<ul>
+<li>头文件<code>&lt;iostream&gt;</code></li>
+<li>两个全局对象<code>cin</code>与<code>cout</code></li>
+<li>运算符重载: <code>&lt;&lt;</code>从流中插入, <code>&gt;&gt;</code>从六种提取</li>
+<li><code>using</code>也属于其作用域, 只需要所在块结束
+<div class="highlight"><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">cin</span><span class="p">;</span><span class="c1">//表示若无特殊说明, `cin`指的就是`std::cin`</span>
+<span class="k">using</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="p">;</span>
+
+<span class="k">using</span><span class="w"> </span><span class="k">namespace</span><span class="w"> </span><span class="nn">std</span><span class="p">;</span>
+<span class="c1">// 表示若无特殊说明, 未知的东西就到`std`中寻找</span>
+</code></pre></div></li>
+<li><code>std::cin</code>的类型是<code>std::istream</code>, 其中对各种基本类型重载了<code>operator&gt;&gt;</code>
+<div class="highlight"><pre><span></span><code><span class="n">istream</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">istream</span><span class="o">::</span><span class="k">operator</span><span class="o">&gt;&gt;</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">value</span><span class="p">){</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="o">*</span><span class="k">this</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div></li>
+<li>为什么要返回<code>cin</code>的引用?<ol>
+<li><code>cin &gt;&gt; x &gt;&gt; y;</code></li>
+<li><code>(cin.operator&gt;&gt;(x)) &gt;&gt; y;</code></li>
+<li>cin &gt;&gt; y;</li>
+<li>满足了链式调用</li>
+</ol>
+</li>
+<li>必须将输入输出流定义为一个全局函数而不是类中的局部函数, 所以为了调用类中的私有变量, 必须将该函数设置为友元
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">A</span><span class="p">{</span>
+<span class="k">private</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">;</span>
+<span class="k">friend</span><span class="w"> </span><span class="o">&amp;</span><span class="n">istream</span><span class="w"> </span><span class="k">operator</span><span class="o">&gt;&gt;</span><span class="p">(</span><span class="n">istream</span><span class="o">&amp;</span><span class="w"> </span><span class="n">is</span><span class="p">,</span><span class="w"> </span><span class="k">class</span><span class="o">&amp;</span><span class="w"> </span><span class="n">A</span><span class="p">);</span>
+<span class="p">};</span>
+<span class="o">&amp;</span><span class="n">istream</span><span class="w"> </span><span class="k">operator</span><span class="o">&gt;&gt;</span><span class="p">(</span><span class="n">istream</span><span class="o">&amp;</span><span class="w"> </span><span class="n">is</span><span class="p">,</span><span class="w"> </span><span class="k">class</span><span class="o">&amp;</span><span class="w"> </span><span class="n">A</span><span class="p">);</span>
+</code></pre></div></li>
+</ul>
+<hr />
+<h3 id="45-const-and-static">4.5 const and static</h3>
+<h4 id="const_2">const 成员函数</h4>
+<p><div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Complex</span><span class="p">{</span>
+<span class="w">    </span><span class="c1">//...</span>
+<span class="w">    </span><span class="n">string</span><span class="w"> </span><span class="nf">tostring</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">//...</span>
+<span class="p">}</span>
+</code></pre></div>
+- <code>const</code>成员函数: 保证不会修改调用对象;
+    - <code>this</code>类型不再是<code>Complex*</code>, 而是<code>const Complex*</code>
+    - 其中试图调用其他非<code>const</code>成员函数, 或者更改成员变量都是不合法的
+- 在这个例子中,由于<code>b</code>是不允许修改的引用, 但<code>toString</code>未提供这种保证, 所以编译器拒绝了这种危险的调用
+    - 语言实现角度来讲, <code>toString</code>传入了<code>Foo*</code>类型的指针, 在<code>b</code>调用时生成了一个<code>const Foo*</code>的指针, 这种指针不允许被赋值给<code>Foo*</code>
+<div class="highlight"><pre><span></span><code><span class="k">struct</span><span class="w"> </span><span class="nc">Foo</span><span class="p">{</span>
+<span class="w">    </span><span class="n">string</span><span class="w"> </span><span class="nf">toString</span><span class="p">();</span>
+<span class="p">};</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">bar</span><span class="p">(</span><span class="n">Foo</span><span class="o">&amp;</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">Foo</span><span class="o">&amp;</span><span class="w"> </span><span class="n">b</span><span class="p">){</span>
+<span class="w">    </span><span class="n">a</span><span class="p">.</span><span class="n">toString</span><span class="p">();</span><span class="w">  </span><span class="c1">//OK</span>
+<span class="w">    </span><span class="n">b</span><span class="p">.</span><span class="n">toString</span><span class="p">();</span><span class="w">  </span><span class="c1">//Error</span>
+<span class="p">}</span>
+</code></pre></div>
+- <code>const</code>函数与非<code>const</code>函数是一个合法的重载</p>
+<h4 id="static">static成员变量</h4>
+<p><div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="n">tot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">struct</span><span class="w"> </span><span class="nc">User</span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">id</span><span class="p">;</span>
+<span class="w">    </span><span class="n">User</span><span class="p">()</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">id</span><span class="p">(</span><span class="n">tot</span><span class="o">++</span><span class="p">){};</span>
+<span class="p">}</span>
+</code></pre></div>
+- 为了将<code>tot</code>封装进类中, 可以使用<code>static</code>成员变量
+<div class="highlight"><pre><span></span><code><span class="k">struct</span><span class="w"> </span><span class="nc">User</span><span class="p">{</span>
+<span class="w">    </span><span class="k">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">tot</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">id</span><span class="p">;</span>
+<span class="w">    </span><span class="n">User</span><span class="p">()</span><span class="o">:</span><span class="w"> </span><span class="n">id</span><span class="p">(</span><span class="n">tot</span><span class="o">++</span><span class="p">){}</span>
+<span class="p">};</span>
+<span class="n">User</span><span class="o">::</span><span class="n">tot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+</code></pre></div>
+- <code>static</code>成员不会被绑定到类的实例中, 所以访问它时使用<code>User::tot</code>, 但语法上仍然允许使用类的实例去访问,例如<code>user.tot</code>
+- 默认参数与成员初始化列表对<code>static</code>成员变量不适用
+- 也就是说类中的<code>static</code>变量只是<strong>声明</strong>, 必须在类外给出其<strong>定义</strong>
+    - 但是对于<code>const static</code>成员变量是整数类型, 则可以在类内给出它的默认参数
+- <code>static</code>成员变量可以声明为<code>inline</code>, 可以在类内定义并指定初始化器</p>
+<h4 id="static_1">static成员函数</h4>
+<ul>
+<li>这表示其只属于类, 不与具体的对象相关, 所以其调用时没有<code>this</code>指针</li>
+<li>显然,<code>static</code>成员函数不应该有对非静态成员变量或者非静态成员函数的访问</li>
+<li><code>static</code>成员函数不能设为<code>const</code><ul>
+<li><code>const</code>表征不会修改对象, 这与<code>static</code>的含义恰好矛盾</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2 id="5-iii-smfs">5. 类(III)隐式类型转换, 拷贝构造, SMFs</h2>
+<h3 id="51">5.1 标准类型转换与用户自定义转换</h3>
+<p>考虑下面一个复数类, 如果想要让一个复数与一个实数相加呢?
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Complex</span><span class="p">{</span>
+<span class="k">private</span><span class="o">:</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">real</span><span class="p">,</span><span class="w"> </span><span class="n">imaginary</span><span class="p">;</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="p">...</span>
+<span class="w">    </span><span class="k">friend</span><span class="w"> </span><span class="n">Complex</span><span class="w"> </span><span class="k">operator</span><span class="o">+</span><span class="p">(</span><span class="n">Complex</span><span class="p">,</span><span class="w"> </span><span class="n">Complex</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">double</span><span class="w"> </span><span class="n">d</span><span class="p">;</span>
+<span class="n">Complex</span><span class="w"> </span><span class="n">c</span><span class="p">;</span>
+<span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">c</span><span class="o">+</span><span class="n">d</span><span class="p">;</span>
+</code></pre></div>
+1. 将<code>d</code>显示转换为<code>Complex</code>
+    - <code>c + Complex(d)</code>
+2. 为每个运算符写许多重载版本
+3. 指定一种规则, 允许类型<code>double</code>到<code>Complex</code>的隐式转换
+- 隐式转换类型: 自动发生, <code>i = 'c';</code>
+- 显示类型转换: <code>i = (int)'c';</code> </p>
+<h4 id="_3">标准转换</h4>
+<ol>
+<li>调整或变换<ul>
+<li>从数组到指针的转换: <code>void f(int *); int a[10]; f(a);</code></li>
+<li>限制的增加: <code>void f(const int *); int *p; f(p);</code></li>
+</ul>
+</li>
+<li>Promotion<ul>
+<li><code>char</code>到<code>int</code></li>
+<li><code>float</code>到<code>double</code></li>
+</ul>
+</li>
+<li>数值转换<ul>
+<li><code>long long</code>到<code>int</code></li>
+<li><code>double</code>到<code>float</code></li>
+<li><code>double</code>到<code>int</code></li>
+<li>指针转换: <code>nullptr</code>转换为任意指针类型; 任意类型指针转换为<code>void *</code></li>
+<li>bool转换</li>
+</ul>
+</li>
+</ol>
+<h4 id="_4">用户定义的转换</h4>
+<h5 id="converting-constructor">转换构造函数 converting constructor</h5>
+<p>不是一种特殊的构造函数, 而是构造函数的性质
+一般来讲, 没有<code>explicit</code>说明符的构造函数都是转换构造函数
+<div class="highlight"><pre><span></span><code><span class="n">Complex</span><span class="o">::</span><span class="n">Complex</span><span class="w"> </span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">r</span><span class="p">);</span>
+</code></pre></div>
+- 提供了一种<strong>隐式转换</strong>的规则
+- <code>explicit</code>: 不能用作隐式类型转换, 只能用作显示类型转换</p>
+<h5 id="_5">用户自定义的转换函数</h5>
+<blockquote>
+<p>如何将一个类转换为别的类型?
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Complex</span><span class="p">{</span>
+<span class="c1">//...</span>
+<span class="k">public</span><span class="o">:</span>
+<span class="w">    </span><span class="k">operator</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">string</span><span class="p">()</span><span class="w"> </span><span class="k">const</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+- 可以使用<code>explicit</code>修饰</p>
+</blockquote>
+<h5 id="contextual-conversions">上下文转换 Contextual conversions</h5>
+<p>在一些上下文中, 类型<code>bool</code>是被希望的
+- 如<code>if</code>,<code>while``for</code>等条件
+此时即使<code>operator bool()</code>是<code>explicit</code>也会被使用</p>
+<hr />
+<h3 id="52">5.2 拷贝构造函数</h3>
+<p>对于<code>Matrix m = m1;</code>, <code>=</code>只是指明了初始化器, 而不是一个<code>operator =</code>
+1. 在C with classes早期, 首先使用无参构造函数, 在调用<code>operator =</code>
+2. <strong>拷贝构造函数</strong>:
+    - 每通过统一类型的另一个object初始化当前object时, 掉用拷贝构造函数, 其发生在:
+        1. 初始化: e.g. <code>T t = t1;``T t(t1);``t = T(t1);</code>等
+        2. 函数参数传递: e.g. <code>f(t);</code>
+        3. 函数返回
+- 构造函数第一个参数类型为<code>T&amp;</code>或者<code>const T&amp;</code>, 且没有其他参数或者其他参数都有默认参数
+- 其与<code>operator=</code>不同在于不用判断是否是自我拷贝, 也不要考虑是否需要开辟空间(一定需要)</p>
+<hr />
+<h3 id="53-copy-elision-rvo-nrvo">5.3 拷贝省略(copy elision): RVO &amp; NRVO</h3>
+<ul>
+<li>直接在需要的地方构造, 而不是在别的地方构造然后拷贝过去</li>
+<li>C++17开始, 对下面两种情况, 拷贝的省略是强制的<ol>
+<li>返回一个与返回值类型相同的临时值
+<div class="highlight"><pre><span></span><code><span class="n">T</span><span class="w"> </span><span class="nf">f</span><span class="p">(){</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">T</span><span class="p">();</span>
+<span class="p">}</span>
+
+<span class="n">f</span><span class="p">();</span><span class="w">  </span><span class="c1">//</span>
+</code></pre></div></li>
+<li>初始化表达式是相同类型的临时值
+<div class="highlight"><pre><span></span><code><span class="n">T</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">T</span><span class="p">(</span><span class="n">T</span><span class="p">(</span><span class="n">f</span><span class="p">()));</span>
+</code></pre></div></li>
+</ol>
+</li>
+<li>在这种情况中, 也有优化空间; 但是并不强制这种优化发生, 需要拷贝构造函数是可访问的
+<div class="highlight"><pre><span></span><code><span class="n">T</span><span class="w"> </span><span class="nf">f</span><span class="p">(){</span>
+<span class="w">    </span><span class="n">T</span><span class="w"> </span><span class="n">tmp</span><span class="p">;</span><span class="w">      </span><span class="c1">//直接在下面的地方构造, 然后进行函数操作</span>
+<span class="w">    </span><span class="p">...</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">tmp</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="n">T</span><span class="w"> </span><span class="n">t</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">f</span><span class="p">();</span>
+</code></pre></div></li>
+</ul>
+<h3 id="54-smfs-rule-of-three-rule-of-zero">5.4 SMFs, Rule of Three, Rule of Zero</h3>
+<h4 id="special-member-functions-smf">Special Member Functions (SMF)</h4>
+<ul>
+<li>默认构造函数、拷贝构造函数、拷贝赋值运算符与析构函数被统称为SMF</li>
+</ul>
+<h4 id="rule-of-three">Rule of Three</h4>
+<ul>
+<li>若用户需要自定义一个类的拷贝构造函数、拷贝赋值或析构函数, 那么基本上这三个都是有必要的, 不推荐使用隐式定义的;</li>
+</ul>
+<h4 id="rule-of-zero">Rule of Zero</h4>
+<ul>
+<li>应当遵循单一职责原则, 即一个类要么只用来管理资源, 要么就不应该有涉及资源管理的操作</li>
+</ul>
+<hr />
+<h2 id="6-stl">6. 模板基础知识以及STL的使用</h2>
+<h3 id="61">6.1 泛型编程</h3>
+<ul>
+<li>让我们的代码独立于具体类型工作, 写出适用于所有类型的数据结构或算法</li>
+<li>C++中引入了<strong>泛型编程</strong>与<strong>模板元编程</strong>两种编程范式</li>
+</ul>
+<h3 id="62">6.2 模板与隐式实例化</h3>
+<ul>
+<li>类模板, 函数模板</li>
+</ul>
+<h4 id="_6">隐式实例化</h4>
+<ul>
+<li>类模板定义的是一种根据给定的参数生成类的规则</li>
+<li>类本身不是一个类, 仅包含模板定义的源文件不会生成任何代码</li>
+<li>当我们使用这样的模板时, 我们应当给出其参数, 编译器会根据参数与模板生成出一个实际的类<ul>
+<li>这个类对应模板的一个特化; 这个过程叫做模板的实例化</li>
+</ul>
+</li>
+<li>按需实例化</li>
+<li>当未指明参数时, 编译器会进行<strong>模板参数推导</strong></li>
+</ul>
+<h4 id="_7">模板参数推导</h4>
+<ul>
+<li>类型推导不考虑隐式转换<ul>
+<li>因为隐式转换发生在重载解析过程中, 而模板参数推导发生在重载解析之前</li>
+</ul>
+</li>
+</ul>
+<h4 id="_8">运算符模板</h4>
+<ul>
+<li>对运算符重载使用模板</li>
+</ul>
+<h4 id="_9">默认模板参数</h4>
+<p><div class="highlight"><pre><span></span><code><span class="k">template</span><span class="o">&lt;</span><span class="k">typename</span><span class="w"> </span><span class="nc">T</span><span class="p">,</span><span class="w"> </span><span class="k">typename</span><span class="w"> </span><span class="nc">U</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kt">int</span><span class="o">&gt;</span>
+</code></pre></div>
+- 与函数参数相同, 类模板的默认参数也只能存在于最后的若干参数中
+- 但是, 由于函数模板通常有模板参数推导, 因此函数模板的默认参数不必只存在于最后的若干参数中
+- 若模板参数既有默认参数也可以推导出来, 因此函数模板参数优先使用推导出来的</p>
+<h4 id="_10">模板成员</h4>
+<ul>
+<li>若想在类外写一个成员函数的类, 则需要这样写
+<div class="highlight"><pre><span></span><code><span class="k">template</span><span class="o">&lt;</span><span class="k">typename</span><span class="w"> </span><span class="nc">T</span><span class="o">&gt;</span>
+<span class="n">Container</span><span class="o">&lt;</span><span class="n">T</span><span class="o">&gt;</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">Container</span><span class="o">&lt;</span><span class="n">T</span><span class="o">&gt;::</span><span class="k">operator</span><span class="o">=</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">Const</span><span class="w"> </span><span class="n">Container</span><span class="o">&lt;</span><span class="n">T</span><span class="o">&gt;</span><span class="w"> </span><span class="o">&amp;</span><span class="n">rhs</span><span class="p">){</span><span class="w"> </span><span class="cm">/*...*/</span><span class="p">}</span>
+</code></pre></div></li>
+<li>因为Container<T>是一个类, 而Container不是</li>
+</ul>
+<h3 id="63-stl">6.3 STL基本使用</h3>
+<blockquote>
+<p>STL: Standard Template Library, 标准模板库, C++标准库中的一部分</p>
+</blockquote>
+<h4 id="vector">vector</h4>
+<div class="highlight"><pre><span></span><code><span class="c1">// 对v作遍历, 每次遍历的元素放入n中</span>
+<span class="c1">// auto表示编译器自行推导其类型</span>
+<span class="k">for</span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">v</span><span class="p">){</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">n</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">endl</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<h4 id="sort">Sort</h4>
+<ul>
+<li><code>sort</code>: 例如<code>std::sort(s, s+10)</code>, 左闭右开区间<ul>
+<li>可以使用自定义的规则:
+<div class="highlight"><pre><span></span><code><span class="n">sort</span><span class="p">(</span><span class="n">s</span><span class="p">.</span><span class="n">begin</span><span class="p">(),</span><span class="w"> </span><span class="n">s</span><span class="p">.</span><span class="n">end</span><span class="p">(),</span><span class="w"> </span><span class="n">cmp</span><span class="p">);</span><span class="w"> </span><span class="c1">//cmp必须是一个bool类型的函数</span>
+</code></pre></div></li>
+</ul>
+</li>
+</ul>
+<h4 id="contain-library">Contain library</h4>
+<ol>
+<li>序列容器, sequence containers:
+<img alt="" src="../../assets/911d8115c4a3d270fe8d9bc1.png" /></li>
+<li>Associative containers
+<img alt="" src="../../assets/8f8c206404d96fe7750d6e86.png" /></li>
+<li>Unorderde associative containers
+<img alt="" src="../../assets/4dd677671457ec9e628aa8b1.png" /></li>
+<li>Container adaptors</li>
+</ol>
+<h4 id="algorithm-library">Algorithm library</h4>
+<hr />
+<h2 id="7-stl">7. 模板-理解STL: 迭代器与函数对象</h2>
+<h3 id="71">7.1 迭代器</h3>
+<ul>
+<li>容器与算法是相互独立的, 迭代器作为他们之间信息传递的通用单元</li>
+<li><strong>迭代区间</strong></li>
+<li>从哪里开始, 到哪里结束, 如何找到下一个位置?
+<div class="highlight"><pre><span></span><code><span class="k">for</span><span class="p">(</span><span class="k">auto</span><span class="w"> </span><span class="n">ptr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">c</span><span class="p">.</span><span class="n">begin</span><span class="p">();</span><span class="w"> </span><span class="n">ptr</span><span class="o">!=</span><span class="n">c</span><span class="p">.</span><span class="n">end</span><span class="p">();</span><span class="w"> </span><span class="n">go_to_next_node</span><span class="p">(</span><span class="n">ptr</span><span class="p">)){</span>
+<span class="w">    </span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div></li>
+<li>定义一个迭代器类, 类似于一个泛化指针</li>
+</ul>
+<h3 id="72">7.2 迭代器分类</h3>
+<hr />
+<h2 id="9">9. 智能指针基础</h2>
+<h3 id="91">9.1 模板的显示特化与偏特化</h3>
+<div class="highlight"><pre><span></span><code><span class="k">template</span><span class="o">&lt;</span><span class="k">typename</span><span class="w"> </span><span class="nc">T</span><span class="o">&gt;</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">container</span><span class="p">{...};</span>
+
+<span class="k">template</span><span class="o">&lt;&gt;</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">container</span><span class="o">&lt;</span><span class="kt">bool</span><span class="o">&gt;</span><span class="p">{...};</span>
+</code></pre></div>
+<h4 id="explicit-specialization">显示特化 Explicit Specialization</h4>
+<ul>
+<li>当模板参数是...时, 做一些特殊的处理</li>
+</ul>
+<h4 id="_11">偏特化</h4>
+<ul>
+<li>当部分模板参数是...时, 做一些特殊处理</li>
+</ul>
+<h3 id="92">9.2 智能指针</h3>
+<p><img alt="" src="../../assets/87d89866e0817a7090d28c61.png" /></p>
+<h4 id="stdunique_ptr">std::unique_ptr</h4>
+<p>#include <memory></p>
+<h4 id="stdshared_ptr">std::shared_ptr</h4>
+<ul>
+<li>是对象的所有者, 并假设是唯一的所有者</li>
+</ul>
+<h3 id="93">9.3 垃圾回收</h3>
+<p>回收不可达的对象(没有任何方式可以访问了) </p>
+<hr />
+<h2 id="10-iv-">10. 类(Ⅳ)-继承</h2>
+<h3 id="101-hiding">10.1 继承与hiding</h3>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Rectangle</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">Shape</span><span class="p">{</span>
+<span class="w">    </span><span class="c1">//...</span>
+<span class="p">}</span>
+</code></pre></div>
+<h3 id="102">10.2 多继承与虚继承</h3>
+<h3 id="103">10.3 访问控制</h3>
+<ul>
+<li>private, protected 与 private访问控制</li>
+<li>受控的只是访问权, 而不是可见性</li>
+</ul>
+<h3 id="104-object-slicing">10.4 向上转型与object slicing</h3>
+<h3 id="105-virtual-call">10.5 虚函数与virtual call</h3>
+<ul>
+<li><code>virtual</code>说明一个函数是一个虚函数, 其行为可以被派生类override(重写)</li>
+<li>声明或继承了虚函数的类被称为多态类</li>
+<li><strong>virtual call</strong>: 对虚函数的调用, 它会使用调用对象的<strong>实际类型</strong>中的the final overrider</li>
+</ul>
+<h4 id="_12">纯虚函数与抽象类</h4>
+<p><code>virtual void do_draw() = 0;</code>是纯虚函数
+- 纯虚函数不必有实现, 但也可以有
+- 对于一个类, 如果它存在至少一个final overrider为pure virtual的函数, 则这个类是一个抽象类
+    - 它不能用于声明对象或是数据成员, 但是可以作为base class subobject
+    - 可以从一个非抽象类中继承出一个抽象类</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.top", "toc.follow", "search.suggest", "search.highlight", "navigation.sections"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
