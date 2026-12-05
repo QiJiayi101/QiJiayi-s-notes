@@ -81,18 +81,18 @@ nav:
   - Chapter 6: OS/Chapter 6.md
   - Chapter 7: OS/Chapter 7.md
 - 数据库系统 DS:
-  - 1. 数据库介绍: 1. 数据库介绍.md
-  - 2. Relational Model: 2. Relational Model.md
-  - 3. Introduction to SQL: 3. Introduction to SQL.md
-  - 4. Intermediate SQL: 4. Intermediate SQL.md
-  - 6. Entity-Relationship Model: 6. Entity-Relationship Model.md
-  - 7. Relational Database Design: 7. Relational Database Design.md
-  - 12. 物理存储系统&13. 数据存储结构: 12. 物理存储系统&13. 数据存储结构.md
-  - 14. 索引: 14. 索引.md
-  - 15. 查询过程: 15. 查询过程.md
-  - 16. 查询优化: 16. 查询优化.md
-  - 17. 事务: 17. 事务.md
-  - 18. 并发控制: 18. 并发控制.md
-  - 19. 恢复系统: 19. 恢复系统.md
+  - 1. 数据库介绍: DS/1. 数据库介绍.md
+  - 2. Relational Model: DS/2. Relational Model.md
+  - 3. Introduction to SQL: DS/3. Introduction to SQL.md
+  - 4. Intermediate SQL: DS/4. Intermediate SQL.md
+  - 6. Entity-Relationship Model: DS/6. Entity-Relationship Model.md
+  - 7. Relational Database Design: DS/7. Relational Database Design.md
+  - 12. 物理存储系统&13. 数据存储结构: DS/12. 物理存储系统&13. 数据存储结构.md
+  - 14. 索引: DS/14. 索引.md
+  - 15. 查询过程: DS/15. 查询过程.md
+  - 16. 查询优化: DS/16. 查询优化.md
+  - 17. 事务: DS/17. 事务.md
+  - 18. 并发控制: DS/18. 并发控制.md
+  - 19. 恢复系统: DS/19. 恢复系统.md
 - 图像信息处理:
   - dip_note: 图像信息处理/dip_note.md
