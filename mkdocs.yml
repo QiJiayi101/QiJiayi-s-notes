@@ -17,7 +17,6 @@ theme:
   - toc.follow
   - search.suggest
   - search.highlight
-  - navigation.sections
 markdown_extensions:
 - pymdownx.arithmatex:
     generic: true
@@ -30,8 +29,12 @@ markdown_extensions:
 - pymdownx.highlight
 - pymdownx.mark
 - pymdownx.tasklist
+plugins:
+- search
+- callouts
 extra_javascript:
 - javascripts/mathjax.js
+- javascripts/toc.js
 - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 extra_css:
 - stylesheets/extra.css
